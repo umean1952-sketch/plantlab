@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:26:18.315304+00:00",
+  "generated_at": "2026-12-22T08:42:54.949434+00:00",
   "sources": [
     "europepmc",
     "openalex",
@@ -7,6 +7,80 @@
     "biorxiv"
   ],
   "papers": [
+    {
+      "id": "paper_7cc9fe143af2",
+      "title": "UAV hyperspectral retrieval and gridded mapping of rice LAI for fertilization decision-making: A method integrating crop growth process priors",
+      "abstract": null,
+      "authors": [
+        "Shilong Li",
+        "Nan Wang",
+        "Rui Liu",
+        "Jiayi Yang",
+        "Jiaheng Shi",
+        "Zhongyu Jin",
+        "Xuguang Tang",
+        "Jiale Dai",
+        "Fenghua Yu",
+        "Tongyu Xu"
+      ],
+      "venue": "European Journal of Agronomy",
+      "published_date": "2026-12-22",
+      "doi": "10.1016/j.eja.2026.128464",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.eja.2026.128464",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_19cfe13f6d4f",
+      "title": "Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis",
+      "abstract": null,
+      "authors": [
+        "Yang Xu",
+        "Bingyue Geng",
+        "Jiaxing Sun",
+        "Yingtang Ma",
+        "Xiao Liu",
+        "Mingming Guan",
+        "Hongze Liao",
+        "Dingrong Jin",
+        "Xue‐Qin Zhang",
+        "Shi Benhui",
+        "Jiaqi Sun",
+        "Yu Tang"
+      ],
+      "venue": "Nature Communications",
+      "published_date": "2026-12-22",
+      "doi": "10.1038/s41467-026-81371-1",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1038/s41467-026-81371-1",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1038/s41467-026-81371-1",
+      "access_state": "oa_direct"
+    },
     {
       "id": "paper_231641179852",
       "title": "Physics-informed reconstruction of glutamate reporter signals across imaging gaps in wounded Arabidopsis leaves",
@@ -33,77 +107,22 @@
       "methods": [],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://doi.org/10.21203/rs.3.rs-11978064/v1",
+      "oa_url": "https://www.researchsquare.com/article/rs-11978064/v1.pdf",
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.21203/rs.3.rs-11978064/v1",
       "access_state": "oa_direct"
     },
     {
-      "id": "paper_6aa98cc5986d",
-      "title": "One Stress, Three Strategies: Distinct Physiological Recovery Mechanisms in Rice after Short-Term Submergence",
-      "abstract": "Flooding is one of the main threats to rice production, and its frequency keeps rising with climate change. Rice survives complete submergence through two opposite strategies, quiescence and escape, but most studies report only survival or final biomass. We compared three genotypes with different strategies and genetic backgrounds, the submergence-sensitive indica cultivar IR64, the SUB1A introgression line IR64-SUB1, and the japonica model variety Kitaake. Plants were completely submerged for seven days at the vegetative stage and then allowed to recover. Growth, leaf chlorophyll, gas exchange and chlorophyll fluorescence, leaf reflectance indices, superoxide accumulation and tissue carbon and nitrogen were measured. All three genotypes lost a large share of their dry biomass (IR64 -76%, IR64-SUB1 -60%, Kitaake -64%), and the genotype by treatment interaction for biomass was not significant. For height, chlorophyll, photosystem II efficiency, leaf carbon and all six reflectance indices, however, the genotype by treatment interaction was significant. IR64-SUB1 was shorter than its control and had fewer tillers, but showed no significant change in chlorophyll, photosystem II efficiency, leaf carbon or reflectance pigment indices. Kitaake grew taller than its control during the recovery week, but it lost chlorophyll, carbon and biomass. IR64 did not restrain elongation. After recovery its transpiration was significantly higher than in its control, and it was the only genotype with a significant decline in photosystem II efficiency. Qualitative NBT staining fitted this picture, with the weakest superoxide staining in IR64-SUB1. The three genotypes therefore reached a similar biomass loss by three different routes. Only the SUB1 line showed no significant loss of chlorophyll, leaf carbon and pigment indices. From this physiological status we infer that it kept a greater capacity to recover, although regrowth and survival after a longer recovery period were not measured. Separating the biomass lost during stress from the capacity to recover afterwards may be useful when breeding flood-resilient rice.",
+      "id": "paper_27e9e5a9f32b",
+      "title": "Xanthomonas hortorum pv. gardneri Morinière et al. [Distribution map].",
+      "abstract": "A new distribution map is provided for Xanthomonas hortorum pv. gardneri Morinière et al. Gammaproteobacteria: Lysobacterales: Lysobacteraceae. Hosts: tomato (Solanum lycopersicum), pepper (Capsicum annuum).",
       "authors": [
-        "Fidan Gahramanli"
+        "CABI",
+        "EPPO"
       ],
-      "venue": "Acta Botanica Caucasica",
-      "published_date": "2026-12-20",
-      "doi": "10.30546/abc.2026.504091",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.30546/abc.2026.504091",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.30546/abc.2026.504091",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_23d69c50f0af",
-      "title": "Alternative Splicing Reshapes the Potential m6 A Landscape of Novel Transcript Isoforms in Arabidopsis thaliana",
-      "abstract": "In this study, we investigated the impact of alternative splicing on the potential N6-methyladenosine (m 6 A) landscape of novel transcript isoforms in Arabidopsis thaliana using Oxford Nanopore long-read RNA sequencing data. Predicted motif positions were converted to genomic coordinates and compared with single-nucleotide m 6 A sites from the GSE245738 m 6 A-SAC-seq dataset to identify experimentally supported methylation events. A total of 335,381 DRACH motifs were detected across all transcript isoforms, of which 51,874 overlapped experimentally identified m 6 A sites. Comparative analysis of annotated and novel isoforms identified 8,307 candidate m 6 A sites that were gained and 42,291 that were lost as a consequence of alternative splicing. Among these, 374 gained and 3,868 lost sites were supported by experimental methylation data. These changes affected 1,011 and 1,867 genes at the candidate level and 100 and 854 genes at the experimentally supported level, respectively. Gene Ontology analysis of genes acquiring experimentally supported m 6 A sites revealed significant enrichment for chloroplast-and thylakoid-associated cellular component terms. Our findings demonstrate that alternative splicing extensively remodels the potential m 6 A landscape by generating and eliminating methylation-associated sequence contexts in novel transcript isoforms. This work highlights an additional layer of transcriptome regulation linking isoform diversity with the epitranscriptomic architecture of plant transcripts.",
-      "authors": [
-        "Ulkar Huseynova Mustafaeva"
-      ],
-      "venue": "Acta Botanica Caucasica",
-      "published_date": "2026-12-20",
-      "doi": "10.30546/abc.2026.504137",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [
-        "RNA-seq"
-      ],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.30546/abc.2026.504137",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.30546/abc.2026.504137",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_0291770d2dbf",
-      "title": "Effects of Mineral, Organic and Mycorrhizal Fertilization on Nutrient Concentration, Root Colonization and Yield of Tomato",
-      "abstract": "A field experiment was conducted at the Çukurova University Research and Application Farm to evaluate the effects of mineral fertilisation, animal manure, and mycorrhizal inoculation on nutrient concentration, root colonisation, and tomato (Solanum lycopersicum L.) yield. The experiment was established in the transitional zone between the Menzilat and Artık soil series on clay loam. The Garanto F1 tomato cultivar, widely used in the region, was used as an experimental plant. The experiment used a randomised complete block design with four treatments: unfertilized control, mineral fertilisation, animal manure, and mycorrhizal inoculation. Mineral fertilisers were applied at rates equivalent to 300 kg N ha⁻¹, 300 kg P2O5 ha⁻¹ and 450 kg K2O da⁻¹, and animal manure at 28 t ha⁻¹. We inoculated seedlings with mycorrhizae by applying 250 spores per seedling beneath the root system. We evaluated plant nutrient concentrations, root colonisation, and fruit yield. Fertilisation treatments significantly affected leaf N, Ca, Mg, Mn, and Zn concentrations, as well as fruit N, P, K, Fe, Mn, and Zn concentrations. Mineral fertilisation produced the highest leaf N concentration (3.60), whereas mycorrhizal inoculation produced the highest leaf Ca (0.38) and Mg (0.42) concentrations. Animal manure produced the highest leaf Zn concentration (36.09). In fruits, mycorrhizal inoculation produced the highest N, P, and K concentrations, while animal manure produced the highest Fe, Mn, and Zn concentrations. Mycorrhizal inoculation markedly increased root colonisation to 58.7%, compared with 26.0% in the control. Fruit yield differed significantly among treatments and was highest under animal manure application (85.3 ton ha-1), followed by mineral fertilisation (67.7 ton ha-1), mycorrhizal inoculation (61.1 ton ha-1), and the unfertilized control (44.1 ton ha-1). Overall, the results show that organic, mineral, and biological nutrient-management strategies modified tomato nutrient acquisition and productivity through different mechanisms, with animal manure particularly promoting yield and fruit micronutrient concentration, while mycorrhizal inoculation strongly enhanced root colonisation and plant nutrient acquisition. Under fertilization conditions, %K concentration was lower with organic fertiliser application than with mineral. The results suggest analyzing organic fertilisers before application and applying supplemental K if needed.",
-      "authors": [
-        "İbrahim Ortaş"
-      ],
-      "venue": "International Journal of Agricultural and Applied Sciences",
-      "published_date": "2026-12-20",
-      "doi": "10.52804/ijaas2026.7225",
+      "venue": "Distribution Maps of Plant Diseases",
+      "published_date": "2026-12-21",
+      "doi": "10.1079/dmpd.2026.1194",
       "pmid": null,
       "pmcid": null,
       "source": "openalex",
@@ -118,21 +137,562 @@
       "is_oa": false,
       "oa_url": null,
       "preprint_url": null,
-      "publisher_url": "https://doi.org/10.52804/ijaas2026.7225",
+      "publisher_url": "https://doi.org/10.1079/dmpd.2026.1194",
       "access_state": "institutional_only"
     },
     {
-      "id": "paper_063666d6b3f7",
-      "title": "Health Risk Analysis of Pesticide Residues and Heavy Metal Content of Rice Samples Parts of Taraba State Nigeria",
-      "abstract": "Rice is a staple food in Nigeria, making contamination with pesticide residues and heavy metals a significant public health concern. This study assessed the potential health risks associated with pesticide residues and heavy metal contamination in locally produced and imported rice samples collected in Taraba State, Nigeria. Concentrations of lead, zinc, iron, cadmium, copper, and pesticide residues were quantified using atomic absorption spectroscopy, high-performance liquid chromatography, and gas chromatography–mass spectrometry. Locally produced CP rice exhibited the highest concentrations of lead (0.370 ± 0.002 mg/kg), zinc (0.200 ± 0.001 mg/kg), and iron (0.200 ± 0.001 mg/kg). Zinc concentrations were otherwise relatively uniform across samples. The lowest concentrations of lead (0.124 ± 0.001 mg/kg), iron (0.100 ± 0.001 mg/kg), and copper (0.100 ± 0.001 mg/kg) were observed among Dogo Dogo and imported rice samples. Cadmium concentrations were elevated in imported rice (0.0092 ± 0.002 mg/kg), whereas Election rice exhibited the lowest concentration (0.0055 ± 0.001 mg/kg). Paraquat, dichlorvos (DDVP), atrazine, and glyphosate were also detected at varying concentrations. Contaminant concentrations in several samples exceeded internationally recommended safety thresholds, raising concerns about potential health risks associated with chronic dietary exposure, including cancer, kidney impairment, neurological disorders, and endocrine disruption. These findings underscore the need for stricter regulatory oversight, improved agricultural practices, and greater consumer awareness. The study provides empirical evidence to inform food safety policies and strategies aimed at reducing rice contamination and protecting public health in Nigeria.",
+      "id": "paper_d2d79064087d",
+      "title": "Cassava against the grain: women, spirituality, and the cultural politics of food sovereignty in Indonesia",
+      "abstract": "For more than a century, the Sunda Wiwitan community of Kampung Cireundeu, West Java, has eaten cassava rather than rice as its staple. This article explains how that practice endures. Drawing on food sovereignty and Ribot and Peluso’s theory of access, it argues that refusing rice is a locally grounded, cosmologically anchored form of food sovereignty, enacted less through movement politics than through ancestral teaching, gendered processing knowledge and the daily eating of rasi, a granulated cassava staple. Based on interviews and participant observation in 2019 and 2024, the article shows that women’s labor and spiritual authority, linked to the rice goddess Pohaci Sanghyang Sri, sit at the center of this system. Heritage tourism and small enterprises extend rasi‘s reach but raise questions of commodification. The case suggests that food sovereignty operates at consumption as much as production, and that “culinary sovereignty” is best understood as one of its dimensions.",
       "authors": [
-        "Iruka Assumpta",
-        "Otitujo Olawale",
-        "Isaac John Umaru"
+        "Rakhmat Hidayat"
       ],
-      "venue": "African Journal of Biochemistry and Molecular Biology Research",
-      "published_date": "2026-12-20",
-      "doi": "10.58578/ajbmbr.v4i1.12933",
+      "venue": "Food, Culture & Society",
+      "published_date": "2026-12-21",
+      "doi": "10.1080/15528014.2026.2781658",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1080/15528014.2026.2781658",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_431bd4ba18f1",
+      "title": "Xanthomonas euvesicatoria pv. perforans (Jones et al.) Constantin et al. [Distribution map].",
+      "abstract": "A new distribution map is provided for Xanthomonas euvesicatoria pv. perforans (Jones et al.) Constantin et al. Gammaproteobacteria: Lysobacterales: Lysobacteraceae. Hosts: tomato (Solanum lycopersicum), pepper (Capsicum annuum).",
+      "authors": [
+        "CABI",
+        "EPPO"
+      ],
+      "venue": "Distribution Maps of Plant Diseases",
+      "published_date": "2026-12-21",
+      "doi": "10.1079/dmpd.2026.1188",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1079/dmpd.2026.1188",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_792e5ec4aab0",
+      "title": "Straw incorporation and nitrogen management balance rice productivity, carbon retention, and environmental footprints in the Yangtze River Basin",
+      "abstract": "Introduction Straw incorporation supplies carbon and nutrients to paddy soils, but its benefits can be accompanied by greater greenhouse gas emissions. We examined whether reducing nitrogen (N) input under straw incorporation could sustain high rice yields while improving resource use efficiency and environmental performance. Methods Field experiments in Rugao (2021-2022) and Nanjing (2023-2024), China, evaluated straw incorporation rates of 0, 2250 and 3750 kg ha -1 (S0, S1 and S2) and N rates of 0, 180 and 360 kg N ha -1 (N0, N1 and N2). All nine combinations were evaluated except in 2023, when the 2250 kg ha -1 straw level S1 was omitted. Linear mixed-effects models compared crop performance, greenhouse gas emissions, net ecosystem carbon balance (NECB), environmental footprints, energy use and net return. Pareto analysis identified trade-offs among treatments achieving at least 90% of the highest adjusted mean grain yield, whereas stochastic multicriteria acceptability analysis assessed how management priorities influenced the rankings of all nine treatments. Results Straw incorporation was associated with greater NECB and CH 4 emissions. S2N2 had the highest adjusted mean yield (11.55 t ha -1), estimated seasonal NECB (2.99 t C ha -1) and net return. S0N0 had the lowest area-scaled carbon footprint (7.21 t CO 2 -eq ha -1), but yielded only 59.0% of the maximum. Among the four treatments attaining at least 90% of the maximum yield, S0N2 had the lowest carbon footprint, while S2N1 had the lowest N footprint and highest energy use efficiency. S2N1 yielded 10.77 t ha -1, 6.74% less than S2N2, with a 69.96% lower N footprint and 19.60% higher energy use efficiency. Across all nine treatments, S2N1 ranked first in 57.48% of baseline weight draws, while environmental priority favored S0N0. Discussion Moderate N input with high straw incorporation supported high yields and efficient resource use, although reducing straw-associated methane emissions remains necessary to improve its climate performance.",
+      "authors": [
+        "Weikang Wang",
+        "Haoming Song",
+        "Yuan Zhang",
+        "Qiang Cao",
+        "Yongchao Tian",
+        "Yan Zhu",
+        "Weixing Cao",
+        "Zhaopeng Fu",
+        "Xiaojun Liu"
+      ],
+      "venue": "Frontiers in Plant Science",
+      "published_date": "2026-12-21",
+      "doi": "10.3389/fpls.2026.2044983",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2044983/pdf",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.3389/fpls.2026.2044983",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_3330c324eb21",
+      "title": "Tagosodes orizicolus (Muir). [Distribution map].",
+      "abstract": "A new distribution map is provided for Tagosodes orizicolus (Muir). Hemiptera: Fulgoromorpha: Delphacidae. Hosts: rice (Oryza sativa).",
+      "authors": [
+        "CABI",
+        "EPPO"
+      ],
+      "venue": "Distribution Maps of Plant Pests",
+      "published_date": "2026-12-21",
+      "doi": "10.1079/dmpp.2026.0202",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1079/dmpp.2026.0202",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_4d336191004b",
+      "title": "CaGGT1, a Promiscuous Glycosyltransferase from Capsicum annuum, Catalyzes Glycosylation of the Apiosyl Moiety of Apiin",
+      "abstract": "Glycosylation of the terminal apiosyl group in apiosides has not been previously reported. Here, we identify a glycoside glycosyltransferase CaGGT1 with apiin-glycosylating capacity from chili pepper (Capsicum annuum) through comparative genomics between apiin-producing chili pepper and nonproducing Arabidopsis thaliana. Remarkably, CaGGT1 sequentially modifies apiin, first glycosylating the glucosyl residue of apiin to form triglycoside 1a and then glycosylating the apiosyl residues of 1a to yield tetraglycoside 1b, both of which are previously unreported. Beyond apiosides, CaGGT1 exhibits broad acceptor promiscuity, accepting structurally diverse glycosides as substrates and positioning it as a versatile biocatalyst for glycoside diversification. A hybrid engineering strategy combining evolution-guided and site-saturation mutagenesis produced the double mutant F19W/S187Y, which boosted catalytic efficiency by 41-fold and yielded 1b with modest activity against the HSC-T6 cell viability. Separately, a single gatekeeper mutation (T145P) also expanded the donor preference to accept UDP-rhamnose. Our finding breaks the longstanding limitation in apioside modification.",
+      "authors": [
+        "Zheng-Shuang Zhu",
+        "Xu Zhen",
+        "Xie Xin-nan",
+        "Lingzhi Zhang",
+        "Hua Sun",
+        "Jian‐Qiang Kong"
+      ],
+      "venue": "Journal of Agricultural and Food Chemistry",
+      "published_date": "2026-12-21",
+      "doi": "10.1021/acs.jafc.6c12244",
+      "pmid": "43219855",
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1021/acs.jafc.6c12244",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_4c4474eee6d2",
+      "title": "Genome-wide identification of TBL gene family and functional analysis of ZjTBL23 regulating stem development and salt tolerance in jujube (Ziziphus jujuba Mill.)",
+      "abstract": "Members of the trichome birefringence-like ( TBL ) gene family play a crucial role in cell wall formation, thereby influencing plant growth, development, and stress responses. Although TBL genes have been functionally characterized in model plants such as Arabidopsis and rice, their roles in woody fruit trees, especially jujube ( Ziziphus jujuba Mill.), remain largely unknown. Jujube is an economically and ecologically important fruit tree in China, but weak branch strength and poor salt tolerance constrain its cultivation and variety improvement. In this study, we identified 29 TBL family genes in the jujube ( Ziziphus jujuba Mill.) genome database, with 28 genes located on 11 pseudochromosomes and one gene situated on an unassembled scaffold. All members contained two conserved domains of the plant acetyltransferase family, PC-Esterase and PMR5N, and were classified into five subfamilies based on phylogenetic analysis. Conserved motif, gene structure, and promoter cis-element analyses revealed high conservation within subfamilies. Transcriptome profiling showed distinct expression patterns across branches under different growth conditions, and ZjTBL23 was highly expressed in robust branches. The ZjTBL23 promoter contains stress- and MYB-related cis-elements, linking its expression to both stem development and salt stress response. ZjTBL23 over-expression in Arabidopsis thaliana increased plant growth and stem thickness, whereas gene silencing in sour jujube led to thinner stems and weaker growth. Under salt stress, ZjTBL23 over-expression improved growth, whereas silencing reduced salt tolerance, indicating that ZjTBL23 positively regulates both stem structural strength and salt adaptation. The transcription factor ZjMYB1R1 directly binds to the ZjTBL23 promoter and activates its transcription, thereby mediating stem strength and salt tolerance through the ZjMYB1R1–ZjTBL23 module. Under salt stress, the transcription factor ZjMYB1R1 activated the ZjTBL23 promoter in a luciferase transactivation assay. ZjTBL23 was associated with both stem development and salt tolerance. These findings suggest that ZjTBL23 is involved in stem development and the salt stress response, they also provide new insights into the TBL family in jujube and identify valuable candidate genes for molecular breeding of salt-tolerant, strong-branch jujube varieties. However, whether the stem-thickening phenotype is directly linked to changes in cell wall polysaccharide acetylation/content and whether stem thickness itself contributes to salt tolerance require further investigation.",
+      "authors": [
+        "Xueqing Yan",
+        "Zhi Luo",
+        "Hanli Feng",
+        "Jianqing Huang",
+        "Changfeng Ai",
+        "Mengjun Liu",
+        "Xuan Zhao",
+        "Jiurui Wang"
+      ],
+      "venue": "BMC Plant Biology",
+      "published_date": "2026-12-21",
+      "doi": "10.1186/s12870-026-10293-3",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "arabidopsis",
+        "rice"
+      ],
+      "methods": [
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1186/s12870-026-10293-3",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1186/s12870-026-10293-3",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_1be23bb758c4",
+      "title": "Transcriptome analysis revealed lncRNA-associated networks in tomato responses to ascorbic acid under saline-alkaline stress",
+      "abstract": "Background Saline-alkaline stress limits tomato (Solanum lycopersicum L.) growth and productivity. Although ascorbic acid (AsA) contributes to plant tolerance to saline-alkaline stress, the role of long non-coding RNAs (lncRNAs) in AsA-associated responses remains poorly understood. Results We investigated physiological and transcriptomic responses in tomato seedlings exposed to saline-alkaline stress (AS), AsA alone, or combined AS and AsA treatment (AS_AsA). After AS treatment, at 4 h and 8 h, increased malondialdehyde and hydrogen peroxide contents, elevated superoxide production, and increased relative electrical conductivity were observed. AsA partially alleviated these effects, although physiological injury remained evident under AS_AsA treatment. Transcriptomic responses were analyzed by RNA sequencing at 4 and 8 h. We integrated differential expression analysis, target prediction, functional enrichment analysis, and weighted gene co-expression network analysis (WGCNA) to identify candidate lncRNA-associated networks. A total of 3,817 lncRNAs and 26,115 mRNAs were identified. Transcriptomic responses were time dependent, with more extensive changes at 8 h than at 4 h. Based on their expression patterns, lncRNAs were classified into four categories, including AS-responsive, Opposite-response, Enhanced, and Combined. Their predicted targets were associated with oxidative stress responses, protein phosphorylation, plant hormone signaling, and MAPK signaling. Integration of WGCNA with cis - and trans -target prediction identified 46 candidate lncRNA-mRNA associations involving 35 lncRNAs and 43 mRNAs. The associated mRNAs were enriched in functions related to redox homeostasis, phenylpropanoid biosynthesis, peroxidase activity, and stress signaling. RT-qPCR analysis of selected lncRNAs and associated mRNAs confirmed expression patterns consistent with the RNA-seq results. Conclusions These findings identify candidate lncRNA-mRNA associations potentially involved in redox homeostasis and stress responses. The functions of these lncRNAs and their regulatory relationships with the associated mRNAs require further experimental validation.",
+      "authors": [
+        "Weilin Cao",
+        "Liming Gan",
+        "Xiaoyu Du",
+        "Ying Li",
+        "Yuting Sheng",
+        "Hongxia Zhang"
+      ],
+      "venue": "BMC Genomics",
+      "published_date": "2026-12-21",
+      "doi": "10.1186/s12864-026-13662-2",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1186/s12864-026-13662-2",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1186/s12864-026-13662-2",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_5654391f5ea0",
+      "title": "Green Synthesis of Silver Nanoparticles Using Acacia origena Leaf Extract: Antifungal Activity and Phytotoxicity",
+      "abstract": "This study synthesized silver nanoparticles (AgNPs) using Acacia origena leaf extract and evaluated their physicochemical properties, antifungal activity, DPPH radical-scavenging activity, and effects on healthy tomato plants. Eight phenolic compounds were tentatively identified by HPLC, with gallic acid, chlorogenic acid, and rutin showing the highest concentrations. The AgNP suspension exhibited an absorption maximum near 430 nm, and the XRD reflections matched those of face-centred cubic silver. TEM showed mainly spherical and quasi-spherical particles with a mean diameter of 30.2 ± 4.6 nm. Radial-growth inhibition increased with AgNP concentration in all six tested fungi. At 100 µg/mL, inhibition was highest for Botrytis cinerea (85.10 ± 0.20%), followed by Alternaria alternata (82.27 ± 0.38%), and lowest for Aspergillus niger (70.23 ± 0.32%). Reported MIC endpoints ranged from 50 to 100 µg/mL. At 80 µg/mL, AgNPs showed 64.4 ± 0.4% DPPH scavenging, compared with 80.9 ± 0.5% for ascorbic acid. Sections of B. cinerea exposed to 50 µg/mL AgNPs for 24 h showed irregular cell boundaries, cytoplasmic disorganization, and vacuolation. Tomato plants showed no visible injury at 25 µg/mL, while chlorosis, necrosis, and wilting were reported at higher concentrations. These findings show in vitro antifungal activity alongside concentration-dependent foliar injury and support further evaluation in plant disease assays.",
+      "authors": [
+        "Tarad Abalkhail",
+        "Emad Abada",
+        "Norah S. Alothman",
+        "Rasha M. Alzayed",
+        "Sondos A. Alhajouj",
+        "Khatib Sayeed Ismail",
+        "Rania A. Henawi",
+        "Reham M. Elbaz",
+        "Nashwa Mohammed Alahmar",
+        "Ibrahim Y. Y. Sumaily",
+        "Shereen Magdy Korany"
+      ],
+      "venue": "Inorganics",
+      "published_date": "2026-12-21",
+      "doi": "10.3390/inorganics14120331",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.mdpi.com/2304-6740/14/12/331/pdf",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.3390/inorganics14120331",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_36cb9888e6ee",
+      "title": "Fluorescence-Activated Sorting of Native Human Nucleoli",
+      "abstract": "The nucleolus is a dynamic, membraneless nuclear structure central to ribosome biogenesis, RNA processing, and stress sensing, yet much of its biology remains poorly understood. While formaldehyde-fixed nucleoli from Arabidopsis thaliana can be sorted by FACS (a method termed FANoS), no comparable technology is available for mammalian cells yet. Building on this foundation, we here describe mammalian native FANoS (mn-FANoS), a method that uses fluorescence-activated sorting to map the nucleolar proteome in a sample of interest. When applying mn-FANoS to human breast cancer (BC)-derived MCF-7 cells, we identified numerous factors not previously linked to the nucleolus. Three of them (SPATS2, BUD13, and Caspase 14) were validated by Western blotting and confocal microscopy, and correlate with disease outcome in BC. Using the well-established nucleolar modifier actinomycin D for a proof of concept, mn-FANoS also enabled the quantification of nucleolar protein dynamics. Given this flexible applicability in mapping approaches and functional analyses, we anticipate mn-FANoS to become a useful tool for the investigation of mammalian nucleoli.",
+      "authors": [
+        "Daniel Constantin",
+        "Iman Rostami",
+        "Thorsten Schaefer"
+      ],
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "published_date": "2026-12-21",
+      "doi": "10.64898/2026.12.16.774139",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [
+        "Proteomics"
+      ],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.64898/2026.12.16.774139",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.64898/2026.12.16.774139",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_4dce2d76f9c0",
+      "title": "Profiling Tissue-Specific Nuclear Transcriptomes From Arabidopsis Floral Tissues Using Fluorescent Marker Lines",
+      "abstract": null,
+      "authors": [
+        "Siye Chen",
+        "Kerstin Kaufmann"
+      ],
+      "venue": "BIO-PROTOCOL",
+      "published_date": "2026-12-21",
+      "doi": "10.21769/bioprotoc.5955",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.21769/bioprotoc.5955",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.21769/bioprotoc.5955",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_23df86b73909",
+      "title": "Design and testing of a UAV-based precision granular fertilizer delivery system for rice",
+      "abstract": "Introduction Unstable spreading, insufficient fertilizer deposition beneath the flight path of the unmanned aerial vehicle (UAV), and inconsistent distribution uniformity remain challenges in UAV-based granular fertilizer application for rice. To address these issues, a precision granular fertilizer delivery system was developed for UAV-based rice fertilization. Methods The system adopts a modular configuration in which a delivery disc regulates the initial trajectory of fertilizer particles, allowing the fertilizer to be directed toward the area beneath the flight path. An adaptive proportional–integral–derivative (PID) controller based on a radial basis function (RBF) neural network was also incorporated to regulate the key actuators and improve the dynamic response and operational stability of the system. ANSYS-EDEM coupled simulations were conducted to examine the movement of granular fertilizer particles under airflow. The effects of the main operating parameters on delivery performance were then investigated through indoor, outdoor UAV, and field fertilization experiments in a rice paddy. Results Simulation results show that the RBF-PID controller achieved a response time of 0.018 s and an overshoot of 1.73%, demonstrating rapid and stable rotational-speed regulation of the delivery-disc drive motor under simulated conditions. Experiment results show that among the tested parameters, delivery-disc rotational speed had the greatest effect on fertilizer distribution uniformity, followed by disc opening and conveying-air velocity, whereas UAV flight height and flight speed had relatively minor effects. The suitable operating parameters identified from the field experiment were a delivery-disc rotational speed of 800 r·min⁻¹, a disc opening of 40%, and a conveying-air velocity of 20 m·s⁻¹. Under this combination, the coefficient of variation of fertilizer distribution was 12.73%. Discussion The results suggest that the proposed system can improve the directional delivery and spatial uniformity of granular fertilizer applied by UAVs, providing a technical basis for precision fertilizer application and the development of intelligent fertilization equipment for rice production.",
+      "authors": [
+        "Yuzhou Liu",
+        "Hongyang Zhou",
+        "Yingxi Chen",
+        "Luping Cheng",
+        "Chunling Chen",
+        "Huiduo Yu",
+        "Li Ji",
+        "Zia Ul Haq Muhammad",
+        "Weixiang Yao"
+      ],
+      "venue": "Frontiers in Plant Science",
+      "published_date": "2026-12-21",
+      "doi": "10.3389/fpls.2026.2020362",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2020362/pdf",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.3389/fpls.2026.2020362",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_41c545e7399e",
+      "title": "Hirschmanniella spinicaudata (Schuurmans-Stekhoven) Luc & Goodey. [Distribution map].",
+      "abstract": "A new distribution map is provided for Hirschmanniella spinicaudata (Schuurmans-Stekhoven) Luc & Goodey. Chromadorea: Rhabditida: Pratylenchidae. Hosts: rice (Oryza sativa).",
+      "authors": [
+        "CABI",
+        "EPPO"
+      ],
+      "venue": "Distribution Maps of Plant Diseases",
+      "published_date": "2026-12-21",
+      "doi": "10.1079/dmpd.2026.0951",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1079/dmpd.2026.0951",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_a3034f2b4052",
+      "title": "Sea rice (Oryza sativa L.) husk extract ameliorates gut microbiota dysbiosis and hepatic metabolic disorders in high-fat diet/streptozotocin-induced type 2 diabetic mice",
+      "abstract": "Numerous studies have shown that rice husk is rich in various bioactive secondary metabolites, some of which exhibit hypoglycemic activity in vitro. However, whether the metabolites produced in the husk of sea rice ( Oryza sativa L.) husk extract (SRHE) under salt stress conditions possess antidiabetic activity remains unknown. In this study, a T2DM mouse model was established, and combined analyses of gut microbiota 16S rRNA sequencing and liver untargeted metabolomics were performed. Our results demonstrated that sea rice exerted significant therapeutic effects by effectively regulating glucose and lipid metabolism disorders, alleviating liver injury, restoring intestinal barrier integrity, reducing oxidative stress levels, and suppressing inflammatory responses. Meanwhile, SRHE significantly modulated multiple endogenous metabolites and reversed gut microbiota dysbiosis in T2DM mice. Furthermore, correlation analysis revealed significant associations between specific gut microbiota, hepatic metabolites, and multiple metabolic pathways. In conclusion, this study provides a scientific basis for the further development and application of sea rice husk as an agricultural byproduct.",
+      "authors": [
+        "Gui-Xin Wu",
+        "Qin-Yan Gu",
+        "Zhi-Zhu Ke",
+        "Deng Pei-lin",
+        "Xuan-Zheng Shen",
+        "MinYang",
+        "Jia‐Le Song",
+        "J.J. Li"
+      ],
+      "venue": "Journal of Functional Foods",
+      "published_date": "2026-12-21",
+      "doi": "10.1016/j.jff.2026.107636",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.1016/j.jff.2026.107636",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.jff.2026.107636",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_2808e0c2a1d8",
+      "title": "Microbial Symbiosis for Sustainable Tomato Cultivation",
+      "abstract": "Tomato (Solanum lycopersicum L.) cultivation faces challenges related to sustainability, food security, and mitigation of environmental impacts, which has driven the search for biological strategies capable of reducing dependence on synthetic inputs. This systematic review aimed to analyze the synergistic interactions between arbuscular mycorrhizal fungi (AMF) and effective microorganisms (EM), including formulations such as liquid bokashi and TMT, in strengthening sustainable tomato cultivation. The search was conducted in PubMed, Scopus, Web of Science, ScienceDirect, Google Scholar, and SciELO databases, following the PRISMA protocol (Preferred Reporting Items for Systematic Reviews and Meta-Analyses). After screening, 26 studies were included in the qualitative analysis. The results indicate that AMF expand the uptake of water and low-mobility nutrients, especially phosphorus, while EM contribute to nutrient cycling, production of bioactive metabolites, and pathogen suppression. Evidence suggests that co-inoculation of AMF and EM can generate synergistic effects on biomass, nutrient acquisition, and tolerance to biotic and abiotic stresses. However, methodological heterogeneity among studies and the lack of standardization of liquid bokashi/TMT formulations limit the generalization of results. It is concluded that the integration of AMF and EM represents a promising strategy for sustainable tomato production, although standardized and long-term studies are needed to validate their effectiveness under field conditions. Keywords: Rhizosphere. Arbuscular mycorrhizal fungi. Effective Microorganisms. Sustainable Agriculture. Resumo O cultivo do tomateiro (Solanum lycopersicum L.) enfrenta desafios relacionados à sustentabilidade, à segurança alimentar e à mitigação de impactos ambientais, o que tem impulsionado a busca por estratégias biológicas capazes de reduzir a dependência de insumos sintéticos. Esta revisão sistemática teve como objetivo analisar as interações sinérgicas entre fungos micorrízicos arbusculares (FMAs) e microrganismos eficientes (MEs), incluindo formulações como bokashi líquido e TMT, no fortalecimento do cultivo sustentável de tomate. A busca foi realizada nas bases PubMed, Scopus, Web of Science, ScienceDirect, Google Acadêmico e SciELO, seguindo o protocolo PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses). Após a triagem, 26 estudos foram incluídos na análise qualitativa. Os resultados indicam que os FMAs ampliam a absorção de água e nutrientes pouco móveis, especialmente fósforo, enquanto os MEs contribuem para a ciclagem de nutrientes, a produção de metabólitos bioativos e a supressão de patógenos. Evidências sugerem que a co-inoculação de FMAs e MEs pode gerar efeitos sinérgicos sobre a biomassa, a aquisição de nutrientes e a tolerância a estresses bióticos e abióticos. No entanto, a heterogeneidade metodológica dos estudos e a ausência de padronização das formulações de bokashi líquido/TMT limitam a generalização dos resultados. Conclui-se que a integração de FMAs e MEs representa uma estratégia promissora para a sustentabilidade da produção de tomate, embora sejam necessários estudos padronizados e de longo prazo para validar sua eficácia em condições de campo. Palavras-chave: Rizosfera. Fungos Micorrízicos Arbusculares. Microrganismos Eficientes. Agricultura Sustentável.",
+      "authors": [
+        "Leandro de Oliveira Silva",
+        "Leopoldo Sussumu Matsumoto",
+        "Emília de Paiva Porto",
+        "Marcos Augusto Alves da Silva",
+        "Denis Sato",
+        "Diego Resende Rodrigues",
+        "Oriel Tiago Kölln",
+        "Petrônio Pinheiro Porto",
+        "Laís Belan MORAES"
+      ],
+      "venue": "Ensaios e Ciência C Biológicas Agrárias e da Saúde",
+      "published_date": "2026-12-21",
+      "doi": "10.17921/1415-6938.2026v30n3p520-535",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://seer.pgsscogna.com.br/ensaioeciencia/article/view/15333",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.17921/1415-6938.2026v30n3p520-535",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_3e7552d40482",
+      "title": "Excess-Capacity Section 301 Tariffs: What the Proposed Duties Mean for U.S. Food and Farm Input Imports",
+      "abstract": "The December 2026 NDSU Agricultural Trade Monitor assesses the implications of proposed excess-capacity Section 301 tariffs for U.S. agricultural and food imports and farm inputs. Using 2024 U.S. import weights and the proposed and alternative rates for 14 economies, the report estimates that average tariffs would rise from 7.2 percent to 8.5–10.8 percent for agricultural and food products excluding sugar and from 7.9 percent to 9.1–11.1 percent for agricultural inputs. The analysis accounts for existing tariff layers and exemptions that shape the estimated increases across economies and products. China would face the largest increases, with average tariffs rising from 15.5 percent to at least 23.3 percent for agricultural and food imports and from 16.0 percent to at least 26.4 percent for agricultural inputs. The report identifies rice, wine, essential oils, and agricultural chemicals, particularly herbicides, as among the most exposed products. It also finds that coffee, cocoa, bananas, beef, fertilizers, and tractors would see little or no change. The report concludes by discussing uncertainty over final rates and exemptions, including the January 2027 public comment and hearing process and ongoing trade negotiations.",
+      "authors": [
+        "Jiyeon Kim",
+        "Shawn Arita",
+        "Sandro Steinbach"
+      ],
+      "venue": "AgEcon Search (University of Minnesota, USA)",
+      "published_date": "2026-12-21",
+      "doi": "10.22004/ag.econ.419097",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.22004/ag.econ.419097",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.22004/ag.econ.419097",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_429b8e1274c3",
+      "title": "Vegetable Seed Quality Assessment Toolkit: Technical Project Preview and Documentation (Excel Workbook v4.3)",
+      "abstract": "Technical documentation and static preview of the Vegetable Seed Quality Assessment Toolkit (Excel Workbook v4.3), an Excel-based decision-support tool developed for organizing daily seed germination observations, performing data quality control, calculating germination indicators, and preparing descriptive seed-lot comparisons. The workbook includes 16 worksheets, automated row- and replicate-level quality-control checks, a pre-report QA checklist, statistical summaries, dynamic charts, and a 16-scenario validation matrix. Its synthetic tomato demonstration dataset illustrates how seed lots with similar final germination percentages can differ in germination timing and speed. Selected numerical calculations have been independently cross-checked in Python. Software compatibility verification remains pending. This project is intended for internal horticultural R&D, technical evaluation, and seed-testing data organization. It is a demonstration and decision-support tool, not an accredited seed-testing system, official certification, or a substitute for applicable ISTA or AOSA procedures. The accompanying PDF provides a technical overview of the workbook architecture, analytical indicators, quality-control logic, validation evidence, limitations, and potential development directions.",
+      "authors": [
+        "Omid Askari‐Khorasgani"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-21",
+      "doi": "10.5281/zenodo.25498494",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.5281/zenodo.25498494",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.5281/zenodo.25498494",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_67de7f6e581a",
+      "title": "Targeted Profiling of Phenolics and Anthocyanins for the Identification of the Core Subset in Black Rice Accessions",
+      "abstract": "Background and Objectives Black rice, with colored pericarp, exhibits nutritional and medicinal properties owing to its diverse metabolites. Based on our earlier study of agro‐morphological trait assay diversity on global black rice germplasm, we selected 13 high‐yielding Indian black rice accessions. The present study assessed mineral, anthocyanin, and phenolic contents to evaluate the potential of these black rice accessions in furtherance of enrichment of core/mini‐core subsets with key metabolites. Findings High concentrations of Zn and Fe were found in all accessions, with maximum values in Wahong Chachao (Zn‐2.1 mg/100 g) and IC524931 (Fe‐2.29 mg/100 g). All 12 anthocyanins and 17 phenolic compounds analyzed by LCMS were present in all the accessions. Cyanidin‐3‐glucoside, cyanidin‐3,5‐diglucoside and cyanidin were most abundant, while malvidin was the least abundant anthocyanin. Highest values for the anthocyanins were observed in Wahong Chachao followed by Kotha Chahao‐1. Conclusion These high‐yielding, metabolically diverse accessions provide a valuable germplasm resource for a black rice breeding program aimed at development of nutritionally beneficial elite cultivars.",
+      "authors": [
+        "Dhananjay Raturi",
+        "Manisha Sharma",
+        "Riddhima Singh",
+        "Sagar Ruhal",
+        "Apekshita Singh",
+        "Arman Mahmoudi",
+        "S. N. Raina"
+      ],
+      "venue": "Cereal Chemistry",
+      "published_date": "2026-12-21",
+      "doi": "10.1002/cche.70143",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1002/cche.70143",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_ef42c69c8e3a",
+      "title": "The Roles and Mechanisms of Plant Growth-Promoting Rhizobacteria in the Selenium Biofortification of Crops",
+      "abstract": "Selenium (Se) is an essential trace element for humans. Adequate Se intake increases antioxidant activity, improves immune function and helps prevent Se-deficiency disorders such as Keshan disease. Agronomic biofortification of crops is an effective means of improving the Se status of human populations. Plant growth-promoting rhizobacteria (PGPR) can stimulate the uptake, translocation and organic transformation of soil Se in crops through several mechanisms, including phosphorus solubilization, siderophore production, phytohormone secretion, and changes in Se valence. Therefore, PGPR may have a role in Se biofortification. This article provides an overview of the definition, identification characteristics, and mechanisms by which PGPR promotes Se biofortification and organic transformation in crops. In particular, the performance and characteristics of some PGPR that promote Se biofortification in crops in recent years were conducted. These crops and PGPR mainly involved wheat (Pseudomonas sp. R8; Bacillus pichinotyi YAM2), rice (Priestia sp. LWS1), maize (Cedecea neteri B71; Paraburkholderia fungorum PMS-05), soybean (Pseudomonas rhizovicinus M30-35), pak choi (Agrobacterium sp T3F4; Enterobacter sp. EG16), and so on. It also identifies the principal constraints: the small number of characterized strains, an incomplete understanding of how Se is converted into plant-available forms, and a lack of field validation. Future work should extend the screening and identification of suitable PGPR, elucidate the underlying mechanisms, develop effective inoculants, and validate their performance in the field.",
+      "authors": [
+        "Shuhe Wei",
+        "Huiping Dai",
+        "Brett Harvey Robinson",
+        "Lidia Skuza",
+        "Jianming Xue"
+      ],
+      "venue": "Agriculture",
+      "published_date": "2026-12-21",
+      "doi": "10.3390/agriculture16242819",
       "pmid": null,
       "pmcid": null,
       "source": "openalex",
@@ -143,13 +703,262 @@
         "rice"
       ],
       "methods": [
-        "Proteomics"
+        "Agrobacterium"
       ],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://ejournal.yasin-alsys.org/AJBMBR/article/download/12933/9568/12933.pdf",
+      "oa_url": "https://www.mdpi.com/2077-0472/16/24/2819/pdf",
       "preprint_url": null,
-      "publisher_url": "https://doi.org/10.58578/ajbmbr.v4i1.12933",
+      "publisher_url": "https://doi.org/10.3390/agriculture16242819",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_361adef0a275",
+      "title": "AaPR1C, a salicylic acid-responsive PR1 protein from Artemisia annua, enhances salt and osmotic stress tolerance and pathogen resistance in Arabidopsis",
+      "abstract": "Pathogenesis-related protein 1 (PR1) proteins are associated with plant defense, but the contributions of individual members from Artemisia annua to abiotic stress tolerance and pathogen resistance remain poorly understood. Here, we characterized the PR1 family in Artemisia annua and investigated the functions of the salicylic acid (SA)-responsive member AaPR1C through heterologous overexpression in Arabidopsis thaliana and in vitro antimicrobial assays. Sixteen PR1 genes were identified, and expression profiling revealed pronounced induction of AaPR1C following SA treatment. Overexpression of AaPR1C alleviated NaCl- and mannitol-induced inhibition of root elongation, supporting enhanced tolerance to salt and osmotic stress. The overexpression lines also developed smaller lesions following Sclerotinia sclerotiorum infection and showed lower relative Pseudomonas syringae pv. tomato DC3000 DNA abundance after bacterial challenge. In vitro, recombinant His-SUMO-AaPR1C inhibited the growth of Escherichia coli, Pseudomonas syringae pv. tomato DC3000, and Staphylococcus aureus and suppressed the mycelial growth of Sclerotinia sclerotiorum. Together, these findings provide functional evidence that an SA-responsive PR1 member from Artemisia annua can enhance both abiotic stress tolerance and pathogen resistance when expressed in Arabidopsis. The antimicrobial activity of the recombinant fusion protein further supports investigation of AaPR1C in plant defense. This study broadens the functional characterization of PR1 proteins by linking a single member to salt and osmotic stress tolerance as well as resistance to fungal and bacterial pathogens.",
+      "authors": [
+        "Jumin Liu",
+        "Junyi Han",
+        "Hanyin Sun",
+        "Ruiyi Zheng",
+        "Yan Chen",
+        "Boyu Liu",
+        "Yong Huang",
+        "Chengfang Tan"
+      ],
+      "venue": "Frontiers in Plant Science",
+      "published_date": "2026-12-21",
+      "doi": "10.3389/fpls.2026.2052504",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "arabidopsis",
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2052504/pdf",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.3389/fpls.2026.2052504",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_694e9811dbff",
+      "title": "P1.06 Radicle emergence test Rice",
+      "abstract": null,
+      "authors": [
+        "Razia Sultana",
+        "Keshavulu Kunusoth",
+        "L. V. Subbarao",
+        "Sheshumadhav Maganti"
+      ],
+      "venue": null,
+      "published_date": "2026-12-21",
+      "doi": "10.13140/rg.2.2.11551.60322",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.13140/rg.2.2.11551.60322",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_85548bc94ecd",
+      "title": "New 8-Hydroxylated Premutilins",
+      "abstract": "Heterologous expression of pleuromutilin biosynthetic genes from the Clitopilus passeckerianus ple biosynthetic gene cluster (BGC) was optimised in Aspergillus oryzae by the construction of a 5-way expression vector. Expression of ple4 (encoding geranylgeranyl diphosphate synthase, ggs), ple3 (cyclase, cyc), ple6 (P450-2) and coexpression of Asthmgr (unregulated hydroxymethylglutaryl CoA reductase) from Avena strigosa yielded 3-hydroxypremutilin 6 in a titre of 135 mg·L -1 and the shunt-metabolite 3,8-dihydroxypremutilin 9 (4.5 mg·L -1). Addition of ple5 (P450-1) then produced 3,11-dihydroxypremutilin 7 (213 mg·L -1) and the shunt 3,8,11-trihydroxypremutilin 10 (3.5 mg·L -1). Screening of six cytochrome P450 monooxygenase encoding genes from fungi in this background yielded a new hydroxylated premutilin in very low titre that could not be fully characterised. 3,11-Dihydroxypremutilin 7 was screened vs an in vitro Nicotiana benthamiana leaf disc system in which five plant oxygenase encoding genes had been separately expressed. AtCYP72A9 from Arabidopsis thaliana converted 7 to 3,8,11-trihydroxypremutilin 10, in N. benthamiana, but not when produced in the A. oryzae production platform.",
+      "authors": [
+        "Yuechen Jiang",
+        "Ahmed Arafa",
+        "Jakob Franke",
+        "Jennifer Gerke",
+        "Russell John Cox"
+      ],
+      "venue": "ChemRxiv",
+      "published_date": "2026-12-21",
+      "doi": "10.26434/chemrxiv.15014572/v1",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "arabidopsis",
+        "tobacco"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15014572/v1",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.26434/chemrxiv.15014572/v1",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_1cf96f6c4596",
+      "title": "Nicotiana pan-genome provides insights into nicotine biosynthesis and BBL gene evolution",
+      "abstract": "Background The genus Nicotiana (Solanaceae), encompassing over 100 species, possesses a genus-specific nicotine biosynthesis pathway fulfilling vital roles in induced defense and ecological adaptation. Despite the great utility of pan-genome analyses for characterizing interspecific genetic diversity, identifying key genes, and dissecting adaptive evolutionary mechanisms, Nicotiana has no available pan-genome. Results Here, we constructed a gene-based pan-genome for the genus Nicotiana from six proteomes. This resource resolved fine-scale phylogenetic relationships and revealed that allotetraploidy drove gene family expansions in N. benthamiana and N. tabacum. In nicotine metabolism, a genus-specific duplication expanded the berberine bridge enzyme-like (BBL) family. Phylogenetic analyses showed that BBL proteins in clade 1–1 uniquely conserved C-terminal motifs adjacent to the substrate-binding domain, and this conservation may underpin functional divergence in nicotine ring conjugation. Clade 1–1 BBL sequences exhibited intron loss and possessed a distinct distribution of cis -acting elements in their promoters compared with other members of this gene family. These data demonstrate that BBL gene duplication and specialization underpin nicotine metabolic innovation across Nicotiana. Conclusions Collectively, our Nicotiana pan-genome resource establishes a framework for deciphering the genetic basis of specialized metabolism and BBL gene family evolution. It sheds light on how gene duplication and regulatory specialization drove the evolutionary trajectory of nicotine biosynthesis, offering valuable insights for tobacco breeding and metabolic engineering.",
+      "authors": [
+        "Keliang Tao",
+        "Zhuo Wei",
+        "Xinyi Wang",
+        "Jie Zhu",
+        "Han Hu",
+        "Cai Feng",
+        "Zitai Yue",
+        "Ziang Hu",
+        "Jugou Liao",
+        "Jinran Dai",
+        "Suiyun Chen"
+      ],
+      "venue": "Research Square",
+      "published_date": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11926370/v1",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "tobacco"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.researchsquare.com/article/rs-11926370/v1.pdf?c=1797849790000",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.21203/rs.3.rs-11926370/v1",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_766754cef782",
+      "title": "Biocompatible secondary metabolites from the endophytic fungus Alternaria alstroemeriae promote in vitro rhizogenesis without tissue browning in Oryza sativa L",
+      "abstract": "Plant tissue culture relies heavily on synthetic plant growth regulators to direct in vitro organogenesis; however, synthetic auxins incur high costs and frequently trigger tissue browning or supra-optimal root inhibition. Although saprophytic fungi also synthesize auxins, their organic extracts often contain thermostable phytotoxins that induce oxidative stress and explant necrosis under axenic conditions. In contrast, endophytic fungi coevolve to reside asymptomatically within living host tissues, producing biocompatible phytohormone metabolite complexes suited for micropropagation. Here, the endophytic fungal isolate Alternaria alstroemeriae (isolate LP3SS1), obtained from Lantana camara, was evaluated for indole-3-acetic acid (IAA) biosynthesis and in vitro rooting efficacy in rice (Oryza sativa L. cv. IR64). Submerged fermentation yielded a maximum spectrophotometric indole concentration of 0.1617 mg/mL at 2 mg/mL L-tryptophan supplementation before declining at higher doses. Authentic IAA and co-eluting metabolites were confirmed via Salkowski's assay, thin-layer chromatography (Rf = 0.815), Fourier-transform infrared spectroscopy, and high-performance liquid chromatography (quantifying 0.16945 mg/mL specific IAA). Column chromatography yielded a partially purified fraction (Fraction 4) with 2.3-fold indole enrichment (0.3708 mg/mL). When added to half-strength Murashige and Skoog medium at 0.5 mg/L total indole equivalents, the unfractionated crude extract significantly outperformed synthetic IAA and Fraction 4 in promoting in vitro rhizogenesis (2.5 cm root length; 17.9 roots/clump) while preventing synthetic IAA-induced leaf browning. These findings demonstrate that host-compatible endophytic metabolites act as synergistic, purification-free biostimulants for in vitro plant propagation",
+      "authors": [
+        "Beena DB",
+        "Aabha Sujit Humnabadkar",
+        "Bhavana Shruti Doddi",
+        "Janani Abirami Sriram"
+      ],
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "published_date": "2026-12-21",
+      "doi": "10.64898/2026.12.20.775666",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.64898/2026.12.20.775666",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.64898/2026.12.20.775666",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_407275fde512",
+      "title": "अखिल भारतीय ओपन-सोर्स जैविक धान सहभागी प्रजनन (PPB) नेटवर्क (2026) - प्रोटोकॉल दस्तावेज़ (हिंदी PDF)",
+      "abstract": "अखिल भारतीय ओपन-सोर्स जैविक धान सहभागी प्रजनन (PPB) नेटवर्क (2026) का पूर्ण हिंदी प्रोटोकॉल दस्तावेज़ (data_status = pre_field_protocol)। इसमें भारत के पाँच कृषि-पारिस्थितिक केंद्र (WB_TAM, PB_GUR, OD_KOR, CG_BAS, AS_SAL), 14% मानक नमी पर भार समीकरण (W_14 = W_m * (100 - M_m) / 86), BMC/PBR व PPV&FR प्रविष्टि, कॉपीलेफ्ट बीज शर्तें, FAO GLIS व Zenodo DOI प्रक्रिया और चार फील्ड-पूर्व नमूना चित्र शामिल हैं। Hindi edition of the pre-field registered protocol for the All-India Open-Source Organic Rice Participatory Plant Breeding (PPB) Network (2026). Companion records: Data Package (.zip) https://doi.org/10.5281/zenodo.25478142 | English Protocol PDF https://doi.org/10.5281/zenodo.25478752 | Bengali Protocol PDF https://doi.org/10.5281/zenodo.25481190 डेटा लाइसेंस / Data license: CC-BY 4.0 | बीज शर्त / Seed terms: ओपन-सोर्स कॉपीलेफ्ट (पेटेंट या एकमात्र PVP निषिद्ध)।",
+      "authors": [
+        "Sayandeep Das"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2026-12-21",
+      "doi": "10.5281/zenodo.25497599",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.5281/zenodo.25497599",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.5281/zenodo.25497599",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_2beac8336a4a",
+      "title": "Role of Stabilized Rice Bran Extract in Alleviating Obesity-Induced Oxidative Stress in Caenorhabditis elegans",
+      "abstract": "Obesity is a health concern associated with chronic oxidative stress and metabolic dysfunction. Natural extracts have gained attention as potential therapeutic agents due to their multi-targeted effects and safety profiles. Rice bran (RB), a byproduct of Oryza sativa L. milling, is rich in antioxidant phytochemicals including phenolic acids, γ-oryzanol and tocopherols, making it a promising candidate for managing obesity-induced oxidative damage. This study investigated the antioxidant and anti-obesity potential of stabilized rice bran extract (RBE) using glucose-induced obese Caenorhabditis elegans (C. elegans). Antioxidant activity was evaluated through survival assay under juglone-induced oxidative stress and intracellular reactive oxygen species (ROS) measurement. Green fluorescent protein (GFP) reporter assays were performed to assess abnormal dauer formation-16/forkhead box O (DAF-16/FOXO) and skinhead-1/nuclear erythroid-related factor-2 (SKN-1/Nrf2) signaling, as well as antioxidant gene expression, together with Nile Red staining to evaluate lipid accumulation. RBE enhanced survival under oxidative stress (p = 0.0008) and reduced ROS levels (p < 0.0001). Mechanistically, RBE promoted nuclear localization of the transcription factors DAF-16/FOXO and SKN-1/Nrf2, accompanied by increased expression of the antioxidant gene superoxide dismutase-3 (sod-3) (p < 0.0001), in addition to modulation of the downstream stress-response genes: glutamyl cysteine synthetase-1 (gcs-1) (p < 0.0001) and glutathione-S-transferase-4 (gst-4) (p < 0.0001). Additionally, RBE reduced intestinal lipid accumulation and delayed developmental growth. These findings demonstrate that stabilized RBE exerts significant antioxidant and lipid-lowering activities through conserved molecular pathways in C. elegans, highlighting its therapeutic potential for mitigating obesity-induced oxidative stress and supporting further investigation into its mechanisms and translational applications.",
+      "authors": [
+        "Zeina I. Eissa",
+        "Sara Thabit",
+        "Ola A. Heikal",
+        "Ingy M. Hashad"
+      ],
+      "venue": "Planta Medica",
+      "published_date": "2026-12-21",
+      "doi": "10.1055/a-3013-2746",
+      "pmid": "43223550",
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex",
+        "pubmed"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1055/a-3013-2746",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_02ec1fa51006",
+      "title": "Elasticity of Demand For Staple Food Products In Traditional Markets",
+      "abstract": "Rising retail prices of rice, sugar, and cooking oil in Indonesia’s traditional markets during 2021–2025 raise the question of how far households adjust the quantities they consume. This study estimates own-price, cross-price, and expenditure elasticities for these three staples using a panel of 31 provinces over five years (155 observations). Per capita consumption comes from the March National Socio-Economic Survey (Susenas), and retail prices come from Bank Indonesia’s Strategic Food Price Information Centre (PIHPS), which surveys traditional markets. A double-log demand model is estimated with pooled OLS and with province and year fixed effects, using cluster-robust standard errors. F-tests reject the pooled model, so the two-way fixed-effects model is the preferred specification. Rice demand is highly price-inelastic (0.038; not significant), sugar demand is the most responsive (−0.596; significant at 10% in the two-way model and at 5% in the province fixed-effects model), and cooking-oil demand is inelastic (−0.145; not significant). The large negative elasticities from pooled OLS mainly reflect regional differences in consumption patterns rather than price responses. Rice price increases therefore raise household food spending more than they reduce consumption, which makes price stabilisation in traditional markets a relevant instrument for protecting purchasing power.",
+      "authors": [
+        "Jancen Roland Patty"
+      ],
+      "venue": "International Journal of Science and Environment (IJSE)",
+      "published_date": "2026-12-21",
+      "doi": "10.51601/ijse.v6i4.968",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.51601/ijse.v6i4.968",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.51601/ijse.v6i4.968",
       "access_state": "oa_direct"
     },
     {
@@ -297,32 +1106,868 @@
       "access_state": "institutional_only"
     },
     {
-      "id": "paper_d4f0275a6c58",
-      "title": "Additive effects underlie Mendelian inheritance and contribute to crop heterosis",
-      "abstract": "Mendel focused on \"dominant\" characters but left \"intermediate\" ones in his study, and the genetic basis of these intermediate phenotypes has remained largely unexplored. Here, we use genotypic data from four genes-OsMADS1, IPA1, Ghd7, and SiSD1-to investigate the inheritance patterns in rice and foxtail millet. We show that the fundamental inheritance patterns of these genes are additive effects on both component and compound traits in hybrids, whereas additive effects involving at least two genes generate non-additive effects on compound traits such as yield. We propose that only optimal balances of reciprocal inequality in parental contributions to component traits generates overdominant effects on compound traits, and we suggest that \"A+\" and \"A-\" notation more accurately represents these genes than \"A\" and \"a\". Our findings clarify the relationship between additive and non-additive effects and guide the utilization of heterosis in hybrid breeding.",
+      "id": "paper_a49662e01b1e",
+      "title": "SPTP1 exhibits substrate-selective activity toward C20 aliphatic precursors and promotes polarized suberin deposition in roots.",
+      "abstract": "Suberin lamellae (SLs) are primary extracellular barriers in plants that regulate mineral and water transport through endodermal cell layers. Suberin deposition in the root endodermis and stele is essential for plant responses to abiotic and biotic stresses, but the mechanism underlying the transport of suberin precursors remains unclear. Here, we report a polarized suberin deposition phenotype in the endodermis of Arabidopsis roots. We identified the plasma membrane-localized protein SPTP1, which promotes polarized suberin deposition. Protoplast assays revealed substrate-selective SPTP1-dependent activity toward C20 aliphatic compounds, which was impaired by the G17L substitution. SPTP1 was also associated with p -coumaric acid-related precursor homeostasis. Under normal conditions, SPTP1 regulates suberin thickness, while under NaCl stress, it is associated with an increased proportion of suberized cells. We further identified AtERF106 as a transcriptional repressor of SPTP1 , linking salinity signaling to the SPTP1-dependent control of suberin deposition. These findings define a substrate-selective and transcriptionally regulated module that connects suberin precursor handling to polarized endodermal barrier formation.",
       "authors": [
-        "Dan, Z.",
-        "Chen, Y."
+        "Lou X",
+        "Ren L",
+        "Cao X",
+        "Wang J",
+        "Chen Y",
+        "Wang Y",
+        "Chen A",
+        "Wei X",
+        "Mi L",
+        "Tian Y",
+        "Zhang T",
+        "Wang D"
       ],
-      "venue": "bioRxiv",
-      "published_date": "2026-12-08",
-      "doi": "10.64898/2026.11.12.766085",
-      "pmid": null,
-      "pmcid": null,
-      "source": "biorxiv",
+      "venue": "Science advances",
+      "published_date": "2026-12-18",
+      "doi": "10.1126/sciadv.aeb4157",
+      "pmid": "43210871",
+      "pmcid": "PMC13885360",
+      "source": "europepmc",
       "sources": [
-        "biorxiv"
+        "europepmc"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://europepmc.org/articles/PMC13885360",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1126/sciadv.aeb4157",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_9cfe81ea178c",
+      "title": "A plant-specific microtubule plus-end accumulating protein, coiled-coil microtubule-associated protein 4, suppresses microtubule catastrophe.",
+      "abstract": "Microtubules are essential structures for controlling cell division and the direction of elongation. Microtubule polymerization and depolymerization are controlled in part by proteins that bind to microtubule ends. Here, we report that coiled-coil microtubule-associated 4 protein (CCMA4) accumulates at the plus ends of cortical microtubules during growth in Arabidopsis thaliana. By contrast, CCMA1 was reported previously to bind all along the microtubule. In the A. thaliana genome, CCMA4 is part of a four-member family; CCMA1 is most similar to CCMA2, and CCMA3 is most similar to CCMA4. The ccma quadruple and double mutants (ccma3/ccma4 and ccma1/ccma2) had cortical microtubules with higher growth rates and catastrophe frequency than those of the wild type. These results suggest that CCMA4 binds to microtubule plus ends and suppresses growth rate and catastrophe. These activities of CCMA are opposite to animal and plant MAP215 family that promotes both microtubule elongation and catastrophe. It has been proposed that MAP215 family promotes growth rate and induces unstable microtubule structures, which trigger catastrophe at the microtubule plus end. Based on the hypothesis, we proposed that CCMA reduced microtubule growth and suppresses catastrophe. To our knowledge, proteins with suppressive effects similar to the CCMA family have not been reported in animals or fungi, suggesting that plant microtubules are regulated by a unique mechanism.",
+      "authors": [
+        "Shimizu H",
+        "Itoh M",
+        "Takei T",
+        "Hamada T"
+      ],
+      "venue": "Plant & cell physiology",
+      "published_date": "2026-12-17",
+      "doi": "10.1093/pcp/pcag173",
+      "pmid": "43209079",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/pcp/pcag173",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_23f02c0fa893",
+      "title": "CNGC10 restricts HKT1 transport activity to coordinate root-to-shoot sodium partitioning.",
+      "abstract": "Regulating long-distance sodium (Na + ) transport is crucial for plant salt adaptation. Although the Na + -permeable channel HKT1 retrieves Na + from the xylem to protect photosynthetic tissues, how its activity is fine-tuned remains elusive. Here, we investigated how the cyclic nucleotide-gated channel CNGC10 regulates HKT1 under salt stress in Arabidopsis thaliana. We combined genetic and physiological analyses, protein interaction and localization assays, Xenopus laevis oocyte electrophysiology, and protein and transcript analyses to characterize CNGC10-HKT1 regulation. CNGC10 negatively regulates HKT1. Specifically, CNGC10 loss enhances salt tolerance and reduces shoot Na + accumulation, whereas its overexpression increases salt sensitivity in an HKT1-dependent manner. Mechanistically, CNGC10 physically interacts with HKT1 at the plasma membrane, and its transmembrane domain suffices to mediate interaction and suppress HKT1-mediated Na + currents in oocytes. Furthermore, salt stress triggers proteasome-dependent CNGC10 degradation without detectably altering its transcript levels. Thus, salt-induced CNGC10 degradation relieves transmembrane domain-mediated HKT1 inhibition to promote xylem Na + retrieval, linking salt-responsive protein turnover to root-to-shoot Na + partitioning. This regulatory module provides a framework for identifying the upstream salt signals and degradation machinery that control CNGC10 turnover, and for determining whether CNGC10-HKT1 coupling is conserved in crops.",
+      "authors": [
+        "Dong Y",
+        "Liu L",
+        "Feng B",
+        "Hong Y",
+        "Li S",
+        "Gao L",
+        "Wang W",
+        "Sun Y",
+        "Tian W",
+        "Luan S",
+        "Hou C",
+        "Li L"
+      ],
+      "venue": "The New phytologist",
+      "published_date": "2026-12-17",
+      "doi": "10.1111/nph.71847",
+      "pmid": "43206331",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/nph.71847",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_2f006d108dfa",
+      "title": "Autophagy networks as translational targets for crop growth, development and resilience.",
+      "abstract": "Macroautophagy and microautophagy are evolutionarily conserved catabolic processes essential for maintaining cellular homeostasis by recycling damaged organelles and denatured proteins in plants. The core autophagy machinery has been studied in detail in model organisms such as Arabidopsis thaliana. However, applying the knowledge gained in model organisms to agriculturally and economically valuable crops is critical if we are to safeguard global food security amid rapid climate change. We employed a bibliometric-assisted method to analyze 498 crop-specific studies on autophagy. The results show that research on crop autophagy has grown rapidly since 2015 with several key trends which we organised into themes to guide this review. Notable is the description of how autophagy-related genes are identified and characterized across diverse crops and how their functional diversification may shape different traits. Central is how complex regulatory networks may control the induction and progression of autophagic flux. These regulators include reactive oxygen species and phytohormones, which act as signaling sensors, as well as the opposing energy-sensing hubs SnRK1 and TOR. We also reveal how selective autophagy receptors mitigate proteotoxic stress and elucidate the arms race in crop-pathogen interactions, where autophagy may serve as both a primary defense mechanism and a target for viral subversion. Then, we emphasize the need to understand how transcription factors and SNARE complexes may regulate cargo recognition, autophagosome formation, and vacuole fusion in crops. Hence, we propose that leveraging autophagy through synthetic or bioengineering approaches is vital for developing the next generation of resilient, highly productive cultivars for sustainable agriculture.",
+      "authors": [
+        "Mgbechidinma CL",
+        "Jiang L"
+      ],
+      "venue": "Plant communications",
+      "published_date": "2026-12-16",
+      "doi": "10.1016/j.xplc.2026.102260",
+      "pmid": "43200606",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.xplc.2026.102260",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_79884533b2e9",
+      "title": "Decoding low-nitrogen regulation of photosynthetic machinery and electron transport in contrasting rice varieties.",
+      "abstract": "Nitrogen (N) is a vital macronutrient for rice (Oryza sativa L.) cultivation, yet conventional varieties exhibit considerably low nitrogen-use efficiency (NUE), severely limiting global agricultural sustainability. To elucidate the molecular mechanisms conferring tolerance to N deficiency, this study investigated the stage-specific regulation of the light-harvesting and electron transport proteins in two contrasting rice varieties, viz., the N-efficient Vikramarya (V1) and the N-inefficient Aditya (V2). Plants were subjected to optimal (N-100%) and low-N (N-50%) conditions, and leaf tissues were analyzed across four critical growth stages (6th tiller, flag leaf, booting, and panicle) utilizing parallel gel-based (2D-GE) and gel-free (LC-MS) proteomic approaches. The abundance patterns of light-harvesting and electron transport proteins differed between the two varieties, with selected proteins being relatively better retained in the N-efficient variety under low-N conditions. Specifically, targeted functional analysis of four crucial differentially expressed proteins (DEPs), namely photosystem I reaction center subunit N (PSAN), plastocyanin (PETE), oxygen-evolving enhancer protein 3 (OEE3), and chlorophyll a-b binding protein (RCABP89) showed higher and more stable expression in V1 compared to V2 under low-N conditions. Real-time quantitative PCR (qRT-PCR) revealed significant positive transcript-protein correlations for PETE and RCABP89, whereas PSAN and PSBQ showed nonsignificant negative correlations. These results suggest that transcript-protein relationships vary among photosynthetic components. The greater retention of selected proteins in V1 aligns with its better photosynthetic performance under N limitation, making them candidate molecular indicators of low-N responses. Further validation across diverse rice genotypes and field conditions is needed to establish their links with N uptake, NUE, and grain yield.",
+      "authors": [
+        "Basri S",
+        "Ahmad A"
+      ],
+      "venue": "Plant science : an international journal of experimental plant biology",
+      "published_date": "2026-12-16",
+      "doi": "10.1016/j.plantsci.2026.113651",
+      "pmid": "43198747",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
       ],
       "species": [
         "rice"
       ],
       "methods": [],
       "gene_ids": [],
-      "is_oa": true,
+      "is_oa": false,
       "oa_url": null,
-      "preprint_url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766085",
-      "publisher_url": "https://doi.org/10.64898/2026.11.12.766085",
-      "access_state": "preprint_direct"
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113651",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_f897b1b120c1",
+      "title": "The role of CcVe1 in resistance to Verticillium dahliae in Cotinus coggygria by VIGS.",
+      "abstract": "Verticillium wilt caused by the soilborne fungus Verticillium dahliae poses a serious threat to smoke tree (Cotinus coggygria). However, little is known about the function of resistance genes in this ornamental species due to the lack of efficient genetic tools. Here, we established a transient virus-induced gene silencing method based on root-wounding immersion in C. coggygria, in which CcPDS silencing produced visible photobleaching and reduced pigment accumulation. This system was subsequently used to investigate the role of CcVe1, which encodes a putative homolog of the Ve1 immune receptor. Silencing of CcVe1 led to more severe wilt symptoms in C. coggygria, a higher disease index, increased fungal biomass and pathogen recovery, and reduced systemic oxidative and defense-related responses following JR2 inoculation. The effects of CcVe1 silencing varied among the additional strains tested, with the most consistent resistance phenotype observed against JR2, whereas responses to Ave1 PCR-negative strains were variable. Co-expression of CcVe1 and Ave1 in Nicotiana benthamiana induced hypersensitive response-like cell death and H₂O₂ accumulation, consistent with the involvement of CcVe1 in Ave1-associated immune activation. Together, we establish VIGS in C. coggygria and provide evidence that CcVe1 contributes to resistance against V. dahliae strain JR2.",
+      "authors": [
+        "Ding N",
+        "Zhou J",
+        "Wang Y"
+      ],
+      "venue": "Plant science : an international journal of experimental plant biology",
+      "published_date": "2026-12-16",
+      "doi": "10.1016/j.plantsci.2026.113658",
+      "pmid": "43198746",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "tobacco"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113658",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_0c83dde52255",
+      "title": "Single-cell atlas of vascular-associated programs in tomato adventitious root formation.",
+      "abstract": "Adventitious root formation underpins the vegetative propagation of many crops, yet the cell types and gene programs of young adventitious roots remain poorly resolved in crop species. Here we present a single-cell transcriptomic atlas of post-emergence adventitious roots of tomato (Solanum lycopersicum) comprising 7,248 cells in 12 populations, with cell identities supported by machine-learning marker scoring and RNA in situ hybridization. Vascular-associated populations formed the largest fraction of the atlas. Because protoplast isolation can itself alter gene expression, we also profiled nuclei from the same tissue without enzymatic digestion, in two biological replicates, and annotated them independently: the phloem and stele gene-expression programs of the protoplast atlas were recovered in nuclei, whereas a protoplasting-response program was confined to protoplasts. Co-expression network analysis identified the late embryogenesis abundant gene LEA3 as the hub of a stele-enriched module. LEA3 was localized to the root stele and to stem vascular parenchyma by in situ hybridization, was detected in nuclei as well as in protoplasts, was expressed from 2 to 96 h after excision, and was induced most strongly by combined auxin and abscisic acid treatment. Regulatory network inference ranked the DOF transcription factor DOF11 as the top regulator of the root stele cluster, and DOF11 activated the LEA3 promoter 7-fold in a transient expression assay. These findings identify a LEA3-marked vascular program in post-emergence tomato adventitious roots and provide a cell-resolved resource for studying adventitious rooting in a crop.",
+      "authors": [
+        "Yang S",
+        "Si C",
+        "Jiang X",
+        "Sun X",
+        "Cao S",
+        "Zhong Q",
+        "Yang R"
+      ],
+      "venue": "Plant physiology",
+      "published_date": "2026-12-16",
+      "doi": "10.1093/plphys/kiag936",
+      "pmid": "43197925",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/plphys/kiag936",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_14f8d1f76a68",
+      "title": "HSFA1-LncRNA-WDR5a module promotes protein translation to enhance plant thermotolerance.",
+      "abstract": "Heat shock (HS) severely affects plant growth and yield. The plant HS response involves multilayered regulation. Although the transcriptional role of HEAT SHOCK FACTOR A1 (HSFA1) on protein-coding genes under HS is well established, the importance of translational regulation remains largely unknown. Here, we identified heat-induced long noncoding RNAs (lncRNAs) in Arabidopsis , most requiring HSFA1 for their activation and containing heat shock elements (HSEs) in their promoters. We focused on the HS-induced lncRNA YAN \"\". Under HS, HSFA1 directly binds to HSEs in the YAN promoter and induces its transcription. YAN interacts with the COMPASS component WDR5a, leading to H3K4me3 enrichment at translation-related loci. This enhances global translation efficiency and accumulation of HS proteins, thereby reinforcing heat tolerance. Our work uncovered a translational-level regulatory function for HSFA1-lncRNA modules during HS, providing promising avenues for enhancing crop resilience.",
+      "authors": [
+        "Zhao W",
+        "Bai J",
+        "Wang M",
+        "Li J",
+        "Wu H",
+        "Gao L",
+        "Liu X",
+        "Tang W",
+        "Liu X",
+        "Zheng S"
+      ],
+      "venue": "Science advances",
+      "published_date": "2026-12-16",
+      "doi": "10.1126/sciadv.aek6005",
+      "pmid": "43197866",
+      "pmcid": "PMC13876573",
+      "source": "europepmc",
+      "sources": [
+        "europepmc"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://europepmc.org/articles/PMC13876573",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1126/sciadv.aek6005",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_6d27efa7c79d",
+      "title": "A Nuclear 18S Peptide Nucleic Acid Clamp Enables Host-Depleted Full-Length 16S Profiling and Reveals NIS1-Induced Phyllosphere Dysbiosis in Arabidopsis.",
+      "abstract": "Full-length 16S rRNA sequencing offers species-level resolution of plant-associated bacteria, but host rRNA co-amplified with bacterial 16S rRNA can severely compromise the sequencing capacity. Peptide nucleic acid (PNA) clamps against plastid and mitochondrial rRNA (pPNA and mPNA) have been shown to reduce host contamination, yet we still observed a large fraction of contamination derived from the nuclear 18S rRNA of Arabidopsis thaliana leaf samples. We developed a novel nuclear PNA (nPNA) that specifically binds the expansion segment ES6 of the A. thaliana 18S rRNA, but not bacterial 16S rRNA. Using a factorial design on the PacBio sequencing platform, the triple pPNA-mPNA-nPNA treatment resulted in the highest proportion of bacterial reads and the number of amplicon sequence variants, without biasing the microbial composition. We further implemented this triple pPNA-mPNA-nPNA treatment to test whether fungal NIS1 effectors, while interfering with BAK1/BIK1 signaling, can induce phyllosphere dysbiosis. We generated dexamethasone-inducible NIS1 effectors in the A. thaliana min7 background; and at high humidity, these NIS1-expressing lines exhibited foliar chlorosis and bacterial proliferation, providing a suitable comparison with healthy Col-0 plants harboring eubiotic microbiomes. The triple-PNA treatment substantially increased bacterial sequencing capacity in both dysbiotic and eubiotic leaf samples, and the dysbiotic microbiome showed depletion of Chloroflexota and Bacillota and enrichment of Gammaproteobacteria. Together, the implementation of triple pPNA-mPNA-nPNA treatment provides a practical and generalizable route for high-resolution, host-depleted microbiome profiling to characterize the A. thaliana phyllosphere microbiome.",
+      "authors": [
+        "Wu JW",
+        "Lin KY",
+        "Wu CH",
+        "Chang HX"
+      ],
+      "venue": "Plant & cell physiology",
+      "published_date": "2026-12-16",
+      "doi": "10.1093/pcp/pcag172",
+      "pmid": "43197663",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/pcp/pcag172",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_84e397c8d10c",
+      "title": "PeroxiRUBY: A colorimetric reporter of peroxisomal protein import defects in &lt;i&gt;Arabidopsis thaliana&lt;/i&gt;.",
+      "abstract": "The segregation of metabolism in eukaryotic cells requires the movement of proteins from their cytosolic site of synthesis into the lumen of organelles. Peroxisomes achieve this sorting using proteins known as peroxins. Characterizing import-defective mutants in Arabidopsis has broadened our understanding of peroxisome biology, but screens to identify such mutants often rely on nonspecific measures, such as seedling growth. To facilitate the discovery of additional peroxisomal import mutants, we developed a reporter that drives red pigment accumulation when import is impeded. The system uses a synthetic transcription factor with appended peroxisomal targeting signals that is sequestered in peroxisomes when import is functional. Failure to import the transcription factor into peroxisomes results in its nuclear localization and production of enzymes that synthesize the red beet pigment betanin. We named this reporter \"PeroxiRUBY\" and used it to characterize existing peroxisomal import mutants and to isolate new mutants, including alleles defective in peroxins (PEX2 and PEX14) and peroxisomal proteases (DEG15 and LON2). Intriguingly, we recovered multiple deg15 alleles in this screen, implying that failure to remove N-terminal peroxisomal-targeting signals by the peroxisomal protease DEG15 impairs peroxisomal import. The PeroxiRUBY-based screen is a facile and effective method for detecting peroxisome import defects in Arabidopsis that could be adapted for other organelles and organisms.",
+      "authors": [
+        "Cox LM",
+        "Kreko IR",
+        "Bartel B"
+      ],
+      "venue": "Proceedings of the National Academy of Sciences of the United States of America",
+      "published_date": "2026-12-16",
+      "doi": "10.1073/pnas.2635681123",
+      "pmid": "43197615",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1073/pnas.2635681123",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_b37fa73a5bf8",
+      "title": "Integrating SNP-trait association and functional assays implicates ClOFP6 in Chinese fir leaf morphology.",
+      "abstract": "Main conclusion Eight ClOFPs were identified in Chinese fir, among which ClOFP6 carries leaf-trait-associated SNPs, localizes to the nucleus and modulates leaf development upon overexpression in Arabidopsis thaliana. The Ovate Family Protein (OFP) gene family plays crucial roles in plant growth and development; however, functional studies of OFP genes in non-model plants remain limited. Here, we identified and characterized OFP genes in the economically important timber tree Cunninghamia lanceolata (Chinese fir). Using full-length transcriptome resources, homology searches, and OVATE-domain validation, we identified eight OFP genes (ClOFP1-ClOFP8) and confirmed them by cDNA and genomic cloning. All ClOFP genes were intronless and encoded conserved OVATE domains. Phylogenetic analysis of OFPs from Arabidopsis, rice, poplar, Norway spruce, and gemmiferous spikemoss identified seven subgroups, with the eight ClOFPs distributed across five subgroups. In a Chinese fir association subgroup, we detected 92 single-nucleotide polymorphisms (SNPs) in ClOFP genes, and identified significant SNP-trait associations in ClOFP6 for leaf area, length-width ratio, and leaf color value after multiple-testing correction. In particular, a missense variant in ClOFP6 (SNP206) showed the strongest association with leaf area. ClOFP6 also showed tissue- and leaf-stage-dependent expression and the ClOFP6 protein localized to the nucleus. In Arabidopsis, ClOFP6 overexpression resulted in flat, thick, small, dark-green leaves and reduced plant height. It also altered the expression levels of cell development-associated genes (e.g., AtEXPA1 and AtEXPA15). These findings suggest ClOFP6 as a candidate transcriptional regulator of leaf development and provide a genetic and functional framework for future OFP studies and trait improvement in Chinese fir.",
+      "authors": [
+        "Ni F",
+        "Lim KJ",
+        "Ying W",
+        "Hu XG",
+        "Liu X",
+        "Lin E",
+        "Huang H"
+      ],
+      "venue": "Planta",
+      "published_date": "2026-12-16",
+      "doi": "10.1007/s00425-026-05263-w",
+      "pmid": "43197090",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis",
+        "rice"
+      ],
+      "methods": [
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1007/s00425-026-05263-w",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_231b7d1c392b",
+      "title": "Bacillus endophyte-mediated immune priming: a sustainable strategy to combat ground nut bud necrosis virus (GBNV) infection in tomato.",
+      "abstract": "Tomato, the important vegetable, is severely affected by GBNV (orthotostovirus arachinecrosis) resulting in 100 per cent yield losses. To minimize the use of pesticide, the liquid formulation of bacterial endophytes viz., Bacillus licheniformis soya 1, B. tequilensis NBL6 and B. velezensis VB7 were tested against GBNV resulted in reduced percent disease incidence of 70- 80 % as compared to control. To unveil the antiviral mechanism, the expression profile of major defense gene transcripts (PR1, PAL, WRKY, MAPKK, LOX, JAR, NPR1, PPO and PDP 1.2) was compared between the bacterial treated and untreated plants at different days post inoculation of GBNV (0, 3, 5, 7 and 9 dpi) revealed that the endophytes treated plants showed the enhanced expression of defense genes transcripts compared to untreated inoculated control. Further the Principal component biplot analysis at different dpi highlights the differential modulation of defense pathways under the influence of bacteria treatments. Influence of bioagent treatments on defense gene activation becomes more pronounced (PC1: 75.92%, PC2: 14.19%) at 7 dpi with NBL6 promoting strong activation of defense genes involved in jasmonate signaling and systemic acquired resistance (SAR). Soya1 targeted activation of the salicylic acid pathway, while VB7 induced phenylpropanoid pathway activation. Enrichment analysis further confirmed the importance of these genes in growth, metabolism and stress responses. The study further demonstrated the effectiveness of Bacillus endophytes for the management of GBNV under field conditions. Bacillus tequilensis NBL6 significantly reduced disease incidence (12.72%) with enhanced yield in Trial I. In Trial II, the untreated control exhibited the highest disease incidence (32.15%) and the lowest yield (1.11 t/5 cents). In contrast, the bacterial consortium demonstrated the greatest efficacy, reducing disease incidence with achieving the highest yield of 1.51 t/5 cents. Notably, Bacillus velezensis VB7 (12.40% incidence, 1.44 t/5 cents yield) and B. tequilensis NBL6 performed on par with the consortium. The results highlight the effectiveness of individual Bacillus strains in reducing GBNV incidence and promoting yield, reinforcing their potential as sustainable alternatives to chemical control.",
+      "authors": [
+        "Gayathri M",
+        "Sharanya R",
+        "Renukadevi P",
+        "Ashraf S",
+        "Hamed KE",
+        "Al Tami MS",
+        "Saranya N",
+        "Varanavasiappan S",
+        "Nakkeeran S"
+      ],
+      "venue": "Archives of virology",
+      "published_date": "2026-12-16",
+      "doi": "10.1007/s00705-026-06771-6",
+      "pmid": "43197053",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1007/s00705-026-06771-6",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_7bf3a0750637",
+      "title": "One Light Field, Two Verdicts: A Dual-Receiver Framework for Plant-Pathogen Photobiology.",
+      "abstract": "Background Light in plant-pathogen systems is usually optimised from the perspective of the plant, even though pathogens within the same canopy are exposed to the same light field but decode it through different sensory and temporal architectures. This can create biologically important conflicts: far-red can promote dry-matter partitioning to tomato (Solanum lycopersicum) fruits and increase yield while weakening defence against Botrytis cinerea, whereas ultraviolet suppression of powdery mildew can be compromised by subsequent blue/UV-A-driven pathogen photorepair. Scope We propose a dual-receiver framework in which plant and pathogen responses are treated as coupled, receiver-specific functions of a shared spectro-temporal light field defined by spectral composition, dose, ratios, order, timing and prior light history. For the plant, prior exposure may also modify a history-dependent photoadaptive bioenergetic state that shapes subsequent energy use and stress responsiveness. The framework distinguishes energetic, receptor-mediated and direct physicochemical effects, and generates explicit predictions for conditional far-red use, post-ultraviolet darkness and circadian treatment windows. Conclusions A stringent test of sequence effects is a photon-matched ('iso-photon') experiment: if treatments receive the same daily light integral (DLI) and band-specific photon integrals-and, where relevant, the same ultraviolet radiant dose-but differ in temporal order, reproducibly different plant and disease outcomes would show that sequence is a biologically active dimension of the light signal rather than a proxy for dose. More broadly, the framework treats light as a shared environmental signal whose functional value depends on which interacting organism decodes it, in what physiological state and on what came before.",
+      "authors": [
+        "Kotzabasis K"
+      ],
+      "venue": "Annals of botany",
+      "published_date": "2026-12-16",
+      "doi": "10.1093/aob/mcag394",
+      "pmid": "43196853",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/aob/mcag394",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_5c3e7d98a433",
+      "title": "Seed coat development in Arabidopsis thaliana: from cellular differentiation to embryo protection, dormancy, and stress resilience.",
+      "abstract": "Background In Angiosperms, the seed coat develops from the maternal integuments of the ovule and serves several important functions, including protecting the embryo from mechanical and environmental stresses, maintaining seed dormancy and longevity, and facilitating seed dispersal. In Arabidopsis thaliana, the seed coat consists of two integuments, an outer integument composed of two cell layers and an inner integument made of three cell layers. The integuments undergo extensive cellular differentiation following fertilization. These processes involve major cell wall modifications, the accumulation of specialized metabolites, and the deposition of apoplastic barriers. At maturity, all cells of the SC undergo programmed cell death. Scope Over the past two decades, molecular genetic studies in Arabidopsis have greatly advanced our understanding of seed coat development. In this review, we describe the structure and function of the seed coat's inner and outer integuments and discuss the molecular mechanisms that drive the differentiation of these specialized cell layers. Conclusion The complex development of the five integumentary cell layers is orchestrated by a network of transcription factors and plant hormones and is influenced by environmental cues. Mutations that disrupt the development of these integuments can severely compromise seed coat integrity and impermeability, thereby affecting seed dormancy, germination, vigor, and resilience to environmental stress. A deeper understanding of the mechanisms underlying seed coat development, including the coordination between the development of the five cell layers, may provide new opportunities for improving seed quality, dormancy, and resilience under challenging environmental conditions.",
+      "authors": [
+        "Patel J",
+        "Mahmood S",
+        "Wu L",
+        "Gazzarrini S"
+      ],
+      "venue": "Annals of botany",
+      "published_date": "2026-12-16",
+      "doi": "10.1093/aob/mcag384",
+      "pmid": "43196292",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/aob/mcag384",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_7edab3030062",
+      "title": "Capturing native ribosome structural dynamics with cryo-EM reveals plant-specific features of protein synthesis in the chloroplast.",
+      "abstract": "Chloroplast 70S ribosomes are of cyanobacterial origin but operate within a specialized eukaryotic compartment, where they synthesize photosynthesis-related proteins. Previous structural studies have been limited to dormant or stalled chloroplast ribosomes, leaving the molecular basis of active translation unresolved. Here we report cryo-electron microscopy structures of actively translating chloroplast ribosomes from tobacco (Nicotiana tabacum) at 2.1-3.0-Å resolution. Using polysome isolation and extensive 3D classification, we resolve nine native elongation intermediates, including classical, hybrid and rotated states with bound mRNA, tRNAs and nascent peptide chains. These structures provide near-atomic snapshots of conformational states associated with decoding, peptidyl transfer and intersubunit rearrangements. Despite functional specialization, the chloroplast ribosome samples the canonical tRNA and ribosome configurations characteristic of bacterial and eukaryotic translation. Yet, our structures reveal a distinct protein architecture at the mRNA entry and exit sites, differences in rRNA modification patterns at functionally important regions compared with Escherichia coli and species-specific variation in large-subunit architecture compared with the spinach chloroplast ribosome. Together, our findings establish the structural basis of translation elongation in chloroplasts and show how a conserved ancestral core is complemented by chloroplast- and species-specific structural features.",
+      "authors": [
+        "Smirnova J",
+        "Loerke J",
+        "Bock R",
+        "Zoschke R",
+        "Spahn CMT"
+      ],
+      "venue": "Nature plants",
+      "published_date": "2026-12-15",
+      "doi": "10.1038/s41477-026-02495-2",
+      "pmid": "43193581",
+      "pmcid": "PMC13877470",
+      "source": "europepmc",
+      "sources": [
+        "europepmc"
+      ],
+      "species": [
+        "tobacco"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://europepmc.org/articles/PMC13877470",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1038/s41477-026-02495-2",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_08b737852c92",
+      "title": "Plant Species-to-Species Transfer of RNA-directed DNA Methylation.",
+      "abstract": "Small interfering RNAs (siRNAs) are mobile within plants, cross graft functions, and move between different plant species during parasitism. These siRNAs target RNA-level post-transcriptional gene silencing (PTGS) in each of these cases. Plant siRNAs can also target cytosine DNA methylation via the process of RNA-directed DNA methylation (RdDM), but whether RdDM can be transferred during natural plant-to-plant (or species-to-species) interactions is unknown. Using a transgenic Arabidopsis strain containing the 35S:RUBY transgene that is actively undergoing PTGS and RdDM, as well as a transgenic parasitic Cuscuta plant carrying an active copy of the same RUBY transgene, we examined if RdDM can be transferred between plant species. We found that RUBY siRNAs accumulate in Cuscuta tissue only when the Cuscuta parasitized a line of Arabidopsis already undergoing RUBY silencing. The buildup of siRNAs in Cuscuta results in transgene silencing visualized by the disappearance of the RUBY-generated red color in the distal Cuscuta tissue. We discovered that the RdDM present in Arabidopsis plants can be transferred across the species boundary resulting in a methylated RUBY transgene in distal Cuscuta tissue. Our results demonstrate that RdDM is an inherent property of plant siRNAs that can be transmitted between plants during natural species-to-species parasitism.",
+      "authors": [
+        "Edwards SA",
+        "Kramer MC",
+        "Adhikari S",
+        "White D",
+        "Ratnayake TS",
+        "Park S",
+        "Slotkin RK"
+      ],
+      "venue": "Journal of experimental botany",
+      "published_date": "2026-12-15",
+      "doi": "10.1093/jxb/erag578",
+      "pmid": "43191846",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/jxb/erag578",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_7626e2d7873a",
+      "title": "DNAzyme Sensors Enable In Vivo Sodium Imaging in Plant Roots through Covalent Thiol-Mediated Delivery.",
+      "abstract": "Intracellular imaging of metal ions in living systems remains a significant analytical challenge because existing methods often require destructive sample preparation or lack sufficient temporal control. DNAzyme-based fluorescent sensors provide highly selective metal ion detection and have been widely applied in mammalian systems; however, their application in plants has been limited by the lack of efficient delivery methods for short oligonucleotides and the potential loss of catalytic activity following chemical modification. Here, we report a thiol-mediated uptake strategy in which a photoactivatable Na+-specific DNAzyme is covalently linked to a disulfide-modified helper strand through strain-promoted alkyne-azide cycloaddition (SPAAC). Covalent modification increased DNA delivery by 3- to 6-fold compared to unmodified DNA while preserving DNAzyme catalytic activity. Following intracellular delivery and photoactivation, the DNAzyme produced Na+-dependent fluorescence in living Arabidopsis thaliana roots, enabling detection of endogenous Na+, increased Na+ accumulation under higher salt concentrations, reduced Na+ levels following abscisic acid treatment, genotype-dependent differences in Na+ accumulation among wild-type, sos1, and hkt1 plants, and real-time monitoring of Na+ uptake following salt treatment. These results demonstrate that DNAzyme-based fluorescent sensors can be chemically engineered for intracellular delivery while maintaining sensing performance and enabling light-controlled activation, expanding the application of functional nucleic acid sensors to living plant tissues.",
+      "authors": [
+        "Garcia V",
+        "Rashed I",
+        "Cardus D",
+        "Mou Q",
+        "Guilherme Pereira C",
+        "Juenger TE",
+        "Lu Y"
+      ],
+      "venue": "Analytical chemistry",
+      "published_date": "2026-12-15",
+      "doi": "10.1021/acs.analchem.6c05363",
+      "pmid": "43190979",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1021/acs.analchem.6c05363",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_5d1233b97d02",
+      "title": "TaCBF2-TaERF13 regulates fatty acid and flavonoid metabolism to mediate cold tolerance in Thlaspi arvense.",
+      "abstract": "Main conclusion Cold stress enhances CBF2-ERF13 binding, competitively releasing TaERF13 to coordinately regulate fatty acid and flavonoid synthesis, improving cold tolerance. RNA-seq of Thlaspi arvense revealed that differentially expressed genes (DEGs) are related to the biosynthesis and metabolism of fatty acids and flavonoids. qRT-PCR confirmed cold-induced up-regulation of TaFAD2, TaFAD6 and TaFAD7 genes. CRISPR-Cas9-mediated mutagenesis of fad2, fad6, and fad7 altered the fatty acid composition of mutant seeds, implicating these genes in fatty acid desaturation. A 35 S-driven TaFAD2 overexpression construct was introduced into Arabidopsis thaliana, and physiological indicators, flavonoid composition and fatty acid content were measured after low-temperature treatment. These results demonstrated that heterologous expression of TaFAD2 enhances cold tolerance and is involved in both fatty acids and flavonoids pathways under low-temperature stress. Luciferase and bimolecular fluorescence complementation (BiFC) assays showed that low-temperature stress enhances the association between TaCBF2 and TaERF13 interaction, suggesting a potential competitive mechanism between the complex and free TaERF13 for binding to downstream promoters. This prevents TaERF13 from binding to the promoters of downstream regulatory genes, thereby reducing the transcription levels of genes related to flavonoid and fatty acid synthesis and decreasing the accumulation of flavonoids and polyunsaturated fatty acids. This may reduce ROS-scavenging capacity and influence membrane properties, thereby affecting plant growth and development.",
+      "authors": [
+        "Ma J",
+        "Dong X",
+        "Chen Y",
+        "Guan Q",
+        "Zheng B",
+        "Zhang Y"
+      ],
+      "venue": "Planta",
+      "published_date": "2026-12-15",
+      "doi": "10.1007/s00425-026-05259-6",
+      "pmid": "43190800",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [
+        "BiFC",
+        "CRISPR",
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1007/s00425-026-05259-6",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_a30b5bae285e",
+      "title": "ABA 8'-hydroxylase-mediated abscisic acid catabolism is associated with reduced apoplastic barrier development and increased cadmium radial transport in rice roots.",
+      "abstract": "Cadmium (Cd) translocation from root to shoot is the key determinant of rice (Oryza sativa L.) Cd contamination. Radial transport, influenced by root apoplastic barrier, is a limiting step in this process. Apoplastic barrier development was related to abscisic acid (ABA) metabolism. However, how ABA metabolism regulates apoplastic barrier development under Cd stress remains unclear. In this study, high Cd-accumulating line Lu527-8 and normal rice line Lu527-4, were used to evaluate Cd radial transport, apoplastic barrier development, and ABA metabolism. Under Cd exposure, exogenous ABA reduced Cd translocation in both rice lines by promoting apoplastic barrier development. However, Cd translocation remained higher in Lu527-8 than in Lu527-4, accompanied by weaker barrier development, restricted lignin deposition, reduced phenylalanine ammonia-lyase activity, and lower expression of genes involved in the biosynthesis of apoplastic barrier substrates. Lu527-8 exhibited higher gene expression levels of ABA 8'-hydroxylase ABA8ox2 than Lu527-4, together with lower ABA levels but higher phaseic acid content. Furthermore, aba8ox2 mutants exhibited stronger barrier development and significantly restricted Cd translocation. These results reveal an ABA8ox2-regulated ABA homeostasis mechanism under Cd stress, in which enhanced ABA catabolism weakens apoplastic barrier development and contributes to higher Cd translocation in rice.",
+      "authors": [
+        "Zhang L",
+        "Qu Z",
+        "Yang H",
+        "Wang S",
+        "Wang K",
+        "Huang H",
+        "Zhang L",
+        "Liu T",
+        "Zhang X",
+        "Wang Y",
+        "Li T",
+        "Yu H"
+      ],
+      "venue": "Journal of experimental botany",
+      "published_date": "2026-12-15",
+      "doi": "10.1093/jxb/erag630",
+      "pmid": "43188679",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/jxb/erag630",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_b32f5ba9fc22",
+      "title": "Linking biocontrol efficacy, plant defense activation, and ISSR-based genetic variability in tomato treated with Trichoderma harzianum against Alternaria alternata leaf spot.",
+      "abstract": "Background Developing eco-friendly alternatives to chemical fungicides is a major priority in sustainable agriculture, driving research into safe and effective biocontrol agents against plant diseases. The current study investigates the effect of Trichoderma harzianum Zag-1 in preventing Alternaria alternata-induced tomato leaf spot disease both in vivo and in vitro. Results Identification of A. alternata PZ326503.1 was confirmed through the ITS region. T. harzianum Zag-1 was assessed for its ability to suppress A. alternata in dual culture. T. harzianum Zag-1 considerably restricts the linear growth of A. alternata by 48.28%. Also, the cell-free culture filtrate of T. harzianum (1000 µL) showed inhibition zone (42.33 ± 1.119 mm) against it. Greenhouse trial was also conducted using T. harzianum as a biological control agent against A. alternata in tomato plants. T. harzianum resulted in a significant drop in disease incidence (50.00%) and severity (15.00%) compared to infected plants. A. alternata-diseased plants showed a notable decline in growth parameters, protein and pigments levels, while elevating the oxidative stress markers (MDA: 123.31% and H 2 O 2 : 48.86%) as compared to control. Conversely, T. harzianum led to enhanced tomato growth parameters as chlorophyll, shoot and root biomass. Furthermore, T. harzianum induced higher activities of polyphenol oxidase (14.00 ± 0.370 U/g fwt), peroxidase (9.59 ± 0.169 U/g fwt), and ascorbate peroxidase (46.59 ± 1.232 U/g fwt) in infected tomato leaves after 35 days post-inoculation as compared to control. T. harzianum treatment revealed higher levels of phenolic ((6.795 ± 0.179 mg/g fwt) as well as flavonoids (49.931 ± 1.321 µg/g fwt). Inter Simple Sequence Repeat (ISSR) analysis combined with Euclidean distance, hierarchical clustering, and Principal Component Analysis (PCA) indicated clear genetic variation among treatments. A. alternata exhibited the highest divergence from the control, indicating a strong effect on the detected ISSR banding patterns. In contrast, A. alternata-infected plants and treated with fungicide showed high similarity to the control, suggesting effective reduction of pathogen-induced genetic variation. The treatment of T. harzianum and A. alternata displayed an intermediate clustering pattern, supporting the potential biocontrol role of T. harzianum. Conclusions According to the study's findings, T. harzianum Zag-1 effectively suppresses tomato leaf spot disease by stimulating systemic resistance and promoting plant growth, highlighting its capacity as a sustainable biocontrol agent for crop protection and integrated pest management.",
+      "authors": [
+        "Soliman SA",
+        "Metwally RA",
+        "Abdel-Haleem M",
+        "Taha AS"
+      ],
+      "venue": "BMC microbiology",
+      "published_date": "2026-12-14",
+      "doi": "10.1186/s12866-026-05804-z",
+      "pmid": "43206675",
+      "pmcid": "PMC13879270",
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://europepmc.org/articles/PMC13879270",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1186/s12866-026-05804-z",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_0f4385f65a6d",
+      "title": "YABBY transcription factors are associated with anthocyanin accumulation under water-deficit shock and UV-B stress in 'Indigo Rose' tomato (Solanum lycopersicum).",
+      "abstract": "YABBY transcription factors are plant-specific regulators primarily associated with organ polarity and reproductive development; however, their roles in abiotic stress responses and secondary metabolism in anthocyanin-rich tomato genotypes remain unclear. In this study, we characterized the YABBY gene family in Solanum lycopersicum 'Indigo Rose' and evaluated its potential involvement in responses to water deficit and UV-B stress. A genome-wide analysis confirmed nine YABBY genes in tomato, which were analyzed for tissue expression in 'Indigo Rose'. SlYABBY1, SlYABBY2, SlYABBY3, SlFAS, SlCRC, and SlINO, were preferentially expressed in flowers, while SlYABBY5a showed higher expression in flowers and immature fruit. Physiological and biochemical analyses showed that water deficit shock and UV-B stresses reduced relative water content and photosynthetic efficiency, while increasing leaf anthocyanin accumulation in 'Indigo Rose' leaves. RT-qPCR analysis revealed stress-specific transcriptional responses of YABBY genes. Under water deficit shock treatment, SlYABBY1 was strongly induced at early time points, whereas SlYABBY5a increased at later stages. Under UV-B stress treatment, SlYABBY2 and SlYABBY3 were strongly induced during early exposure. In both stress conditions, changes in YABBY expression were accompanied by the induction of stress- and anthocyanin-related genes, including SlRD29, SlUVR8, SlAN2, and SlDFR. In silico promoter analysis identified putative YABBY-binding motifs in the SlAN2 promoter, and yeast one-hybrid assays showed that SlYABBY1 interacts with the SlAN2 promoter region. Together, these results suggest that YABBY transcription factors may contribute to the coordination of abiotic stress responses and anthocyanin-associated stress biosynthesis in S. lycopersicum 'Indigo Rose'.",
+      "authors": [
+        "Jara-Cornejo K",
+        "González-Garrido V",
+        "Castillo-Novales D",
+        "Ruiz-Lara S",
+        "Figueroa CR"
+      ],
+      "venue": "Plant physiology and biochemistry : PPB",
+      "published_date": "2026-12-14",
+      "doi": "10.1016/j.plaphy.2026.112085",
+      "pmid": "43192139",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.plaphy.2026.112085",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_98b89552a401",
+      "title": "Oral secretions of Ostrinia furnacalis manipulate maize hormone signaling to suppress benzoxazinoid-mediated defense.",
+      "abstract": "Background The oral secretions (OS) of herbivorous insects are the primary biochemical interface mediating insect-plant interactions. Although the Asian corn borer, Ostrinia furnacalis (Guenée, 1854) (Lepidoptera: Crambidae), is a major maize pest, the molecular mechanisms through which its OS suppress the host's complex benzoxazinoid-based defense remain elusive. Results Here, we utilized an integrated transcriptomic, metabolomic, and proteomic approach to dissect the maize immune reprogramming triggered by O. furnacalis OS. We discovered an uncoupling of immune perception from defense execution. Although OS application elicited a strong early immune response, characterized by the robust mitogen-activated protein kinase (MAPK) cascade and calcium (Ca 2+ ) signaling pathway activation, it subsequently suppressed the accumulation of the key defensive benzoxazinoid, DIMBOA-Glc. Mechanistic analysis revealed that this suppression is driven by the manipulation of plant hormonal cross-talk, specifically involving the sustained upregulation of jasmonate ZIM-domain (JAZ) repressors and elevated indole-3-acetic acid levels, which antagonistically dampened the jasmonic acid mediated defense outputs. Furthermore, we identified specific salivary proteins, notably LOC114355503 and LOC114355402, which were shown to trigger immune responses in Nicotiana benthamiana Domin, 1929 (Solanaceae), identifying them as candidate effectors driving this host immune suppression. Conclusion O. furnacalis OS triggers early defense signaling but concurrently deploys salivary effectors to attenuate chemical defenses via targeted hormonal antagonism. The identification of specific effectors provides novel molecular targets for breeding manipulation-resistant maize to advance sustainable pest control. © 2026 Society of Chemical Industry.",
+      "authors": [
+        "Su L",
+        "Song D",
+        "Chang W",
+        "Yang Y",
+        "Wang X"
+      ],
+      "venue": "Pest management science",
+      "published_date": "2026-12-14",
+      "doi": "10.1002/ps.71588",
+      "pmid": "43188377",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "tobacco"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1002/ps.71588",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_2a2521ef600b",
+      "title": "The parasitic plant Phtheirospermum japonicum suppresses host immunity.",
+      "abstract": "Phtheirospermum parasitism suppresses morphological traits, and PTI signalling in Arabidopsis Col-0 plants.",
+      "authors": [
+        "Bhukya DPN",
+        "Çiğnitaş E",
+        "Spallek T"
+      ],
+      "venue": "The New phytologist",
+      "published_date": "2026-12-14",
+      "doi": "10.1111/nph.71822",
+      "pmid": "43187528",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/nph.71822",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_ee909d496767",
+      "title": "Conditional activation of HCF244 via a synthetic heat-responsive circuit protects photosystem II and improves tomato thermal resilience.",
+      "abstract": "The photosystem II (PSII) core subunit D1 is highly vulnerable to heat stress. The Arabidopsis (Arabidopsis thaliana) proteins HIGH CHLOROPHYLL FLUORESCENCE 173 (AtHCF173) and 244 (AtHCF244), which stabilize PSII by promoting de novo D1 production, are promising targets for breeding thermotolerant crops with high photosynthetic efficiency. Here, we constitutively overexpressed codon-optimized AtHCF173 and AtHCF244 in tomato (Solanum lycopersicum). Both transgenes enhanced D1 accumulation and thermotolerance under heat stress, with AtHCF244 showing superior effects. Heterologous chloroplast expression of both AtHCF173 and AtHCF244 in tobacco (Nicotiana tabacum) improved thermotolerance but caused dwarfism and chlorosis. We identified the heat-responsive nucleocytoplasmic shuttling basic leucine zipper transcription factor SlbZIP18, which directly upregulates expression of Triose Phosphate Isomerase 2 (SlTPI2) to enhance photosynthesis under heat stress. We engineered a heat-responsive photosynthesis protection system (HRPPS) using a transcriptionally inactive SlbZIP18 variant fused with GAL4-VP16, which specifically activates AtHCF244 expression under heat stress but not at normal temperatures. Transgenic tomato lines harboring the HRPPS construct displayed heat-induced AtHCF244 expression, higher D1 protein accumulation, and enhanced thermotolerance under heat-stress conditions in a plastic glasshouse. Our results provide a potential strategy for breeding heat-resilient crops with high photosynthetic efficiency.",
+      "authors": [
+        "Zhang G",
+        "Wang T",
+        "Wang Y",
+        "Ma X",
+        "Fan B",
+        "Hu Y",
+        "Yao Z",
+        "Qi Z",
+        "Zhou Y",
+        "Liu C",
+        "Bi K",
+        "Shao R"
+      ],
+      "venue": "The New phytologist",
+      "published_date": "2026-12-14",
+      "doi": "10.1111/nph.71823",
+      "pmid": "43187527",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis",
+        "tobacco",
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/nph.71823",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_90682548f621",
+      "title": "Hydrogel encapsulation of Niallia taxi GY23 enhances its plant-growth-promoting effect and improves rice yield-related traits.",
+      "abstract": "Plant growth-promoting bacteria (PGPB) can improve rice productivity, but their field performance is often constrained by poor survival and root colonization after inoculation. Duckweed harbors diverse endophytes that remain an underexplored source of PGPB for cereals, yet whether encapsulation can translate their potential into yield gains is unknown. Here, an endophytic strain, Niallia taxi GY23, was isolated from surface-sterilized internal tissues (not the rhizosphere) of Lemna aequinoctialis 0208 firstly and evaluated in rice (Oryza sativa L. subsp. japonica cv. Nipponbare) in hydroponic and pot experiments that included a carrier-only control. GY23 solubilized inorganic and organic phosphate (138.23 and 4.07 mg/L), produced IAA (32.43 mg/L) and siderophores (72.44%). In hydroponics, GY23 increased root length by 51.68% and total root length by 60.93%; in pots, it increased grain number per panicle by 21.87%, panicle number by 40.55% and dry weight per panicle by 57.35%. To improve persistence, GY23 was encapsulated in a polymeric hydrogel (PMH) of sodium alginate and carboxymethyl chitosan. Encapsulated cells retained 67.38% viability after five weeks versus 37.37% for free cells, and colonization reached 6.70 versus 3.83 × 10 7 CFU/g fresh root. Accordingly, GY23-PMH increased dry weight per panicle to 0.79 g, 23.44% above free GY23 and 64.58% above the control. Beyond the isolation source, this work shows that hydrogel encapsulation converts the in vitro potential of a duckweed-derived endophyte into improved persistence, colonization and grain yield-traits in rice, offering a practical strategy for sustainable production.",
+      "authors": [
+        "Zhou C",
+        "Chen Z",
+        "Tian X",
+        "Mao K",
+        "Liu Y",
+        "Yang G"
+      ],
+      "venue": "Plant science : an international journal of experimental plant biology",
+      "published_date": "2026-12-14",
+      "doi": "10.1016/j.plantsci.2026.113649",
+      "pmid": "43186974",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113649",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_53812cf111fd",
+      "title": "Synthesis and characterization of biochar from five varieties of rice (Oryza sativa L.) straw and its application for arsenic stress mitigation.",
+      "abstract": "Agricultural crop production is declining due to various abiotic stresses, including heavy metal contamination in soil. Biochar is being increasingly utilized to improve soil quality by mitigating heavy metal toxicity. This study deals with synthesis and detailed characterization of biochar from five varieties of rice straw (BR, PB1, TP309, SM, and BM6), for potential application in arsenic stress mitigation. Thermal degradation behavior of five samples was assessed using thermogravimetric analyzer. Further, these were pyrolyzed using a horizontal tubular reactor to produce biochar. Pyrolysis lowered moisture and volatile matter, resulting in increased hydrophobicity and structural stability. Structural and physicochemical properties of the obtained five rice straw biochars (RSB) were assessed. RSB exhibited high surface area (3.48-15.80 m 2 /g), pore volume (0.014-0.060 cm 3 /g), and mesoporous characteristics (5.99-10.28 nm), indicating their suitability for adsorption. FTIR analysis revealed that pyrolysis formed condensed aromatic structures, making biochar less susceptible to soil microbial decomposition. XRD analysis revealed presence of SiO 2 and CaCO 3 minerals in RSB, both of which support plant growth under stress conditions. From among the five biochar samples, black rice (BR) straw biochar exhibited favorable physicochemical characteristics, with highest C (51.26%), low volatile matter (22.93%), and O (46.25%). Pot experiments revealed that black rice straw biochar addition (100-200 g) significantly increased PB1 plant height, with higher dose resulting in a more pronounced effect. BR straw biochar application (40 g/kg soil) moderated enzyme activities, suggesting reduced oxidative burden through arsenic immobilization. Future work may focus on activation of RSB for exploring further enhancement in their efficiency.",
+      "authors": [
+        "Patel A",
+        "Kandpal S",
+        "Fatima M",
+        "Singh NK",
+        "Sawarkar AN"
+      ],
+      "venue": "Chemosphere",
+      "published_date": "2026-12-14",
+      "doi": "10.1016/j.chemosphere.2026.145172",
+      "pmid": "43186486",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.chemosphere.2026.145172",
+      "access_state": "institutional_only"
     }
   ]
 }
