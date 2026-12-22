@@ -17,7 +17,7 @@ jobs:
       - name: Install pipeline dependencies
         run: pip install -r pipelines/daily-digest/requirements.txt
       - name: Run daily-digest tests
-        run: pytest pipelines/daily-digest/test_fetch_digest.py -v
+        run: PYTHONPATH=pipelines/daily-digest python -m pytest pipelines/daily-digest/test_fetch_digest.py -v
 
   api-tests:
     runs-on: ubuntu-latest
@@ -30,7 +30,7 @@ jobs:
         run: pip install -r apps/api/requirements.txt
       - name: Run API tests
         working-directory: apps/api
-        run: pytest tests/test_api.py -v
+        run: PYTHONPATH=. python -m pytest tests/test_api.py -v
 
   web-build:
     runs-on: ubuntu-latest
