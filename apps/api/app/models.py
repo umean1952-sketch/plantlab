@@ -222,4 +222,32 @@ class ExperimentRun(Base):
     end_time: Mapped[datetime] = mapped_column(DateTime(timezone=True), index=True)
     status: Mapped[str] = mapped_column(String(32), default="planned")
     notes: Mapped[str | None] = mapped_column(Text, nullable=True)
+    result_files_json: Mapped[str] = mapped_column(Text, default="[]")
+    actual_params_json: Mapped[str] = mapped_column(Text, default="{}")
+    ai_reviews_json: Mapped[str] = mapped_column(Text, default="[]")
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
+
+
+class WatchIngestRecord(Base):
+    __tablename__ = "watch_ingest_records"
+
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    workspace_id: Mapped[str] = mapped_column(
+        String(32), ForeignKey("workspaces.id", ondelete="CASCADE"), index=True
+    )
+    experiment_run_id: Mapped[str | None] = mapped_column(
+        String(32), ForeignKey("experiment_runs.id", ondelete="SET NULL"), nullable=True, index=True
+    )
+    schema_version: Mapped[str] = mapped_column(String(64), default="plantlab.asm.v1")
+    parser: Mapped[str] = mapped_column(String(64), default="raw_manifest")
+    instrument_name: Mapped[str | None] = mapped_column(String(255), nullable=True)
+    instrument_type: Mapped[str | None] = mapped_column(String(120), nullable=True)
+    source_filename: Mapped[str] = mapped_column(String(255))
+    file_sha256: Mapped[str] = mapped_column(String(64), index=True)
+    byte_size: Mapped[int] = mapped_column(Integer, default=0)
+    mime_type: Mapped[str] = mapped_column(String(120), default="application/octet-stream")
+    detected_at: Mapped[str] = mapped_column(String(64))
+    asm_payload_json: Mapped[str] = mapped_column(Text, default="{}")
+    summary_stats_json: Mapped[str] = mapped_column(Text, default="{}")
+    ai_review_json: Mapped[str] = mapped_column(Text, default="{}")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow, index=True)

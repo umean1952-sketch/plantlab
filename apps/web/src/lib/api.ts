@@ -334,3 +334,104 @@ export interface ExperimentRun {
   notes: string | null;
   created_at: string;
 }
+
+// --- V2 Track B: OR-Tools Scheduler & Watch Folder Ingest ---
+
+export interface ScheduledItem {
+  step_id: string;
+  title: string;
+  phase: string;
+  day_index: number;
+  start_time: string;
+  end_time: string;
+  wait_end_time: string;
+  duration_min: number;
+  wait_min: number;
+  parallelizable: boolean;
+  depends_on: string[];
+  instrument_type: string | null;
+  instrument_id: string | null;
+  instrument_name: string | null;
+  overlaps_wait_of: string[];
+  carryover: boolean;
+}
+
+export interface PrepChecklistItem {
+  category: string;
+  item: string;
+  status: string;
+  location: string | null;
+  detail: string;
+  step_ids: string[];
+}
+
+export interface ReagentWarning {
+  severity: "missing" | "low_stock" | "expired";
+  reagent_name: string;
+  required_quantity: number | null;
+  required_unit: string | null;
+  available_quantity: number | null;
+  available_unit: string | null;
+  step_ids: string[];
+  message: string;
+}
+
+export interface InstrumentConflict {
+  step_id: string | null;
+  step_title: string | null;
+  instrument_type: string | null;
+  severity: string;
+  message: string;
+}
+
+export interface SchedulerOptimizeResponse {
+  solver: "ortools_cp_sat" | "greedy_fallback";
+  status: "optimal" | "feasible" | "infeasible";
+  fallback_reason: string | null;
+  week_start: string;
+  workday_start: string;
+  workday_end: string;
+  scheduled_items: ScheduledItem[];
+  next_week_carryover: ScheduledItem[];
+  prep_checklist: PrepChecklistItem[];
+  reagent_warnings: ReagentWarning[];
+  instrument_conflicts: InstrumentConflict[];
+  committed: boolean;
+  committed_runs: ExperimentRun[];
+}
+
+export interface WatchMetricStats {
+  count: number;
+  min: number;
+  max: number;
+  mean: number;
+}
+
+export interface WatchIngestRecord {
+  id: string;
+  workspace_id: string;
+  experiment_run_id: string | null;
+  linked_run_updated: boolean;
+  schema_version: string;
+  parser: string;
+  instrument_name: string | null;
+  instrument_type: string | null;
+  source_filename: string;
+  file_sha256: string;
+  byte_size: number;
+  mime_type: string;
+  detected_at: string;
+  summary_stats: {
+    row_count: number;
+    sample_count: number;
+    target_count: number;
+    metrics: Record<string, WatchMetricStats>;
+  };
+  ai_review: {
+    mode: "deterministic" | "byok" | "ollama";
+    summary: string;
+    highlights: string[];
+    created_at: string;
+  };
+  created_at: string;
+}
