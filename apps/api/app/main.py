@@ -7,7 +7,17 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import Settings
 from app.db import build_engine, build_session_factory, init_db
-from app.routers import auth, health, institution, integrations, papers, planning, topics
+from app.routers import (
+    auth,
+    health,
+    institution,
+    integrations,
+    papers,
+    planning,
+    scheduler,
+    topics,
+    watch,
+)
 
 
 def create_app(settings_override: Settings | None = None) -> FastAPI:
@@ -41,6 +51,8 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
     app.include_router(topics.router)
     app.include_router(papers.router)
     app.include_router(planning.router)
+    app.include_router(scheduler.router)
+    app.include_router(watch.router)
 
     return app
 

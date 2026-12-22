@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/umean1952-sketch/plantlab/packages/schema/asm-result.schema.json",
+  "title": "PlantLab ASM-Inspired Instrument Result (plantlab.asm.v1)",
+  "description": "Simplified Allotrope Simple Model (ASM)-inspired JSON contract produced by the PlantLab Watch Folder daemon and ingested by POST /api/watch/ingest.",
+  "type": "object",
+  "required": ["schema", "parser", "instrument", "source_file", "measurements"],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "plantlab.asm.v1"
+    },
+    "parser": {
+      "type": "string",
+      "enum": [
+        "biorad_cfx_qpcr",
+        "plate_reader_uvvis",
+        "agilent_thermo_generic",
+        "raw_manifest"
+      ]
+    },
+    "instrument": {
+      "type": "object",
+      "required": ["name", "type"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "vendor": { "type": ["string", "null"] },
+        "type": {
+          "type": "string",
+          "enum": [
+            "qpcr",
+            "uv_vis_plate_reader",
+            "generic_analytical",
+            "raw_attachment"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "source_file": {
+      "type": "object",
+      "required": ["filename", "byte_size", "sha256", "mime_type", "detected_at"],
+      "properties": {
+        "filename": { "type": "string", "minLength": 1 },
+        "byte_size": { "type": "integer", "minimum": 0 },
+        "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+        "mime_type": { "type": "string", "minLength": 1 },
+        "detected_at": { "type": "string", "format": "date-time" }
+      },
+      "additionalProperties": true
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true,
+      "default": {}
+    },
+    "measurements": {
+      "type": "array",
+      "description": "Normalized tabular instrument readings. Empty array for raw_manifest fallback.",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "summary": {
+      "type": "object",
+      "description": "Optional parser-level summary aggregates (e.g. per-sample/target Cq means).",
+      "additionalProperties": true,
+      "default": {}
+    }
+  },
+  "additionalProperties": true
+}

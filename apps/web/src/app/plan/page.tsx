@@ -24,6 +24,8 @@ import {
   type Protocol,
   type Reagent,
 } from "@/lib/api";
+import SmartSchedulerPanel from "@/components/SmartSchedulerPanel";
+import WatchIngestPanel from "@/components/WatchIngestPanel";
 
 function getWeekDays(baseDate: Date): Date[] {
   const day = baseDate.getDay();
@@ -396,6 +398,9 @@ function PlanWorkspaceInner() {
         )}
       </section>
 
+      {/* Section 1.5: OR-Tools Weekly & Cross-Cycle Scheduler */}
+      <SmartSchedulerPanel protocols={protocols} onCommitted={loadAll} />
+
       {/* Section 2: 7-Day Weekly Schedule */}
       <section className="space-y-4 border-b border-zinc-200 pb-8">
         <div className="flex items-center gap-2 text-[16px] font-medium text-zinc-950">
@@ -705,6 +710,9 @@ function PlanWorkspaceInner() {
           )}
         </div>
       </section>
+
+      {/* Section 4: Watch Folder Instrument Ingest */}
+      <WatchIngestPanel runs={runs} />
 
       {/* OCR Staging Confirmation Modal (Shadow only on modal) */}
       {ocrOpen && (
