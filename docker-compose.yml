@@ -1,0 +1,55 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      AUTH_MODE: ${AUTH_MODE:-single}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////app/storage/plantlab.db}
+      SECRET_KEY: ${SECRET_KEY:-change-me-in-production-plantlab-secret}
+      RETAIN_PDF_DEFAULT: ${RETAIN_PDF_DEFAULT:-false}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:7b}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+      DIGEST_INDEX_PATH: /app/data/papers-index.json
+    volumes:
+      - ./data:/app/data:ro
+      - plantlab_api_storage:/app/storage
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000}
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    profiles:
+      - postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-plantlab}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-plantlab}
+      POSTGRES_DB: ${POSTGRES_DB:-plantlab}
+    ports:
+      - "5432:5432"
+    volumes:
+      - plantlab_pg_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  plantlab_api_storage:
+  plantlab_pg_data:

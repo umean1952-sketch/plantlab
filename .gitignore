@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Local databases & private uploads
+*.db
+*.sqlite
+*.sqlite3
+apps/api/private_uploads/
+
+# Node / Next.js
+node_modules/
+apps/web/.next/
+apps/web/out/
+*.tsbuildinfo
+npm-debug.log*
+.pnpm-store/
+
+# Env & editor
+.env
+.env.local
+.env.*.local
+.DS_Store
+.idea/
+.vscode/

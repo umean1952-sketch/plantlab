@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/umean1952-sketch/plantlab/packages/schema/plantlab.schema.json",
+  "title": "PlantLab V1 Core Data Schema",
+  "description": "Shared entity definitions for PlantLab literature discovery, institutional-access deep reading, and experiment planning.",
+  "$defs": {
+    "Paper": {
+      "type": "object",
+      "required": ["id", "title", "source", "access_state"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "abstract": { "type": ["string", "null"] },
+        "authors": { "type": "array", "items": { "type": "string" } },
+        "venue": { "type": ["string", "null"] },
+        "published_date": { "type": ["string", "null"] },
+        "doi": { "type": ["string", "null"] },
+        "pmid": { "type": ["string", "null"] },
+        "pmcid": { "type": ["string", "null"] },
+        "source": { "type": "string", "enum": ["europepmc", "openalex", "pubmed", "biorxiv", "manual"] },
+        "sources": { "type": "array", "items": { "type": "string" } },
+        "species": { "type": "array", "items": { "type": "string" } },
+        "methods": { "type": "array", "items": { "type": "string" } },
+        "gene_ids": { "type": "array", "items": { "type": "string" } },
+        "is_oa": { "type": "boolean" },
+        "oa_url": { "type": ["string", "null"], "format": "uri" },
+        "preprint_url": { "type": ["string", "null"], "format": "uri" },
+        "publisher_url": { "type": ["string", "null"], "format": "uri" },
+        "access_state": {
+          "type": "string",
+          "enum": ["oa_direct", "preprint_direct", "institutional_only"]
+        }
+      }
+    },
+    "PaperCard6Slot": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "research_question",
+        "model_and_materials",
+        "core_methods",
+        "key_findings",
+        "reusable_methods",
+        "caveats_and_gaps",
+        "retain_pdf"
+      ],
+      "properties": {
+        "id": { "type": "string" },
+        "paper_id": { "type": ["string", "null"] },
+        "title": { "type": "string" },
+        "doi": { "type": ["string", "null"] },
+        "research_question": { "type": "string" },
+        "model_and_materials": { "type": "string" },
+        "core_methods": { "type": "string" },
+        "key_findings": { "type": "string" },
+        "reusable_methods": { "type": "array", "items": { "type": "string" } },
+        "caveats_and_gaps": { "type": "string" },
+        "detected_gene_ids": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["gene_id", "species", "links"],
+            "properties": {
+              "gene_id": { "type": "string" },
+              "species": { "type": "string" },
+              "links": {
+                "type": "object",
+                "properties": {
+                  "tair": { "type": ["string", "null"] },
+                  "ensembl_plants": { "type": "string" },
+                  "plantcare": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "extractor_mode": { "type": "string", "enum": ["byok", "ollama", "fallback"] },
+        "retain_pdf": { "type": "boolean", "default": false },
+        "created_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "InstitutionProfile": {
+      "type": "object",
+      "required": ["workspace_id", "access_mode"],
+      "properties": {
+        "id": { "type": "string" },
+        "workspace_id": { "type": "string" },
+        "access_mode": { "type": "string", "enum": ["none", "vpn", "carsi", "ezproxy", "zotero"] },
+        "institution_name": { "type": ["string", "null"] },
+        "ezproxy_template": { "type": ["string", "null"] },
+        "vpn_portal_url": { "type": ["string", "null"] },
+        "carsi_idp_hint": { "type": ["string", "null"] },
+        "zotero_enabled": { "type": "boolean", "default": false },
+        "updated_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "ResearchTopic": {
+      "type": "object",
+      "required": ["id", "workspace_id", "name"],
+      "properties": {
+        "id": { "type": "string" },
+        "workspace_id": { "type": "string" },
+        "name": { "type": "string" },
+        "keywords": { "type": "array", "items": { "type": "string" } },
+        "species": { "type": "array", "items": { "type": "string" } },
+        "methods": { "type": "array", "items": { "type": "string" } },
+        "gene_ids": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "Protocol": {
+      "type": "object",
+      "required": ["id", "workspace_id", "title", "steps"],
+      "properties": {
+        "id": { "type": "string" },
+        "workspace_id": { "type": "string" },
+        "title": { "type": "string" },
+        "source_card_id": { "type": ["string", "null"] },
+        "summary": { "type": ["string", "null"] },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["step_order", "title", "duration_minutes"],
+            "properties": {
+              "id": { "type": "string" },
+              "step_order": { "type": "integer" },
+              "title": { "type": "string" },
+              "description": { "type": ["string", "null"] },
+              "duration_minutes": { "type": "integer", "minimum": 1 },
+              "instrument_category": { "type": ["string", "null"] },
+              "reagents_needed": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "Reagent": {
+      "type": "object",
+      "required": ["id", "workspace_id", "name"],
+      "properties": {
+        "id": { "type": "string" },
+        "workspace_id": { "type": "string" },
+        "name": { "type": "string" },
+        "catalog_number": { "type": ["string", "null"] },
+        "vendor": { "type": ["string", "null"] },
+        "quantity": { "type": ["number", "null"] },
+        "unit": { "type": ["string", "null"] },
+        "storage_location": { "type": ["string", "null"] },
+        "expiry_date": { "type": ["string", "null"] },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "Instrument": {
+      "type": "object",
+      "required": ["id", "workspace_id", "name"],
+      "properties": {
+        "id": { "type": "string" },
+        "workspace_id": { "type": "string" },
+        "name": { "type": "string" },
+        "category": { "type": ["string", "null"] },
+        "location": { "type": ["string", "null"] },
+        "booking_slot_minutes": { "type": "integer", "default": 60 },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "ExperimentRun": {
+      "type": "object",
+      "required": ["id", "workspace_id", "title", "start_time", "end_time", "status"],
+      "properties": {
+        "id": { "type": "string" },
+        "workspace_id": { "type": "string" },
+        "protocol_id": { "type": ["string", "null"] },
+        "title": { "type": "string" },
+        "instrument_id": { "type": ["string", "null"] },
+        "start_time": { "type": "string", "format": "date-time" },
+        "end_time": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["planned", "in_progress", "completed", "cancelled"] },
+        "notes": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

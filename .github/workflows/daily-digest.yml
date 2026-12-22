@@ -1,0 +1,48 @@
+name: Daily Literature Digest
+
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Lookback window in days"
+        required: false
+        default: "14"
+      limit:
+        description: "Maximum papers to retain in index"
+        required: false
+        default: "60"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pipeline dependencies
+        run: pip install -r pipelines/daily-digest/requirements.txt
+      - name: Fetch daily plant molecular biology digest
+        env:
+          UNPAYWALL_EMAIL: ${{ secrets.UNPAYWALL_EMAIL }}
+        run: |
+          python3 pipelines/daily-digest/fetch_digest.py \
+            --days "${{ github.event.inputs.days || '14' }}" \
+            --limit "${{ github.event.inputs.limit || '60' }}" \
+            --output data/papers-index.json
+      - name: Commit updated digest index
+        run: |
+          if git diff --quiet data/papers-index.json; then
+            echo "No changes in data/papers-index.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/papers-index.json
+          git commit -m "chore(digest): update daily papers-index.json"
+          git push
