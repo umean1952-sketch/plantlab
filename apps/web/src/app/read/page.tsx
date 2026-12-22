@@ -5,13 +5,18 @@ import { Suspense, useCallback, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import {
   ArrowRight,
+  BookDown,
   Dna,
   ExternalLink,
   FileUp,
   Lock,
+  ScanLine,
   Sparkles,
   Trash2,
+  X,
 } from "lucide-react";
+import { IntegrationsPanel } from "@/components/IntegrationsPanel";
+import { OcrUploadModal } from "@/components/OcrUploadModal";
 import { apiFetch, getLocalPrefs, type PaperCard } from "@/lib/api";
 
 function ReadWorkspaceInner() {
@@ -26,6 +31,8 @@ function ReadWorkspaceInner() {
   const [text, setText] = useState("");
   const [pdfFile, setPdfFile] = useState<File | null>(null);
   const [retainPdf, setRetainPdf] = useState(false);
+  const [ocrOpen, setOcrOpen] = useState(false);
+  const [zoteroOpen, setZoteroOpen] = useState(false);
 
   useEffect(() => {
     const prefs = getLocalPrefs();
@@ -71,6 +78,11 @@ function ReadWorkspaceInner() {
         if (prefs.llmModel) form.append("llm_model", prefs.llmModel);
         if (prefs.ollamaBaseUrl) form.append("ollama_base_url", prefs.ollamaBaseUrl);
         if (prefs.ollamaModel) form.append("ollama_model", prefs.ollamaModel);
+        if (prefs.visionBaseUrl) form.append("vision_base_url", prefs.visionBaseUrl);
+        if (prefs.visionModel) form.append("vision_model", prefs.visionModel);
+        if (prefs.ollamaVisionModel) {
+          form.append("ollama_vision_model", prefs.ollamaVisionModel);
+        }
 
         created = await apiFetch<PaperCard>("/api/papers/read/pdf", {
           method: "POST",
@@ -118,8 +130,26 @@ function ReadWorkspaceInner() {
     <div className="min-h-screen grid grid-cols-1 lg:grid-cols-12">
       {/* Left Pane: Input & Saved Cards */}
       <section className="lg:col-span-5 border-r border-zinc-200 p-6 space-y-6">
-        <header className="border-b border-zinc-200 pb-4">
+        <header className="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-200 pb-4">
           <h1 className="text-[20px] font-semibold text-zinc-950">论文精读</h1>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setZoteroOpen(true)}
+              className="inline-flex items-center gap-2 px-2 py-2 rounded border border-zinc-200 text-[12px] text-zinc-950 hover:bg-zinc-50"
+            >
+              <BookDown size={14} className="text-accent" />
+              <span>Zotero 导入</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setOcrOpen(true)}
+              className="inline-flex items-center gap-2 px-2 py-2 rounded border border-zinc-200 text-[12px] text-zinc-950 hover:bg-zinc-50"
+            >
+              <ScanLine size={14} className="text-accent" />
+              <span>OCR 识别</span>
+            </button>
+          </div>
         </header>
 
         <form onSubmit={handleAnalyze} className="space-y-4 border-b border-zinc-200 pb-6">
@@ -382,6 +412,55 @@ function ReadWorkspaceInner() {
           </>
         )}
       </section>
+
+      <OcrUploadModal
+        open={ocrOpen}
+        onClose={() => setOcrOpen(false)}
+        defaultTarget="scanned_pdf_page"
+        onScannedTextExtracted={(extractedText, filename) => {
+          setPdfFile(null);
+          setText(extractedText);
+          if (!title.trim()) {
+            setTitle(filename.replace(/\.[^.]+$/, ""));
+          }
+        }}
+      />
+
+      {zoteroOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-zinc-950/40 flex items-center justify-center p-4"
+          role="dialog"
+          aria-modal="true"
+          aria-label="从本地 Zotero 导入"
+        >
+          <div className="bg-white border border-zinc-200 rounded shadow-lg max-w-[720px] w-full max-h-[90vh] overflow-y-auto p-6 space-y-6">
+            <header className="flex items-center justify-between border-b border-zinc-200 pb-4">
+              <h2 className="text-[16px] font-semibold text-zinc-950">
+                从 Zotero 本地库导入精读卡
+              </h2>
+              <button
+                type="button"
+                onClick={() => setZoteroOpen(false)}
+                aria-label="关闭弹窗"
+                className="p-2 text-zinc-500 hover:text-zinc-950"
+              >
+                <X size={16} />
+              </button>
+            </header>
+            <IntegrationsPanel
+              mode="zotero_only"
+              onImported={(card) => {
+                setCards((prev) => [
+                  card,
+                  ...prev.filter((existing) => existing.id !== card.id),
+                ]);
+                setSelected(card);
+                setZoteroOpen(false);
+              }}
+            />
+          </div>
+        </div>
+      )}
     </div>
   );
 }

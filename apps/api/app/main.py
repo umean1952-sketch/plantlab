@@ -7,7 +7,17 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import Settings
 from app.db import build_engine, build_session_factory, init_db
-from app.routers import auth, health, institution, papers, planning, scheduler, topics, watch
+from app.routers import (
+    auth,
+    health,
+    institution,
+    integrations,
+    papers,
+    planning,
+    scheduler,
+    topics,
+    watch,
+)
 
 
 def create_app(settings_override: Settings | None = None) -> FastAPI:
@@ -28,6 +38,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.cors_origins or ["*"],
+        allow_origin_regex=r"^(chrome-extension|moz-extension)://.*$",
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],
@@ -36,6 +47,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
     app.include_router(health.router)
     app.include_router(auth.router)
     app.include_router(institution.router)
+    app.include_router(integrations.router)
     app.include_router(topics.router)
     app.include_router(papers.router)
     app.include_router(planning.router)

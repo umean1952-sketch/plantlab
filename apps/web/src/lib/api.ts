@@ -9,8 +9,12 @@ export interface LocalClientPrefs {
   llmBaseUrl: string;
   llmApiKey: string;
   llmModel: string;
+  visionBaseUrl: string;
+  visionModel: string;
   ollamaBaseUrl: string;
   ollamaModel: string;
+  ollamaVisionModel: string;
+  zoteroLocalApiUrl: string;
   retainPdfDefault: boolean;
 }
 
@@ -18,8 +22,12 @@ export const DEFAULT_LOCAL_PREFS: LocalClientPrefs = {
   llmBaseUrl: "",
   llmApiKey: "",
   llmModel: "gpt-4o-mini",
+  visionBaseUrl: "",
+  visionModel: "qwen2.5-vl",
   ollamaBaseUrl: "",
   ollamaModel: "qwen2.5:7b",
+  ollamaVisionModel: "qwen2.5vl",
+  zoteroLocalApiUrl: "http://127.0.0.1:23119/api/users/0",
   retainPdfDefault: false,
 };
 
@@ -434,4 +442,130 @@ export interface WatchIngestRecord {
     created_at: string;
   };
   created_at: string;
+}
+
+// --- V2 Track A: Vision OCR, Zotero Local Bridge & Clipper ---
+
+export type OcrTargetType =
+  | "reagent_label"
+  | "instrument_readout"
+  | "scanned_pdf_page";
+
+export type OcrProvider =
+  | "openai_compat_vision"
+  | "ollama_vision"
+  | "manual_fallback";
+
+export interface OcrReagentLabelData {
+  name: string | null;
+  cas: string | null;
+  lot: string | null;
+  concentration: string | null;
+  qty: number | null;
+  unit: string | null;
+  storage_temp: string | null;
+  expiry: string | null;
+  hazard_notes: string | null;
+  field_confidence: Record<string, number>;
+}
+
+export interface OcrInstrumentReadoutData {
+  instrument: string | null;
+  metric: string | null;
+  value: string | number | null;
+  unit: string | null;
+  recorded_at: string | null;
+  field_confidence: Record<string, number>;
+}
+
+export interface OcrScannedPdfData {
+  markdown: string;
+  text: string;
+  field_confidence: Record<string, number>;
+}
+
+export interface OcrAnalyzeResponse {
+  target_type: OcrTargetType;
+  provider: OcrProvider;
+  model: string | null;
+  committed: boolean;
+  filename: string | null;
+  warning: string | null;
+  data: Record<string, unknown>;
+  field_confidence: Record<string, number>;
+}
+
+export interface OcrConfirmReagentRequest {
+  name: string;
+  cas?: string | null;
+  lot?: string | null;
+  concentration?: string | null;
+  qty?: number | null;
+  unit?: string | null;
+  storage_temp?: string | null;
+  expiry?: string | null;
+  hazard_notes?: string | null;
+  vendor?: string | null;
+  catalog_number?: string | null;
+  notes?: string | null;
+  provider?: string | null;
+}
+
+export interface OcrConfirmReagentResponse {
+  committed: boolean;
+  reagent: Reagent;
+}
+
+export interface ZoteroCollection {
+  key: string;
+  name: string;
+  num_items: number;
+}
+
+export interface ZoteroAttachment {
+  key: string;
+  parent_key: string | null;
+  filename: string;
+  content_type: string;
+  file_url: string;
+}
+
+export interface ZoteroItem {
+  key: string;
+  item_type: string;
+  title: string;
+  authors: string[];
+  doi: string | null;
+  url: string | null;
+  abstract: string | null;
+  venue: string | null;
+  date: string | null;
+  pdf_attachments: ZoteroAttachment[];
+}
+
+export interface ZoteroStatusResponse {
+  status: "connected" | "zotero_unreachable";
+  reachable: boolean;
+  base_url: string;
+  collections_count: number;
+  collections: ZoteroCollection[];
+  setup_note: string | null;
+  error: string | null;
+}
+
+export interface ZoteroItemsResponse {
+  status: "connected" | "zotero_unreachable";
+  reachable: boolean;
+  base_url: string;
+  collections: ZoteroCollection[];
+  items: ZoteroItem[];
+  setup_note: string | null;
+  error: string | null;
+}
+
+export interface ZoteroImportResponse {
+  status: "imported";
+  item_key: string;
+  used_local_pdf: boolean;
+  card: PaperCard;
 }
