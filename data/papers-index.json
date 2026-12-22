@@ -1,0 +1,328 @@
+{
+  "generated_at": "2026-12-22T08:26:18.315304+00:00",
+  "sources": [
+    "europepmc",
+    "openalex",
+    "pubmed",
+    "biorxiv"
+  ],
+  "papers": [
+    {
+      "id": "paper_231641179852",
+      "title": "Physics-informed reconstruction of glutamate reporter signals across imaging gaps in wounded Arabidopsis leaves",
+      "abstract": "Leaf movement and defocus can interrupt fluorescence imaging of plant wound responses. Product compleX-PINN fits sparse iGluSnFR observations under a diffusion prior using a sum of products of spatial and temporal Cauchy factors. The analytical form of these factors lets us evaluate the time derivative and spatial curvatures directly in fused GPU kernels. A recording of a wounded Arabidopsis leaf illustrates reconstruction through an imaging interruption. When usable frames were withheld in separate recordings, the model preserved the measured ordering of fluorescence with distance from the wound. Temporal interpolation gave lower image errors, and shape-preserving cubic interpolation also gave lower regional errors. In an analytical diffusion experiment, the model recovered spatial gradients and time derivatives within the gap more accurately than either interpolant. Product compleX-PINN used fewer trainable neural parameters and had a shorter mean training time per recording than every physics-informed baseline tested.",
+      "authors": [
+        "Zishan Qian",
+        "Chenhao Si",
+        "Shing–Tung Yau",
+        "Ming Yan",
+        "Rongling Wu"
+      ],
+      "venue": "Research Square",
+      "published_date": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11978064/v1",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.21203/rs.3.rs-11978064/v1",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.21203/rs.3.rs-11978064/v1",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_6aa98cc5986d",
+      "title": "One Stress, Three Strategies: Distinct Physiological Recovery Mechanisms in Rice after Short-Term Submergence",
+      "abstract": "Flooding is one of the main threats to rice production, and its frequency keeps rising with climate change. Rice survives complete submergence through two opposite strategies, quiescence and escape, but most studies report only survival or final biomass. We compared three genotypes with different strategies and genetic backgrounds, the submergence-sensitive indica cultivar IR64, the SUB1A introgression line IR64-SUB1, and the japonica model variety Kitaake. Plants were completely submerged for seven days at the vegetative stage and then allowed to recover. Growth, leaf chlorophyll, gas exchange and chlorophyll fluorescence, leaf reflectance indices, superoxide accumulation and tissue carbon and nitrogen were measured. All three genotypes lost a large share of their dry biomass (IR64 -76%, IR64-SUB1 -60%, Kitaake -64%), and the genotype by treatment interaction for biomass was not significant. For height, chlorophyll, photosystem II efficiency, leaf carbon and all six reflectance indices, however, the genotype by treatment interaction was significant. IR64-SUB1 was shorter than its control and had fewer tillers, but showed no significant change in chlorophyll, photosystem II efficiency, leaf carbon or reflectance pigment indices. Kitaake grew taller than its control during the recovery week, but it lost chlorophyll, carbon and biomass. IR64 did not restrain elongation. After recovery its transpiration was significantly higher than in its control, and it was the only genotype with a significant decline in photosystem II efficiency. Qualitative NBT staining fitted this picture, with the weakest superoxide staining in IR64-SUB1. The three genotypes therefore reached a similar biomass loss by three different routes. Only the SUB1 line showed no significant loss of chlorophyll, leaf carbon and pigment indices. From this physiological status we infer that it kept a greater capacity to recover, although regrowth and survival after a longer recovery period were not measured. Separating the biomass lost during stress from the capacity to recover afterwards may be useful when breeding flood-resilient rice.",
+      "authors": [
+        "Fidan Gahramanli"
+      ],
+      "venue": "Acta Botanica Caucasica",
+      "published_date": "2026-12-20",
+      "doi": "10.30546/abc.2026.504091",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.30546/abc.2026.504091",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.30546/abc.2026.504091",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_23d69c50f0af",
+      "title": "Alternative Splicing Reshapes the Potential m6 A Landscape of Novel Transcript Isoforms in Arabidopsis thaliana",
+      "abstract": "In this study, we investigated the impact of alternative splicing on the potential N6-methyladenosine (m 6 A) landscape of novel transcript isoforms in Arabidopsis thaliana using Oxford Nanopore long-read RNA sequencing data. Predicted motif positions were converted to genomic coordinates and compared with single-nucleotide m 6 A sites from the GSE245738 m 6 A-SAC-seq dataset to identify experimentally supported methylation events. A total of 335,381 DRACH motifs were detected across all transcript isoforms, of which 51,874 overlapped experimentally identified m 6 A sites. Comparative analysis of annotated and novel isoforms identified 8,307 candidate m 6 A sites that were gained and 42,291 that were lost as a consequence of alternative splicing. Among these, 374 gained and 3,868 lost sites were supported by experimental methylation data. These changes affected 1,011 and 1,867 genes at the candidate level and 100 and 854 genes at the experimentally supported level, respectively. Gene Ontology analysis of genes acquiring experimentally supported m 6 A sites revealed significant enrichment for chloroplast-and thylakoid-associated cellular component terms. Our findings demonstrate that alternative splicing extensively remodels the potential m 6 A landscape by generating and eliminating methylation-associated sequence contexts in novel transcript isoforms. This work highlights an additional layer of transcriptome regulation linking isoform diversity with the epitranscriptomic architecture of plant transcripts.",
+      "authors": [
+        "Ulkar Huseynova Mustafaeva"
+      ],
+      "venue": "Acta Botanica Caucasica",
+      "published_date": "2026-12-20",
+      "doi": "10.30546/abc.2026.504137",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.30546/abc.2026.504137",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.30546/abc.2026.504137",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_0291770d2dbf",
+      "title": "Effects of Mineral, Organic and Mycorrhizal Fertilization on Nutrient Concentration, Root Colonization and Yield of Tomato",
+      "abstract": "A field experiment was conducted at the Çukurova University Research and Application Farm to evaluate the effects of mineral fertilisation, animal manure, and mycorrhizal inoculation on nutrient concentration, root colonisation, and tomato (Solanum lycopersicum L.) yield. The experiment was established in the transitional zone between the Menzilat and Artık soil series on clay loam. The Garanto F1 tomato cultivar, widely used in the region, was used as an experimental plant. The experiment used a randomised complete block design with four treatments: unfertilized control, mineral fertilisation, animal manure, and mycorrhizal inoculation. Mineral fertilisers were applied at rates equivalent to 300 kg N ha⁻¹, 300 kg P2O5 ha⁻¹ and 450 kg K2O da⁻¹, and animal manure at 28 t ha⁻¹. We inoculated seedlings with mycorrhizae by applying 250 spores per seedling beneath the root system. We evaluated plant nutrient concentrations, root colonisation, and fruit yield. Fertilisation treatments significantly affected leaf N, Ca, Mg, Mn, and Zn concentrations, as well as fruit N, P, K, Fe, Mn, and Zn concentrations. Mineral fertilisation produced the highest leaf N concentration (3.60), whereas mycorrhizal inoculation produced the highest leaf Ca (0.38) and Mg (0.42) concentrations. Animal manure produced the highest leaf Zn concentration (36.09). In fruits, mycorrhizal inoculation produced the highest N, P, and K concentrations, while animal manure produced the highest Fe, Mn, and Zn concentrations. Mycorrhizal inoculation markedly increased root colonisation to 58.7%, compared with 26.0% in the control. Fruit yield differed significantly among treatments and was highest under animal manure application (85.3 ton ha-1), followed by mineral fertilisation (67.7 ton ha-1), mycorrhizal inoculation (61.1 ton ha-1), and the unfertilized control (44.1 ton ha-1). Overall, the results show that organic, mineral, and biological nutrient-management strategies modified tomato nutrient acquisition and productivity through different mechanisms, with animal manure particularly promoting yield and fruit micronutrient concentration, while mycorrhizal inoculation strongly enhanced root colonisation and plant nutrient acquisition. Under fertilization conditions, %K concentration was lower with organic fertiliser application than with mineral. The results suggest analyzing organic fertilisers before application and applying supplemental K if needed.",
+      "authors": [
+        "İbrahim Ortaş"
+      ],
+      "venue": "International Journal of Agricultural and Applied Sciences",
+      "published_date": "2026-12-20",
+      "doi": "10.52804/ijaas2026.7225",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.52804/ijaas2026.7225",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_063666d6b3f7",
+      "title": "Health Risk Analysis of Pesticide Residues and Heavy Metal Content of Rice Samples Parts of Taraba State Nigeria",
+      "abstract": "Rice is a staple food in Nigeria, making contamination with pesticide residues and heavy metals a significant public health concern. This study assessed the potential health risks associated with pesticide residues and heavy metal contamination in locally produced and imported rice samples collected in Taraba State, Nigeria. Concentrations of lead, zinc, iron, cadmium, copper, and pesticide residues were quantified using atomic absorption spectroscopy, high-performance liquid chromatography, and gas chromatography–mass spectrometry. Locally produced CP rice exhibited the highest concentrations of lead (0.370 ± 0.002 mg/kg), zinc (0.200 ± 0.001 mg/kg), and iron (0.200 ± 0.001 mg/kg). Zinc concentrations were otherwise relatively uniform across samples. The lowest concentrations of lead (0.124 ± 0.001 mg/kg), iron (0.100 ± 0.001 mg/kg), and copper (0.100 ± 0.001 mg/kg) were observed among Dogo Dogo and imported rice samples. Cadmium concentrations were elevated in imported rice (0.0092 ± 0.002 mg/kg), whereas Election rice exhibited the lowest concentration (0.0055 ± 0.001 mg/kg). Paraquat, dichlorvos (DDVP), atrazine, and glyphosate were also detected at varying concentrations. Contaminant concentrations in several samples exceeded internationally recommended safety thresholds, raising concerns about potential health risks associated with chronic dietary exposure, including cancer, kidney impairment, neurological disorders, and endocrine disruption. These findings underscore the need for stricter regulatory oversight, improved agricultural practices, and greater consumer awareness. The study provides empirical evidence to inform food safety policies and strategies aimed at reducing rice contamination and protecting public health in Nigeria.",
+      "authors": [
+        "Iruka Assumpta",
+        "Otitujo Olawale",
+        "Isaac John Umaru"
+      ],
+      "venue": "African Journal of Biochemistry and Molecular Biology Research",
+      "published_date": "2026-12-20",
+      "doi": "10.58578/ajbmbr.v4i1.12933",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [
+        "Proteomics"
+      ],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://ejournal.yasin-alsys.org/AJBMBR/article/download/12933/9568/12933.pdf",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.58578/ajbmbr.v4i1.12933",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_e013719a668b",
+      "title": "CRF1 couples light perception to DNA repair and ABA response during Arabidopsis thaliana seed germination.",
+      "abstract": "Seed germination is a crucial developmental transition that requires the integration of phytochrome-mediated light signaling, abscisic acid (ABA) responses, and maintenance of genomic integrity. Here, we show that light-dependent germination is impaired in mutants lacking the AP2/ERF transcription factor CRF1, whose expression is induced by phyA and phyB under far-red and red light, respectively. CRF1 directly activates PHYA and PHYB transcription, thereby reinforcing light signal output. This amplification is constrained by PIF1 through direct transcriptional repression of CRF1 and inhibition of its DNA-binding activity. ABA suppresses CRF1 expression by promoting ABI5 binding to the CRF1 promoter, whereas CRF1 activates AHG1, which attenuates ABA signaling. Moreover, we reveal a direct link between light perception and genome maintenance, by showing that CRF1 directly activates the DNA ligase gene LIG6 to facilitate the completion of germination. Consistently, the loss of CRF1, PHYA, or PHYB leads to elevated DNA damage accumulation. Our findings identify CRF1 as an integrator of light signal amplification, hormonal crosstalk, and genome stability during seed germination.",
+      "authors": [
+        "Tan C",
+        "Duan Y",
+        "Ma Y",
+        "Duan Y",
+        "Wang J",
+        "Ma C",
+        "Hiltbrunner A",
+        "Li Z"
+      ],
+      "venue": "Nature communications",
+      "published_date": "2026-12-19",
+      "doi": "10.1038/s41467-026-80281-6",
+      "pmid": "43216899",
+      "pmcid": "PMC13888564",
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888564/",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1038/s41467-026-80281-6",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_2610b792463c",
+      "title": "Early transcriptional responses to Verticillium dahliae infection reveal a positive role of StoWRKY11 in Solanum torvum resistance.",
+      "abstract": "Solanum torvum (S. torvum) is an important genetic resource for improving Verticillium wilt resistance in eggplant, and transcriptional regulators play a critical role in the early defense response to Verticillium dahliae (V. dahliae) during its interaction with S. torvum. In this study, microscopic observations and statistical analyses revealed dynamic changes in V. dahliae infection on S. torvum roots, characterized by spore attachment at 3h post-inoculation (hpi), spore germination at 12 hpi, and hyphal growth and expansion at 30 hpi. Transcriptome analysis at these infection stages revealed a progressive shift in host metabolism, from primary metabolic adjustment at 3 hpi to the coordinated involvement of primary and secondary metabolism at 12 hpi, followed by increasingly prominent phenylpropanoid metabolism, secondary cell-wall formation, and lignin biosynthesis at 30 hpi. Notably, transcription factor-related terms were consistently enriched across all infection stages, with numerous WRKY transcription factors. We further identified 68 StoWRKY family members in the S. torvum genome. Expression profiling of roots collected at different infection stages identified multiple StoWRKY genes that were differentially expressed in response to V. dahliae infection. Among them, Sto0251000.1 exhibited sustained induction at 3, 6, 12, and 30 hpi, implying its potential involvement in defence responses across multiple infection stages. Based on phylogenetic and domain analyses, Sto0251000.1 was designated as StoWRKY11. RT-qPCR analysis showed that StoWRKY11 was expressed in multiple tissues, with higher transcript levels in roots and stems than in leaves, and was significantly induced by exogenous salicylic acid (SA) and abscisic acid (ABA) treatments. Subcellular localization analysis demonstrated that StoWRKY11 was predominantly localized in the nucleus. Virus-induced gene silencing (VIGS) of StoWRKY11 significantly increased disease index following V. dahliae inoculation and resulted in leaf chlorosis, unilateral leaf wilting, and vascular browning. Silencing of StoWRKY11 was also associated with reduced lignin accumulation in infected plants. Heterologous overexpression of StoWRKY11 in Arabidopsis thaliana (A. thaliana) enhanced resistance to Verticillium wilt and increased lignin content. Collectively, these results demonstrate that StoWRKY11 positively regulates S. torvum resistance to V. dahliae and provides a key candidate transcription factor for further elucidating the molecular mechanisms underlying Verticillium wilt resistance in S. torvum.",
+      "authors": [
+        "Cheng F",
+        "Zhou T",
+        "Wang X",
+        "Li Y",
+        "Du W",
+        "Shen S",
+        "Luo S",
+        "Chen X"
+      ],
+      "venue": "Plant science : an international journal of experimental plant biology",
+      "published_date": "2026-12-18",
+      "doi": "10.1016/j.plantsci.2026.113659",
+      "pmid": "43211906",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113659",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_5ed3315bb2b2",
+      "title": "Vigabatrin-conjugated gold nanoparticles modulate ROS-GABA shunt signaling pathway to delay leaf senescence in Solanum lycopersicum L.",
+      "abstract": "Leaf senescence is associated with the disturbance of cellular redox equilibrium, accelerating excessive reactive oxygen species (ROS) accumulation, chlorophyll catabolism, and progressively weakens photosynthetic activity. In this study, vigabatrin-conjugated gold nanoparticles (V-B-AuNPs) synthesized using betel leaf-mediated gold nanoparticles, were evaluated for their ability to regulate ROS-GABA signaling and delay leaf senescence in tomato (Solanum lycopersicum L.). Seed priming with 200 µM V-B-AuNPs significantly enhanced shoot fresh biomass (58.3%), shoot dry biomass (78.5%), and soil plant analysis development (SPAD) chlorophyll index (80.3%) compared with the control. Treatment with 200 µM V-B-AuNPs increased endogenous GABA levels by approximately 30%, modulated GABA-shunt enzyme activities, and reduced malondialdehyde content by 58.6%. Enhanced activities of the enzymatic antioxidant system contributed to improved cellular redox homeostasis, while histochemical analyses confirmed reduced ROS accumulation in treated leaves. Furthermore, 200 µM V-B-AuNPs promoted GABA accumulation, enhanced the antioxidant defense system, preserved photosynthetic performance and soluble protein content, thereby maintaining cellular redox homeostasis and delaying leaf senescence. These findings highlight 200 µM V-B-AuNPs as a promising nano biotechnological strategy for regulating ROS-GABA signalling and delaying leaf senescence in tomato plants.",
+      "authors": [
+        "Raheem A",
+        "Amir M",
+        "Singh RK",
+        "Jalil SU",
+        "Verma K",
+        "Ansari MI"
+      ],
+      "venue": "Plant science : an international journal of experimental plant biology",
+      "published_date": "2026-12-18",
+      "doi": "10.1016/j.plantsci.2026.113662",
+      "pmid": "43211905",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113662",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_f09c1af1c917",
+      "title": "RCAR1 Integrates Developmental and Environmental Signalling to Control Arabidopsis Root Meristem Activity.",
+      "abstract": "Root growth depends on the continuous integration of developmental programmes with environmental signals, yet how developmental and stress-responsive hormone signalling pathways are integrated within the root remains poorly understood. Here, we investigated whether abscisic acid (ABA) signalling contributes to cytokinin (CK)-dependent regulation of root meristem activity during root adaptation to submergence in Arabidopsis thaliana. We identified the ABA receptor REGULATORY COMPONENT OF ABA RECEPTOR 1 (RCAR1) as an essential component of the CK-dependent regulation of the root meristem and showed that it is also required for submergence-induced arrest of root growth. Furthermore, CK enhanced ABA-response specifically within the lateral root cap, where ABA rapidly accumulated following submergence, identifying this tissue as a potential spatial domain where developmental and environmental signalling converge. Together, these findings reveal that CK recruits an RCAR1-dependent ABA signalling module to regulate root meristem activity with environmental adaptation. These complementary molecular and spatial mechanisms provide a mechanistic framework for understanding how developmental and environmental signalling are integrated to maintain root plasticity under water-related stress.",
+      "authors": [
+        "Vinciarelli F",
+        "Terenzi A",
+        "Salvi E",
+        "Svolacchia N",
+        "Argirò L",
+        "Kazmi H",
+        "Scintu D",
+        "De Nittis M",
+        "Unterholzner SJ",
+        "Bertolotti G",
+        "Cazzaniga F",
+        "Shtin M"
+      ],
+      "venue": "Plant, cell & environment",
+      "published_date": "2026-12-18",
+      "doi": "10.1111/pce.71126",
+      "pmid": "43210985",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/pce.71126",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_d4f0275a6c58",
+      "title": "Additive effects underlie Mendelian inheritance and contribute to crop heterosis",
+      "abstract": "Mendel focused on \"dominant\" characters but left \"intermediate\" ones in his study, and the genetic basis of these intermediate phenotypes has remained largely unexplored. Here, we use genotypic data from four genes-OsMADS1, IPA1, Ghd7, and SiSD1-to investigate the inheritance patterns in rice and foxtail millet. We show that the fundamental inheritance patterns of these genes are additive effects on both component and compound traits in hybrids, whereas additive effects involving at least two genes generate non-additive effects on compound traits such as yield. We propose that only optimal balances of reciprocal inequality in parental contributions to component traits generates overdominant effects on compound traits, and we suggest that \"A+\" and \"A-\" notation more accurately represents these genes than \"A\" and \"a\". Our findings clarify the relationship between additive and non-additive effects and guide the utilization of heterosis in hybrid breeding.",
+      "authors": [
+        "Dan, Z.",
+        "Chen, Y."
+      ],
+      "venue": "bioRxiv",
+      "published_date": "2026-12-08",
+      "doi": "10.64898/2026.11.12.766085",
+      "pmid": null,
+      "pmcid": null,
+      "source": "biorxiv",
+      "sources": [
+        "biorxiv"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": null,
+      "preprint_url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766085",
+      "publisher_url": "https://doi.org/10.64898/2026.11.12.766085",
+      "access_state": "preprint_direct"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "PlantLab",
+  "short_name": "PlantLab",
+  "description": "Free open-source plant molecular biology literature digest, institutional-access reading, and experiment planning.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0F766E"
+}
