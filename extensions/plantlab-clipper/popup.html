@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlantLab Clipper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+          <h1>PlantLab Clipper</h1>
+        </div>
+        <button id="toggle-settings-btn" type="button" class="btn-ghost" aria-expanded="false">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+          </svg>
+          <span>连接设置</span>
+        </button>
+      </header>
+
+      <div class="notice" role="note">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          <path d="m9 12 2 2 4-4" />
+        </svg>
+        <span>仅读取当前已认证标签页的元数据与选中文本；不读取 Cookie 或密码，不绕过付费墙。</span>
+      </div>
+
+      <section id="settings-section" class="section hidden">
+        <div class="field">
+          <label for="api-base-url">PlantLab API 地址</label>
+          <input id="api-base-url" type="url" placeholder="http://localhost:8000" />
+        </div>
+        <div class="field">
+          <label for="bearer-token">Bearer Token（多用户模式可选）</label>
+          <input id="bearer-token" type="password" placeholder="留空表示本地单用户模式" />
+        </div>
+        <div class="field">
+          <label for="workspace-id">Workspace ID（可选）</label>
+          <input id="workspace-id" type="text" placeholder="留空使用默认工作区" />
+        </div>
+        <button id="save-settings-btn" type="button" class="btn-secondary">保存连接配置</button>
+      </section>
+
+      <form id="clip-form" class="section">
+        <div class="field">
+          <label for="title-input">标题</label>
+          <input id="title-input" type="text" required placeholder="论文标题" />
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="doi-input">DOI</label>
+            <input id="doi-input" type="text" class="mono" placeholder="10.xxxx/..." />
+          </div>
+          <div class="field">
+            <label for="authors-input">作者（逗号分隔）</label>
+            <input id="authors-input" type="text" placeholder="A. Lin, B. Chen" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="url-input">页面链接</label>
+          <input id="url-input" type="url" class="mono" placeholder="https://..." />
+        </div>
+
+        <div class="field">
+          <label for="abstract-input">摘要 / 选中文本</label>
+          <textarea id="abstract-input" rows="4" placeholder="自动捕获页面摘要或划词文本"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="pdf-file-input">本地 PDF 附件（可选，默认仅内存解析）</label>
+          <input id="pdf-file-input" type="file" accept="application/pdf" />
+        </div>
+
+        <label class="checkbox-row">
+          <input id="retain-pdf-input" type="checkbox" />
+          <span>在私有工作区保留上传的 PDF（默认关闭）</span>
+        </label>
+
+        <div id="status-box" class="status-box hidden" role="status"></div>
+
+        <div class="actions">
+          <button id="refresh-btn" type="button" class="btn-secondary">重新读取页面</button>
+          <button id="submit-btn" type="submit" class="btn-primary">发送到 PlantLab</button>
+        </div>
+      </form>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

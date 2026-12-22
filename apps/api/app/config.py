@@ -36,8 +36,18 @@ class Settings:
     llm_base_url: str = field(default_factory=lambda: os.getenv("LLM_BASE_URL", "").strip())
     llm_api_key: str = field(default_factory=lambda: os.getenv("LLM_API_KEY", "").strip())
     llm_model: str = field(default_factory=lambda: os.getenv("LLM_MODEL", "gpt-4o-mini").strip())
+    vision_base_url: str = field(default_factory=lambda: os.getenv("VISION_BASE_URL", "").strip())
+    vision_model: str = field(default_factory=lambda: os.getenv("VISION_MODEL", "qwen2.5-vl").strip())
     ollama_base_url: str = field(default_factory=lambda: os.getenv("OLLAMA_BASE_URL", "").strip())
     ollama_model: str = field(default_factory=lambda: os.getenv("OLLAMA_MODEL", "qwen2.5:7b").strip())
+    ollama_vision_model: str = field(
+        default_factory=lambda: os.getenv("OLLAMA_VISION_MODEL", "qwen2.5vl").strip()
+    )
+    zotero_local_api_url: str = field(
+        default_factory=lambda: os.getenv(
+            "ZOTERO_LOCAL_API_URL", "http://127.0.0.1:23119/api/users/0"
+        ).strip()
+    )
     digest_index_path: str = field(default_factory=_default_digest_path)
     private_upload_dir: str = field(default_factory=_default_private_upload_dir)
     cors_origins: list[str] = field(

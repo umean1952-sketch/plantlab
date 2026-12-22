@@ -93,14 +93,49 @@ def detect_plant_genes(text: str) -> list[dict[str, Any]]:
     return detected
 
 
-def extract_text_from_pdf_bytes(pdf_bytes: bytes, max_pages: int = 25) -> str:
+def extract_text_from_pdf_bytes(
+    pdf_bytes: bytes,
+    max_pages: int = 25,
+    *,
+    settings: Settings | None = None,
+    override: LlmOverride | None = None,
+    enable_ocr_fallback: bool = False,
+    min_text_chars: int = 40,
+) -> str:
     reader = PdfReader(io.BytesIO(pdf_bytes))
     chunks: list[str] = []
     for page in reader.pages[:max_pages]:
         txt = page.extract_text() or ""
         if txt.strip():
             chunks.append(txt.strip())
-    return "\n\n".join(chunks).strip()
+    extracted = "\n\n".join(chunks).strip()
+
+    if len(extracted) < min_text_chars and enable_ocr_fallback and settings is not None:
+        from app.services.ocr_vision import VisionOverride, extract_scanned_pdf_text_via_ocr
+
+        vision_override = (
+            VisionOverride(
+                vision_base_url=override.vision_base_url,
+                llm_base_url=override.llm_base_url,
+                llm_api_key=override.llm_api_key,
+                vision_model=override.vision_model,
+                ollama_base_url=override.ollama_base_url,
+                ollama_vision_model=override.ollama_vision_model,
+            )
+            if override is not None
+            else None
+        )
+        ocr_text, provider = extract_scanned_pdf_text_via_ocr(
+            pdf_bytes=pdf_bytes,
+            settings=settings,
+            override=vision_override,
+            max_pages=min(max_pages, 5),
+        )
+        if ocr_text:
+            logger.info("Used %s OCR fallback for scanned PDF (%d chars)", provider, len(ocr_text))
+            return f"{extracted}\n\n{ocr_text}".strip() if extracted else ocr_text
+
+    return extracted
 
 
 def maybe_store_private_pdf(
@@ -255,6 +290,9 @@ class LlmOverride:
     llm_model: str | None = None
     ollama_base_url: str | None = None
     ollama_model: str | None = None
+    vision_base_url: str | None = None
+    vision_model: str | None = None
+    ollama_vision_model: str | None = None
 
 
 def generate_6slot_card(

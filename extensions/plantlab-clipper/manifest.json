@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "PlantLab Clipper",
+  "version": "0.2.0",
+  "description": "Clip paper metadata and user-selected text from your authenticated browser tab into PlantLab. Never reads cookies or bypasses paywalls.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Clip to PlantLab"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ import {
   ShieldCheck,
   Users,
 } from "lucide-react";
+import { IntegrationsPanel } from "@/components/IntegrationsPanel";
 import {
   apiFetch,
   getLocalPrefs,
@@ -385,6 +386,25 @@ export default function SettingsPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <input
+              value={prefs.visionBaseUrl}
+              onChange={(e) =>
+                setPrefs({ ...prefs, visionBaseUrl: e.target.value })
+              }
+              placeholder="Vision OCR Base URL（留空复用 BYOK Base URL）"
+              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
+            />
+            <input
+              value={prefs.visionModel}
+              onChange={(e) =>
+                setPrefs({ ...prefs, visionModel: e.target.value })
+              }
+              placeholder="Vision 模型 (如 qwen2.5-vl / gpt-4o-mini)"
+              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
+            />
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <input
               value={prefs.ollamaBaseUrl}
               onChange={(e) =>
                 setPrefs({ ...prefs, ollamaBaseUrl: e.target.value })
@@ -395,7 +415,15 @@ export default function SettingsPage() {
             <input
               value={prefs.ollamaModel}
               onChange={(e) => setPrefs({ ...prefs, ollamaModel: e.target.value })}
-              placeholder="Ollama 模型 (如 qwen2.5:7b)"
+              placeholder="Ollama 文本模型 (如 qwen2.5:7b)"
+              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
+            />
+            <input
+              value={prefs.ollamaVisionModel}
+              onChange={(e) =>
+                setPrefs({ ...prefs, ollamaVisionModel: e.target.value })
+              }
+              placeholder="Ollama 视觉模型 (如 qwen2.5vl)"
               className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
             />
           </div>
@@ -421,7 +449,12 @@ export default function SettingsPage() {
         </form>
       </section>
 
-      {/* 3. Account & Workspace */}
+      {/* 3. Zotero Local Bridge & Browser Clipper */}
+      <section className="border-b border-zinc-200 pb-8">
+        <IntegrationsPanel />
+      </section>
+
+      {/* 4. Account & Workspace */}
       <section className="space-y-4">
         <div className="flex items-center gap-2 text-[16px] font-medium text-zinc-950">
           <Users size={16} className="text-accent" />
