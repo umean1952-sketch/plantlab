@@ -5,7 +5,7 @@ import { Sidebar } from "@/components/Sidebar";
 export const metadata: Metadata = {
   title: "PlantLab",
   description:
-    "Open-source plant molecular biology literature discovery, institutional-access deep reading, and experiment planning.",
+    "Plant molecular biology literature discovery, deep reading, and experiment planning.",
   manifest: "/manifest.json",
 };
 
@@ -20,10 +20,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="zh-CN">
-      <body className="min-h-screen bg-white text-zinc-950 text-[14px]">
+      <body className="min-h-screen bg-white text-[#171717] text-[14px] font-sans">
         <div className="flex min-h-screen">
           <Sidebar />
-          <main className="flex-1 min-w-0 bg-white">{children}</main>
+          <main className="flex-1 min-w-0 bg-white flex flex-col">
+            {children}
+          </main>
         </div>
       </body>
     </html>

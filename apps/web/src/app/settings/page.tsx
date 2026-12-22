@@ -1,17 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import {
-  AlertTriangle,
-  Building2,
-  Check,
-  Cpu,
-  KeyRound,
-  LogOut,
-  ShieldCheck,
-  Users,
-} from "lucide-react";
+import { AlertTriangle, KeyRound, LogOut } from "lucide-react";
 import { IntegrationsPanel } from "@/components/IntegrationsPanel";
+import { NoticeBanner, ToggleSwitch, TopBar } from "@/components/ui";
 import {
   apiFetch,
   getLocalPrefs,
@@ -29,18 +21,17 @@ import {
 } from "@/lib/api";
 
 const ACCESS_MODES: { value: AccessMode; label: string }[] = [
-  { value: "none", label: "仅出版商直链" },
-  { value: "carsi", label: "CARSI 联合认证" },
-  { value: "ezproxy", label: "高校 EZproxy" },
-  { value: "vpn", label: "校园 VPN" },
-  { value: "zotero", label: "Zotero Connector" },
+  { value: "none", label: "直链" },
+  { value: "carsi", label: "CARSI" },
+  { value: "ezproxy", label: "EZproxy" },
+  { value: "vpn", label: "VPN" },
+  { value: "zotero", label: "Zotero" },
 ];
 
 export default function SettingsPage() {
   const [health, setHealth] = useState<HealthInfo | null>(null);
   const [me, setMe] = useState<AuthMeResponse | null>(null);
 
-  // Institution profile state
   const [accessMode, setAccessMode] = useState<AccessMode>("none");
   const [instName, setInstName] = useState("");
   const [ezproxyTpl, setEzproxyTpl] = useState("");
@@ -48,14 +39,14 @@ export default function SettingsPage() {
   const [carsiHint, setCarsiHint] = useState("");
   const [zoteroEnabled, setZoteroEnabled] = useState(false);
   const [instWarnings, setInstWarnings] = useState<string[]>([]);
-  const [testUrl, setTestUrl] = useState("https://doi.org/10.1093/plcell/koaf001");
+  const [testUrl, setTestUrl] = useState(
+    "https://doi.org/10.1093/plcell/koaf001"
+  );
   const [resolvePreview, setResolvePreview] =
     useState<InstitutionResolveResponse | null>(null);
 
-  // Local client prefs (BYOK / Ollama / Privacy)
   const [prefs, setPrefs] = useState<LocalClientPrefs>(getLocalPrefs);
 
-  // Multi-user auth form
   const [authTab, setAuthTab] = useState<"login" | "register">("login");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -114,9 +105,9 @@ export default function SettingsPage() {
         }),
       });
       setInstWarnings(updated.warnings || []);
-      setSavedNotice("机构访问配置已保存。");
+      setSavedNotice("机构访问配置已保存");
     } catch (err) {
-      setError(err instanceof Error ? err.message : "保存机构访问失败");
+      setError(err instanceof Error ? err.message : "保存失败");
     }
   };
 
@@ -132,14 +123,14 @@ export default function SettingsPage() {
       );
       setResolvePreview(res);
     } catch (err) {
-      setError(err instanceof Error ? err.message : "链接测试失败");
+      setError(err instanceof Error ? err.message : "测试失败");
     }
   };
 
   const handleSaveLocalPrefs = (e: React.FormEvent) => {
     e.preventDefault();
     saveLocalPrefs(prefs);
-    setSavedNotice("本地 AI 与隐私默认配置已保存至浏览器。");
+    setSavedNotice("本地偏好已保存");
   };
 
   const handleAuthSubmit = async (e: React.FormEvent) => {
@@ -166,7 +157,7 @@ export default function SettingsPage() {
       setStoredWorkspaceId(res.workspace.id);
       setEmail("");
       setPassword("");
-      setSavedNotice("已登录并切换工作区。");
+      setSavedNotice("已登录工作区");
       await loadSettings();
     } catch (err) {
       setError(err instanceof Error ? err.message : "认证失败");
@@ -199,399 +190,460 @@ export default function SettingsPage() {
   const hasToken = typeof window !== "undefined" && Boolean(getStoredToken());
 
   return (
-    <div className="max-w-[880px] mx-auto px-6 py-6 space-y-8">
-      <header className="flex items-center justify-between border-b border-zinc-200 pb-4">
-        <h1 className="text-[20px] font-semibold text-zinc-950">设置</h1>
-        {health && (
-          <span className="text-[12px] text-zinc-500">
-            AUTH_MODE: {health.auth_mode} · 服务端 AI: {health.ai_mode}
-          </span>
+    <div className="flex flex-col min-h-screen">
+      <TopBar
+        title="设置"
+        actions={
+          health ? (
+            <span className="inline-flex items-center gap-2 text-[12px] text-[#737373]">
+              <span className="h-2 w-2 rounded-full bg-accent" />
+              <span>
+                {health.auth_mode === "multi" ? "多用户模式" : "单机模式"}
+              </span>
+            </span>
+          ) : null
+        }
+      />
+
+      <div className="max-w-[680px] w-full mx-auto px-8 py-8 space-y-12">
+        {error && (
+          <NoticeBanner
+            tone="error"
+            message={error}
+            onDismiss={() => setError(null)}
+          />
         )}
-      </header>
+        {savedNotice && (
+          <NoticeBanner
+            tone="success"
+            message={savedNotice}
+            onDismiss={() => setSavedNotice(null)}
+          />
+        )}
 
-      {error && (
-        <div className="p-4 border border-zinc-950 rounded text-[14px] text-zinc-950 bg-zinc-50">
-          {error}
-        </div>
-      )}
-
-      {savedNotice && (
-        <div className="p-4 border border-accent rounded flex items-center gap-2 text-[14px] text-accent bg-accent-subtle">
-          <Check size={16} />
-          <span>{savedNotice}</span>
-        </div>
-      )}
-
-      {/* 1. Institutional Access */}
-      <section className="space-y-4 border-b border-zinc-200 pb-8">
-        <div className="flex items-center gap-2 text-[16px] font-medium text-zinc-950">
-          <Building2 size={16} className="text-accent" />
-          <span>高校机构访问引导</span>
-        </div>
-
-        <div className="flex items-center gap-2 text-[12px] text-zinc-500">
-          <ShieldCheck size={14} className="text-accent shrink-0" />
-          <span>
-            PlantLab 不绕过付费墙，也不收集或保存任何高校账号与密码，仅生成安全的合规跳转链接。
-          </span>
-        </div>
-
-        <form onSubmit={handleSaveInstitution} className="space-y-4">
-          <div className="flex flex-wrap gap-2">
-            {ACCESS_MODES.map((m) => (
-              <button
-                key={m.value}
-                type="button"
-                onClick={() => setAccessMode(m.value)}
-                className={`px-4 py-2 rounded border text-[12px] font-medium transition-colors ${
-                  accessMode === m.value
-                    ? "border-accent bg-accent-subtle text-accent"
-                    : "border-zinc-200 text-zinc-700 hover:bg-zinc-50"
-                }`}
-              >
-                {m.label}
-              </button>
-            ))}
+        {/* 1. Institutional Access */}
+        <section>
+          <div className="pb-4 border-b border-[#EFEFEF] flex items-center justify-between">
+            <h2 className="text-[16px] font-semibold text-[#0A0A0A]">
+              机构访问
+            </h2>
           </div>
 
-          {accessMode === "carsi" && (
-            <div className="p-4 border border-zinc-950 rounded flex items-start gap-2 text-[12px] text-zinc-950 bg-zinc-50">
-              <AlertTriangle size={16} className="shrink-0" />
-              <span>
-                使用 CARSI（Shibboleth 联合认证）时请关闭校园 VPN 与 EZproxy，避免双重代理导致身份验证失败或触发出版商风控。
-              </span>
+          <form onSubmit={handleSaveInstitution}>
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-start sm:items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <span className="text-[14px] text-[#171717]">访问方式</span>
+              <div className="flex flex-wrap gap-2">
+                {ACCESS_MODES.map((m) => {
+                  const active = accessMode === m.value;
+                  return (
+                    <button
+                      key={m.value}
+                      type="button"
+                      onClick={() => setAccessMode(m.value)}
+                      className={`h-8 px-2 rounded-md border text-[12px] font-medium transition-colors duration-150 ${
+                        active
+                          ? "border-accent bg-accent-subtle text-accent"
+                          : "border-[#E5E5E5] bg-white text-[#525252] hover:border-[#D4D4D4] hover:text-[#0A0A0A]"
+                      }`}
+                    >
+                      {m.label}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
-          )}
-
-          {instWarnings.length > 0 && accessMode !== "carsi" && (
-            <div className="p-4 border border-zinc-200 rounded space-y-2 text-[12px] text-zinc-700">
-              {instWarnings.map((w, i) => (
-                <div key={i}>{w}</div>
-              ))}
-            </div>
-          )}
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <input
-              value={instName}
-              onChange={(e) => setInstName(e.target.value)}
-              placeholder="高校 / 研究所名称"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
 
             {accessMode === "carsi" && (
+              <div className="py-4 border-b border-[#EFEFEF]">
+                <div className="border-l-2 border-[#0A0A0A] pl-4 flex items-center gap-2 text-[12px] text-[#171717]">
+                  <AlertTriangle size={14} strokeWidth={1.5} className="shrink-0" />
+                  <span>启用 CARSI 时请关闭校园 VPN 与 EZproxy，避免双重代理冲突。</span>
+                </div>
+              </div>
+            )}
+
+            {instWarnings.length > 0 && accessMode !== "carsi" && (
+              <div className="py-4 border-b border-[#EFEFEF] space-y-2 text-[12px] text-[#525252]">
+                {instWarnings.map((w, i) => (
+                  <div key={i} className="border-l-2 border-[#A3A3A3] pl-4">
+                    {w}
+                  </div>
+                ))}
+              </div>
+            )}
+
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717]">高校 / 机构</label>
               <input
-                value={carsiHint}
-                onChange={(e) => setCarsiHint(e.target.value)}
-                placeholder="CARSI 机构英文/中文检索名"
-                className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
+                value={instName}
+                onChange={(e) => setInstName(e.target.value)}
+                placeholder="例如：中国农业大学"
+                className="control-input"
               />
+            </div>
+
+            {accessMode === "carsi" && (
+              <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+                <label className="text-[14px] text-[#171717]">CARSI 机构名</label>
+                <input
+                  value={carsiHint}
+                  onChange={(e) => setCarsiHint(e.target.value)}
+                  placeholder="CARSI 检索名"
+                  className="control-input"
+                />
+              </div>
             )}
 
             {accessMode === "ezproxy" && (
-              <input
-                value={ezproxyTpl}
-                onChange={(e) => setEzproxyTpl(e.target.value)}
-                placeholder="https://ezproxy.univ.edu/login?url={url}"
-                className="px-2 py-2 rounded border border-zinc-200 text-[14px] font-mono"
-              />
+              <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+                <label className="text-[14px] text-[#171717]">EZproxy 模板</label>
+                <input
+                  value={ezproxyTpl}
+                  onChange={(e) => setEzproxyTpl(e.target.value)}
+                  placeholder="https://ezproxy.univ.edu/login?url={url}"
+                  className="control-input font-mono text-[12px]"
+                />
+              </div>
             )}
 
             {accessMode === "vpn" && (
-              <input
-                value={vpnUrl}
-                onChange={(e) => setVpnUrl(e.target.value)}
-                placeholder="https://vpn.univ.edu"
-                className="px-2 py-2 rounded border border-zinc-200 text-[14px] font-mono"
-              />
+              <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+                <label className="text-[14px] text-[#171717]">VPN 入口</label>
+                <input
+                  value={vpnUrl}
+                  onChange={(e) => setVpnUrl(e.target.value)}
+                  placeholder="https://vpn.univ.edu"
+                  className="control-input font-mono text-[12px]"
+                />
+              </div>
             )}
-          </div>
 
-          <label className="flex items-center gap-2 text-[14px] text-zinc-700 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={zoteroEnabled}
-              onChange={(e) => setZoteroEnabled(e.target.checked)}
-              className="accent-accent"
-            />
-            <span>启用 Zotero Connector 保存提示</span>
-          </label>
-
-          <div className="flex items-center gap-2">
-            <button
-              type="submit"
-              className="px-4 py-2 rounded bg-accent text-white text-[14px] font-medium hover:bg-accent-hover"
-            >
-              保存机构配置
-            </button>
-          </div>
-        </form>
-
-        {/* Safe URL Test Preview */}
-        <div className="pt-4 border-t border-zinc-200 space-y-2">
-          <div className="flex gap-2">
-            <input
-              value={testUrl}
-              onChange={(e) => setTestUrl(e.target.value)}
-              className="flex-1 px-2 py-2 rounded border border-zinc-200 text-[12px] font-mono"
-            />
-            <button
-              type="button"
-              onClick={handleTestResolve}
-              className="px-4 py-2 rounded border border-zinc-200 text-[12px] text-zinc-950 hover:bg-zinc-50"
-            >
-              测试链接解析
-            </button>
-          </div>
-          {resolvePreview && (
-            <div className="text-[12px] text-zinc-700 space-y-2 pt-2">
-              <div className="font-mono break-all text-accent">
-                {resolvePreview.resolved_url}
-              </div>
-              <div>{resolvePreview.guidance}</div>
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <span className="text-[14px] text-[#171717]">Zotero Connector</span>
+              <ToggleSwitch
+                checked={zoteroEnabled}
+                onChange={setZoteroEnabled}
+                label="启用保存提示"
+              />
             </div>
-          )}
-        </div>
-      </section>
 
-      {/* 2. BYOK / Ollama & Privacy */}
-      <section className="space-y-4 border-b border-zinc-200 pb-8">
-        <div className="flex items-center gap-2 text-[16px] font-medium text-zinc-950">
-          <Cpu size={16} className="text-accent" />
-          <span>AI 引擎与隐私默认</span>
-        </div>
-
-        <form onSubmit={handleSaveLocalPrefs} className="space-y-4">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <input
-              value={prefs.llmBaseUrl}
-              onChange={(e) => setPrefs({ ...prefs, llmBaseUrl: e.target.value })}
-              placeholder="BYOK Base URL (OpenAI 兼容)"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
-            <input
-              type="password"
-              value={prefs.llmApiKey}
-              onChange={(e) => setPrefs({ ...prefs, llmApiKey: e.target.value })}
-              placeholder="BYOK API Key（留空则无 Key 回退）"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
-            <input
-              value={prefs.llmModel}
-              onChange={(e) => setPrefs({ ...prefs, llmModel: e.target.value })}
-              placeholder="模型名 (如 gpt-4o-mini)"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <input
-              value={prefs.visionBaseUrl}
-              onChange={(e) =>
-                setPrefs({ ...prefs, visionBaseUrl: e.target.value })
-              }
-              placeholder="Vision OCR Base URL（留空复用 BYOK Base URL）"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
-            <input
-              value={prefs.visionModel}
-              onChange={(e) =>
-                setPrefs({ ...prefs, visionModel: e.target.value })
-              }
-              placeholder="Vision 模型 (如 qwen2.5-vl / gpt-4o-mini)"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <input
-              value={prefs.ollamaBaseUrl}
-              onChange={(e) =>
-                setPrefs({ ...prefs, ollamaBaseUrl: e.target.value })
-              }
-              placeholder="本地 Ollama 地址 (如 http://localhost:11434)"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
-            <input
-              value={prefs.ollamaModel}
-              onChange={(e) => setPrefs({ ...prefs, ollamaModel: e.target.value })}
-              placeholder="Ollama 文本模型 (如 qwen2.5:7b)"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
-            <input
-              value={prefs.ollamaVisionModel}
-              onChange={(e) =>
-                setPrefs({ ...prefs, ollamaVisionModel: e.target.value })
-              }
-              placeholder="Ollama 视觉模型 (如 qwen2.5vl)"
-              className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-            />
-          </div>
-
-          <label className="flex items-center gap-2 text-[14px] text-zinc-700 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={prefs.retainPdfDefault}
-              onChange={(e) =>
-                setPrefs({ ...prefs, retainPdfDefault: e.target.checked })
-              }
-              className="accent-accent"
-            />
-            <span>默认在私有工作区保留上传的非 OA PDF 原文（建议保持关闭）</span>
-          </label>
-
-          <button
-            type="submit"
-            className="px-4 py-2 rounded bg-accent text-white text-[14px] font-medium hover:bg-accent-hover"
-          >
-            保存本地偏好
-          </button>
-        </form>
-      </section>
-
-      {/* 3. Zotero Local Bridge & Browser Clipper */}
-      <section className="border-b border-zinc-200 pb-8">
-        <IntegrationsPanel />
-      </section>
-
-      {/* 4. Account & Workspace */}
-      <section className="space-y-4">
-        <div className="flex items-center gap-2 text-[16px] font-medium text-zinc-950">
-          <Users size={16} className="text-accent" />
-          <span>账号与工作区</span>
-        </div>
-
-        {me && (
-          <div className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-4 py-2 border-b border-zinc-200">
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-start gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717] pt-0">链接解析测试</label>
               <div className="space-y-2">
-                <div className="text-[14px] font-medium text-zinc-950">
-                  {me.user.display_name} ({me.user.email})
+                <div className="flex items-center gap-2">
+                  <input
+                    value={testUrl}
+                    onChange={(e) => setTestUrl(e.target.value)}
+                    className="control-input flex-1 font-mono text-[12px]"
+                  />
+                  <button
+                    type="button"
+                    onClick={handleTestResolve}
+                    className="btn-secondary shrink-0"
+                  >
+                    测试
+                  </button>
                 </div>
-                <div className="text-[12px] text-zinc-500">
-                  当前工作区: {me.workspace.name}
-                </div>
+                {resolvePreview && (
+                  <div className="pt-2 space-y-2 text-[12px]">
+                    <div className="font-mono break-all text-accent">
+                      {resolvePreview.resolved_url}
+                    </div>
+                    <div className="text-[#737373]">{resolvePreview.guidance}</div>
+                  </div>
+                )}
               </div>
-              {hasToken && (
-                <button
-                  type="button"
-                  onClick={handleLogout}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded border border-zinc-200 text-[12px] text-zinc-700 hover:bg-zinc-50"
-                >
-                  <LogOut size={14} />
-                  <span>退出登录</span>
-                </button>
-              )}
             </div>
 
-            <div className="flex flex-wrap items-center gap-2">
-              {me.workspaces.map((ws) => (
-                <button
-                  key={ws.id}
-                  type="button"
-                  onClick={() => {
-                    setStoredWorkspaceId(ws.id);
-                    loadSettings();
-                  }}
-                  className={`px-4 py-2 rounded border text-[12px] ${
-                    ws.id === me.workspace.id
-                      ? "border-accent bg-accent-subtle text-accent font-medium"
-                      : "border-zinc-200 text-zinc-700 hover:bg-zinc-50"
-                  }`}
-                >
-                  {ws.name}
-                </button>
-              ))}
-            </div>
-
-            <form onSubmit={handleCreateWorkspace} className="flex gap-2">
-              <input
-                value={newWsName}
-                onChange={(e) => setNewWsName(e.target.value)}
-                placeholder="新建工作区名称"
-                className="flex-1 px-2 py-2 rounded border border-zinc-200 text-[14px]"
-              />
-              <button
-                type="submit"
-                className="px-4 py-2 rounded border border-zinc-200 text-[14px] text-zinc-950 hover:bg-zinc-50"
-              >
-                新建工作区
+            <div className="pt-4 flex justify-end">
+              <button type="submit" className="btn-primary">
+                保存机构配置
               </button>
-            </form>
+            </div>
+          </form>
+        </section>
+
+        {/* 2. AI Engine & Privacy */}
+        <section>
+          <div className="pb-4 border-b border-[#EFEFEF]">
+            <h2 className="text-[16px] font-semibold text-[#0A0A0A]">
+              AI 引擎与隐私
+            </h2>
           </div>
-        )}
 
-        {(health?.auth_mode === "multi" || !me) && (
-          <div className="space-y-4 pt-4 border-t border-zinc-200">
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={() => setAuthTab("login")}
-                className={`px-4 py-2 rounded border text-[12px] ${
-                  authTab === "login"
-                    ? "border-accent bg-accent-subtle text-accent font-medium"
-                    : "border-zinc-200 text-zinc-700"
-                }`}
-              >
-                登录
-              </button>
-              <button
-                type="button"
-                onClick={() => setAuthTab("register")}
-                className={`px-4 py-2 rounded border text-[12px] ${
-                  authTab === "register"
-                    ? "border-accent bg-accent-subtle text-accent font-medium"
-                    : "border-zinc-200 text-zinc-700"
-                }`}
-              >
-                注册新账号
-              </button>
+          <form onSubmit={handleSaveLocalPrefs}>
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717]">BYOK Base URL</label>
+              <input
+                value={prefs.llmBaseUrl}
+                onChange={(e) =>
+                  setPrefs({ ...prefs, llmBaseUrl: e.target.value })
+                }
+                placeholder="https://api.openai.com/v1"
+                className="control-input font-mono text-[12px]"
+              />
             </div>
 
-            <form onSubmit={handleAuthSubmit} className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="邮箱"
-                required
-                className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-              />
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717]">API Key</label>
               <input
                 type="password"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder="密码（至少 6 位）"
-                required
-                className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
+                value={prefs.llmApiKey}
+                onChange={(e) =>
+                  setPrefs({ ...prefs, llmApiKey: e.target.value })
+                }
+                placeholder="sk-..."
+                className="control-input font-mono text-[12px]"
               />
-              {authTab === "register" && (
-                <>
-                  <input
-                    value={displayName}
-                    onChange={(e) => setDisplayName(e.target.value)}
-                    placeholder="姓名 / 昵称"
-                    className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
-                  />
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717]">文本模型</label>
+              <input
+                value={prefs.llmModel}
+                onChange={(e) =>
+                  setPrefs({ ...prefs, llmModel: e.target.value })
+                }
+                placeholder="gpt-4o-mini"
+                className="control-input font-mono text-[12px]"
+              />
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717]">视觉 Base URL</label>
+              <input
+                value={prefs.visionBaseUrl}
+                onChange={(e) =>
+                  setPrefs({ ...prefs, visionBaseUrl: e.target.value })
+                }
+                placeholder="留空复用 BYOK Base URL"
+                className="control-input font-mono text-[12px]"
+              />
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717]">视觉模型</label>
+              <input
+                value={prefs.visionModel}
+                onChange={(e) =>
+                  setPrefs({ ...prefs, visionModel: e.target.value })
+                }
+                placeholder="qwen2.5-vl"
+                className="control-input font-mono text-[12px]"
+              />
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717]">Ollama 地址</label>
+              <input
+                value={prefs.ollamaBaseUrl}
+                onChange={(e) =>
+                  setPrefs({ ...prefs, ollamaBaseUrl: e.target.value })
+                }
+                placeholder="http://localhost:11434"
+                className="control-input font-mono text-[12px]"
+              />
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <label className="text-[14px] text-[#171717]">Ollama 模型</label>
+              <div className="grid grid-cols-2 gap-2">
+                <input
+                  value={prefs.ollamaModel}
+                  onChange={(e) =>
+                    setPrefs({ ...prefs, ollamaModel: e.target.value })
+                  }
+                  placeholder="qwen2.5:7b"
+                  aria-label="Ollama 文本模型"
+                  className="control-input font-mono text-[12px]"
+                />
+                <input
+                  value={prefs.ollamaVisionModel}
+                  onChange={(e) =>
+                    setPrefs({ ...prefs, ollamaVisionModel: e.target.value })
+                  }
+                  placeholder="qwen2.5vl"
+                  aria-label="Ollama 视觉模型"
+                  className="control-input font-mono text-[12px]"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+              <span className="text-[14px] text-[#171717]">PDF 留存</span>
+              <ToggleSwitch
+                checked={prefs.retainPdfDefault}
+                onChange={(checked) =>
+                  setPrefs({ ...prefs, retainPdfDefault: checked })
+                }
+                label="默认在工作区保留原文"
+              />
+            </div>
+
+            <div className="pt-4 flex justify-end">
+              <button type="submit" className="btn-dark">
+                保存偏好
+              </button>
+            </div>
+          </form>
+        </section>
+
+        {/* 3. Zotero & Clipper */}
+        <section>
+          <IntegrationsPanel />
+        </section>
+
+        {/* 4. Account & Workspace */}
+        <section>
+          <div className="pb-4 border-b border-[#EFEFEF]">
+            <h2 className="text-[16px] font-semibold text-[#0A0A0A]">
+              账号与工作区
+            </h2>
+          </div>
+
+          {me && (
+            <>
+              <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+                <span className="text-[14px] text-[#171717]">当前账号</span>
+                <div className="flex items-center justify-between gap-4">
+                  <div className="min-w-0">
+                    <div className="text-[14px] font-medium text-[#0A0A0A] truncate">
+                      {me.user.display_name}
+                    </div>
+                    <div className="text-[12px] text-[#737373] truncate">
+                      {me.user.email}
+                    </div>
+                  </div>
+                  {hasToken && (
+                    <button
+                      type="button"
+                      onClick={handleLogout}
+                      className="btn-secondary shrink-0"
+                    >
+                      <LogOut size={14} strokeWidth={1.5} />
+                      <span>退出</span>
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]">
+                <span className="text-[14px] text-[#171717]">工作区</span>
+                <div className="flex flex-wrap gap-2">
+                  {me.workspaces.map((ws) => (
+                    <button
+                      key={ws.id}
+                      type="button"
+                      onClick={() => {
+                        setStoredWorkspaceId(ws.id);
+                        loadSettings();
+                      }}
+                      className={`h-8 px-2 rounded-md border text-[12px] transition-colors duration-150 ${
+                        ws.id === me.workspace.id
+                          ? "border-accent bg-accent-subtle text-accent font-medium"
+                          : "border-[#E5E5E5] bg-white text-[#525252] hover:border-[#D4D4D4] hover:text-[#0A0A0A]"
+                      }`}
+                    >
+                      {ws.name}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <form
+                onSubmit={handleCreateWorkspace}
+                className="grid grid-cols-1 sm:grid-cols-[200px_1fr] items-center gap-4 py-4 border-b border-[#EFEFEF]"
+              >
+                <label className="text-[14px] text-[#171717]">新建工作区</label>
+                <div className="flex items-center gap-2">
                   <input
                     value={newWsName}
                     onChange={(e) => setNewWsName(e.target.value)}
-                    placeholder="初始工作区名称"
-                    className="px-2 py-2 rounded border border-zinc-200 text-[14px]"
+                    placeholder="工作区名称"
+                    className="control-input flex-1"
                   />
-                </>
-              )}
-              <button
-                type="submit"
-                className="md:col-span-2 inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-accent text-white text-[14px] font-medium hover:bg-accent-hover"
+                  <button type="submit" className="btn-secondary shrink-0">
+                    创建
+                  </button>
+                </div>
+              </form>
+            </>
+          )}
+
+          {(health?.auth_mode === "multi" || !me) && (
+            <div className="pt-6 space-y-4">
+              <div className="flex items-center gap-4 border-b border-[#EFEFEF]">
+                <button
+                  type="button"
+                  onClick={() => setAuthTab("login")}
+                  className={`pb-2 text-[14px] border-b-2 -mb-px transition-colors duration-150 ${
+                    authTab === "login"
+                      ? "border-accent text-[#0A0A0A] font-medium"
+                      : "border-transparent text-[#737373] hover:text-[#171717]"
+                  }`}
+                >
+                  登录
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setAuthTab("register")}
+                  className={`pb-2 text-[14px] border-b-2 -mb-px transition-colors duration-150 ${
+                    authTab === "register"
+                      ? "border-accent text-[#0A0A0A] font-medium"
+                      : "border-transparent text-[#737373] hover:text-[#171717]"
+                  }`}
+                >
+                  注册
+                </button>
+              </div>
+
+              <form
+                onSubmit={handleAuthSubmit}
+                className="grid grid-cols-1 md:grid-cols-2 gap-4"
               >
-                <KeyRound size={16} />
-                <span>{authTab === "register" ? "注册并进入工作区" : "登录"}</span>
-              </button>
-            </form>
-          </div>
-        )}
-      </section>
+                <input
+                  type="email"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder="邮箱"
+                  required
+                  className="control-input"
+                />
+                <input
+                  type="password"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  placeholder="密码（至少 6 位）"
+                  required
+                  className="control-input"
+                />
+                {authTab === "register" && (
+                  <>
+                    <input
+                      value={displayName}
+                      onChange={(e) => setDisplayName(e.target.value)}
+                      placeholder="姓名"
+                      className="control-input"
+                    />
+                    <input
+                      value={newWsName}
+                      onChange={(e) => setNewWsName(e.target.value)}
+                      placeholder="初始工作区"
+                      className="control-input"
+                    />
+                  </>
+                )}
+                <div className="md:col-span-2 flex justify-end">
+                  <button type="submit" className="btn-primary">
+                    <KeyRound size={14} strokeWidth={1.5} />
+                    <span>{authTab === "register" ? "注册" : "登录"}</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          )}
+        </section>
+      </div>
     </div>
   );
 }
