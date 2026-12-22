@@ -125,6 +125,10 @@ async def read_paper_pdf(
     llm_model: str | None = Form(default=None),
     ollama_base_url: str | None = Form(default=None),
     ollama_model: str | None = Form(default=None),
+    vision_base_url: str | None = Form(default=None),
+    vision_model: str | None = Form(default=None),
+    ollama_vision_model: str | None = Form(default=None),
+    enable_ocr_fallback: bool = Form(default=True),
     ctx: AuthContext = Depends(get_auth_context),
     db: Session = Depends(get_db),
 ) -> PaperCardOut:
@@ -138,8 +142,24 @@ async def read_paper_pdf(
             detail="PDF file exceeds 25 MB limit",
         )
 
+    override = LlmOverride(
+        llm_base_url=llm_base_url,
+        llm_api_key=llm_api_key,
+        llm_model=llm_model,
+        ollama_base_url=ollama_base_url,
+        ollama_model=ollama_model,
+        vision_base_url=vision_base_url,
+        vision_model=vision_model,
+        ollama_vision_model=ollama_vision_model,
+    )
+
     try:
-        extracted_text = extract_text_from_pdf_bytes(pdf_bytes)
+        extracted_text = extract_text_from_pdf_bytes(
+            pdf_bytes,
+            settings=settings,
+            override=override,
+            enable_ocr_fallback=enable_ocr_fallback,
+        )
     except Exception as exc:
         raise HTTPException(
             status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
@@ -149,7 +169,7 @@ async def read_paper_pdf(
     if not extracted_text:
         raise HTTPException(
             status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
-            detail="No selectable text extracted from PDF (scanned image PDFs require OCR in V2)",
+            detail="No selectable text extracted from PDF; configure a Vision OCR endpoint (VISION_BASE_URL or OLLAMA_BASE_URL) to process scanned image PDFs",
         )
 
     resolved_title = (title or "").strip() or (file.filename or "Uploaded Paper").rsplit(".", 1)[0]
@@ -161,13 +181,6 @@ async def read_paper_pdf(
         private_upload_dir=settings.private_upload_dir,
     )
 
-    override = LlmOverride(
-        llm_base_url=llm_base_url,
-        llm_api_key=llm_api_key,
-        llm_model=llm_model,
-        ollama_base_url=ollama_base_url,
-        ollama_model=ollama_model,
-    )
     extracted = generate_6slot_card(resolved_title, extracted_text, settings, override)
 
     card = PaperCard(
