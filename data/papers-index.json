@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:42:54.949434+00:00",
+  "generated_at": "2026-12-23T01:54:48.922064+00:00",
   "sources": [
     "europepmc",
     "openalex",
@@ -80,6 +80,144 @@
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.1038/s41467-026-81371-1",
       "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_cdf0a0799c9c",
+      "title": "Agrochemical-responsive gene expression control systems for modulating plant development and metabolism.",
+      "abstract": "Chemically inducible gene expression systems enable temporal regulation of plant traits but are often limited by costly, agriculturally impractical inducers and inflexible architectures. We developed methoxyfenozide (MF)-responsive Cas9-based synthetic transcription factor (SynTF) and Cre recombinase control systems to enable programmable agrochemical induced regulation of endogenous genes and transgenes. Cas9- and Cre-based circuits fused to the ecdysone receptor (EcR) were engineered and characterized in transient Nicotiana benthamiana assays and stable Arabidopsis thaliana transgenic lines. We evaluated the effects of engineering nuclear trafficking dynamics and tested inducible regulation of reporter genes, metabolic pathways, and development. Both control systems enabled MF-dependent reporter gene activation in transient assays and in stable lines via systemic whole-plant induction following root application of MF. Engineering nuclear trafficking improved Cre-based circuit performance by modulating leakiness and dynamic range. The Cas9-based control system enabled regulation of multigene metabolic and developmental pathways, demonstrating programmable temporal control of complex traits. These results establish design considerations for agrochemical-inducible genetic control systems and demonstrate that agriculturally compatible inducers can provide flexible, temporal regulation of plant metabolism and development, creating a versatile platform for engineering complex plant traits.",
+      "authors": [
+        "Bull T",
+        "Farina L",
+        "Sutton S",
+        "Van Blair J",
+        "Carlsen L",
+        "Khakhar A"
+      ],
+      "venue": "The New phytologist",
+      "published_date": "2026-12-21",
+      "doi": "10.1111/nph.71856",
+      "pmid": "43223871",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis",
+        "tobacco"
+      ],
+      "methods": [
+        "CRISPR"
+      ],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/nph.71856",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_2beac8336a4a",
+      "title": "Role of Stabilized Rice Bran Extract in Alleviating Obesity-Induced Oxidative Stress in Caenorhabditis elegans.",
+      "abstract": "Obesity is a health concern associated with chronic oxidative stress and metabolic dysfunction. Natural extracts have gained attention as potential therapeutic agents due to their multi-targeted effects and safety profiles. Rice bran (RB), a byproduct of Oryza sativa L. milling, is rich in antioxidant phytochemicals including phenolic acids, γ-oryzanol and tocopherols, making it a promising candidate for managing obesity-induced oxidative damage. This study investigated the antioxidant and anti-obesity potential of stabilized rice bran extract (RBE) using glucose-induced obese Caenorhabditis elegans (C. elegans) . Antioxidant activity was evaluated through survival assay under juglone-induced oxidative stress and intracellular reactive oxygen species (ROS) measurement. Green fluorescent protein (GFP) reporter assays were performed to assess abnormal dauer formation-16/forkhead box O (DAF-16/FOXO) and skinhead-1/nuclear erythroid-related factor-2 (SKN-1/Nrf2) signaling, as well as antioxidant gene expression, together with Nile Red staining to evaluate lipid accumulation. RBE enhanced survival under oxidative stress ( p = 0.0008) and reduced ROS levels ( p superoxide dismutase-3 (sod-3) ( p glutamyl cysteine synthetase-1 (gcs-1) ( p glutathione-S-transferase-4 (gst-4) ( p C. elegans , highlighting its therapeutic potential for mitigating obesity-induced oxidative stress and supporting further investigation into its mechanisms and translational applications.",
+      "authors": [
+        "Eissa ZI",
+        "Thabit S",
+        "Heikal OA",
+        "Hashad IM"
+      ],
+      "venue": "Planta medica",
+      "published_date": "2026-12-21",
+      "doi": "10.1055/a-3013-2746",
+      "pmid": "43223550",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "openalex",
+        "pubmed"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1055/a-3013-2746",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_4d336191004b",
+      "title": "CaGGT1, a Promiscuous Glycosyltransferase from Capsicum annuum, Catalyzes Glycosylation of the Apiosyl Moiety of Apiin.",
+      "abstract": "Glycosylation of the terminal apiosyl group in apiosides has not been previously reported. Here, we identify a glycoside glycosyltransferase CaGGT1 with apiin-glycosylating capacity from chili pepper (Capsicum annuum) through comparative genomics between apiin-producing chili pepper and nonproducing Arabidopsis thaliana. Remarkably, CaGGT1 sequentially modifies apiin, first glycosylating the glucosyl residue of apiin to form triglycoside 1a and then glycosylating the apiosyl residues of 1a to yield tetraglycoside 1b, both of which are previously unreported. Beyond apiosides, CaGGT1 exhibits broad acceptor promiscuity, accepting structurally diverse glycosides as substrates and positioning it as a versatile biocatalyst for glycoside diversification. A hybrid engineering strategy combining evolution-guided and site-saturation mutagenesis produced the double mutant F19W/S187Y, which boosted catalytic efficiency by 41-fold and yielded 1b with modest activity against the HSC-T6 cell viability. Separately, a single gatekeeper mutation (T145P) also expanded the donor preference to accept UDP-rhamnose. Our finding breaks the longstanding limitation in apioside modification.",
+      "authors": [
+        "Zhu ZS",
+        "Xu Z",
+        "Xie XN",
+        "Zhang LZ",
+        "Sun H",
+        "Kong JQ"
+      ],
+      "venue": "Journal of agricultural and food chemistry",
+      "published_date": "2026-12-21",
+      "doi": "10.1021/acs.jafc.6c12244",
+      "pmid": "43219855",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "openalex",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1021/acs.jafc.6c12244",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_452a8c1c4f03",
+      "title": "Apigenin Exerts Biphasic Regulation of Cellular Iron Metabolism in Porcine Cells.",
+      "abstract": "The current study aimed to identify potent dietary phytocompounds regulating iron metabolism in pigs through in silico and in vitro approaches. Out of 1,654 phytocompounds screened from four pig dietary ingredients (Glycine max, Oryza sativa, Triticum aestivum, and Zea mays), 106 revealed drug-likeness and were molecularly docked to hepcidin, resulting in apigenin had the highest predicted docking score (104.6). The apigenin-hepcidin complex remained structurally stable throughout molecular dynamics study. In vitro validation using iron-stimulated pig peripheral blood mononuclear cells revealed a biphasic response: 20-40 µM, apigenin significantly downregulated hepcidin and upregulated ferroportin expression, and decreased ferritin and aconitase activity (all p < 0.001). These lower concentrations also exerted cytoprotective action by preserving DNA integrity (p < 0.001) and mitochondrial membrane potential (p < 0.001), decreasing apoptosis (p < 0.05) and pro-inflammatory cytokine mRNA expression and matrix metalloproteinase gelatinolytic activity (p < 0.001). Moreover, apigenin enhanced the antioxidant enzyme activities, free radical scavenging activity (p < 0.001), thiol levels (p < 0.001) and significantly reduced lipid peroxidation (p < 0.001) and intracellular reactive oxygen species level (p < 0.01). At 80-100 µM, cytoprotection was lost, accompanied by mitochondrial depolarization, DNA damage and apoptosis. These results highlight apigenin as a concentration-sensitive dietary flavonoid predicted to interact with hepcidin and to modify redox and inflammatory responses.",
+      "authors": [
+        "Rajamanickam K",
+        "Sahu S",
+        "Palaniyappan AK",
+        "Jose B",
+        "Samad HA",
+        "Vijayakumar P",
+        "Rajadurai A",
+        "Pasuvalingam V",
+        "Ayyasamy E"
+      ],
+      "venue": "Biological trace element research",
+      "published_date": "2026-12-21",
+      "doi": "10.1007/s12011-026-05454-2",
+      "pmid": "43218679",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1007/s12011-026-05454-2",
+      "access_state": "institutional_only"
     },
     {
       "id": "paper_231641179852",
@@ -256,39 +394,6 @@
       "oa_url": null,
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.1079/dmpp.2026.0202",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_4d336191004b",
-      "title": "CaGGT1, a Promiscuous Glycosyltransferase from Capsicum annuum, Catalyzes Glycosylation of the Apiosyl Moiety of Apiin",
-      "abstract": "Glycosylation of the terminal apiosyl group in apiosides has not been previously reported. Here, we identify a glycoside glycosyltransferase CaGGT1 with apiin-glycosylating capacity from chili pepper (Capsicum annuum) through comparative genomics between apiin-producing chili pepper and nonproducing Arabidopsis thaliana. Remarkably, CaGGT1 sequentially modifies apiin, first glycosylating the glucosyl residue of apiin to form triglycoside 1a and then glycosylating the apiosyl residues of 1a to yield tetraglycoside 1b, both of which are previously unreported. Beyond apiosides, CaGGT1 exhibits broad acceptor promiscuity, accepting structurally diverse glycosides as substrates and positioning it as a versatile biocatalyst for glycoside diversification. A hybrid engineering strategy combining evolution-guided and site-saturation mutagenesis produced the double mutant F19W/S187Y, which boosted catalytic efficiency by 41-fold and yielded 1b with modest activity against the HSC-T6 cell viability. Separately, a single gatekeeper mutation (T145P) also expanded the donor preference to accept UDP-rhamnose. Our finding breaks the longstanding limitation in apioside modification.",
-      "authors": [
-        "Zheng-Shuang Zhu",
-        "Xu Zhen",
-        "Xie Xin-nan",
-        "Lingzhi Zhang",
-        "Hua Sun",
-        "Jian‐Qiang Kong"
-      ],
-      "venue": "Journal of Agricultural and Food Chemistry",
-      "published_date": "2026-12-21",
-      "doi": "10.1021/acs.jafc.6c12244",
-      "pmid": "43219855",
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex",
-        "pubmed"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1021/acs.jafc.6c12244",
       "access_state": "institutional_only"
     },
     {
@@ -904,37 +1009,6 @@
       "access_state": "oa_direct"
     },
     {
-      "id": "paper_2beac8336a4a",
-      "title": "Role of Stabilized Rice Bran Extract in Alleviating Obesity-Induced Oxidative Stress in Caenorhabditis elegans",
-      "abstract": "Obesity is a health concern associated with chronic oxidative stress and metabolic dysfunction. Natural extracts have gained attention as potential therapeutic agents due to their multi-targeted effects and safety profiles. Rice bran (RB), a byproduct of Oryza sativa L. milling, is rich in antioxidant phytochemicals including phenolic acids, γ-oryzanol and tocopherols, making it a promising candidate for managing obesity-induced oxidative damage. This study investigated the antioxidant and anti-obesity potential of stabilized rice bran extract (RBE) using glucose-induced obese Caenorhabditis elegans (C. elegans). Antioxidant activity was evaluated through survival assay under juglone-induced oxidative stress and intracellular reactive oxygen species (ROS) measurement. Green fluorescent protein (GFP) reporter assays were performed to assess abnormal dauer formation-16/forkhead box O (DAF-16/FOXO) and skinhead-1/nuclear erythroid-related factor-2 (SKN-1/Nrf2) signaling, as well as antioxidant gene expression, together with Nile Red staining to evaluate lipid accumulation. RBE enhanced survival under oxidative stress (p = 0.0008) and reduced ROS levels (p < 0.0001). Mechanistically, RBE promoted nuclear localization of the transcription factors DAF-16/FOXO and SKN-1/Nrf2, accompanied by increased expression of the antioxidant gene superoxide dismutase-3 (sod-3) (p < 0.0001), in addition to modulation of the downstream stress-response genes: glutamyl cysteine synthetase-1 (gcs-1) (p < 0.0001) and glutathione-S-transferase-4 (gst-4) (p < 0.0001). Additionally, RBE reduced intestinal lipid accumulation and delayed developmental growth. These findings demonstrate that stabilized RBE exerts significant antioxidant and lipid-lowering activities through conserved molecular pathways in C. elegans, highlighting its therapeutic potential for mitigating obesity-induced oxidative stress and supporting further investigation into its mechanisms and translational applications.",
-      "authors": [
-        "Zeina I. Eissa",
-        "Sara Thabit",
-        "Ola A. Heikal",
-        "Ingy M. Hashad"
-      ],
-      "venue": "Planta Medica",
-      "published_date": "2026-12-21",
-      "doi": "10.1055/a-3013-2746",
-      "pmid": "43223550",
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex",
-        "pubmed"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1055/a-3013-2746",
-      "access_state": "institutional_only"
-    },
-    {
       "id": "paper_02ec1fa51006",
       "title": "Elasticity of Demand For Staple Food Products In Traditional Markets",
       "abstract": "Rising retail prices of rice, sugar, and cooking oil in Indonesia’s traditional markets during 2021–2025 raise the question of how far households adjust the quantities they consume. This study estimates own-price, cross-price, and expenditure elasticities for these three staples using a panel of 31 provinces over five years (155 observations). Per capita consumption comes from the March National Socio-Economic Survey (Susenas), and retail prices come from Bank Indonesia’s Strategic Food Price Information Centre (PIHPS), which surveys traditional markets. A double-log demand model is estimated with pooled OLS and with province and year fixed effects, using cluster-robust standard errors. F-tests reject the pooled model, so the two-way fixed-effects model is the preferred specification. Rice demand is highly price-inelastic (0.038; not significant), sugar demand is the most responsive (−0.596; significant at 10% in the two-way model and at 5% in the province fixed-effects model), and cooking-oil demand is inelastic (−0.145; not significant). The large negative elasticities from pooled OLS mainly reflect regional differences in consumption patterns rather than price responses. Rice price increases therefore raise household food spending more than they reduce consumption, which makes price stabilisation in traditional markets a relevant instrument for protecting purchasing power.",
@@ -960,6 +1034,73 @@
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.51601/ijse.v6i4.968",
       "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_84ccc6bd308b",
+      "title": "Loss of OsDOF24 Function Improves Salt Tolerance Through Potassium Retention and ROS Reduction in Rice.",
+      "abstract": "Rice (Oryza sativa) is highly susceptible to salt stress, which disrupts cellular and physiological processes. This study investigated the regulatory roles of OsDOF24, a rice DNA-binding one zinc finger protein, in the salt stress response. The expression of OsDOF24 was induced by treatments with sodium chloride and hydrogen peroxide. OsDOF24 expression was spatially enriched in newly emerging leaves compared to previously developed leaves. Loss-of-function osdof24 mutants exhibited enhanced salt tolerance, whereas OsDOF24overexpressing plants were hypersensitive to salt stress compared with the wild-type parental rice plants (WT; Oryza sativa japonica cv. Dongjin). RNA seq-based transcriptomic analysis revealed that the expression of Shaker potassium channel 2 (OsAKT2) and Catalase A (OsCATA) were upregulated in osdof24 mutants compared to WT. The osdof24 mutation enhanced K + movement through the phloem, thereby contributing to the maintenance of Na + /K + homoeostasis. Furthermore, the osdof24 mutation enhanced the capacity to scavenge reactive oxygen species (ROS) under salt stress conditions. Binding assays revealed that OsDOF24 binds directly to the promoters of OsAKT2 and OsCATA, thereby repressing their transcription. Taken together, these findings demonstrate that OsDOF24 negatively regulates salt tolerance by modulating Na + /K + homoeostasis and ROS detoxification under salt stress conditions.",
+      "authors": [
+        "Kim B",
+        "Shim Y",
+        "Kim Y",
+        "Kang J",
+        "Paek NC",
+        "Kang K"
+      ],
+      "venue": "Plant, cell & environment",
+      "published_date": "2026-12-20",
+      "doi": "10.1111/pce.71142",
+      "pmid": "43218790",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/pce.71142",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_c8b507011980",
+      "title": "Phalaenopsis aphrodite CLAVATA3 Peptide Enhances Stem Cell Activity and Shoot Regeneration in Phalaenopsis Orchids.",
+      "abstract": "Plant cells exhibit remarkable totipotency, enabling the regeneration of tissues, organs, and entire organisms with diverse body plans. Although the genetic framework underlying de novo shoot regeneration has been elucidated in model species, it remains unclear how this paradigm is conserved or modified in evolutionarily divergent plant species. Here, we investigated the molecular dynamics of shoot regeneration in the orchid Phalaenopsis aphrodite. Consistent with shoot regeneration paradigms, genes associated with cell division, shoot apical meristem formation, and meristem-associated hypoxic responses were preferentially upregulated during the early stages of regeneration. Notably, components of the evolutionarily conserved WUSCHEL-CLAVATA3 (WUS-CLV3) module were identified as key regulators at this stage. Functional analyses, including PaWUS overexpression in P. aphrodite and complementation of the Arabidopsis thaliana (Arabidopsis) wus mutant, confirmed a conserved role for PaWUS in stem cell regulation. However, we uncovered a distinct regulatory rewiring: unlike in Arabidopsis, PaWUS cooperates with P. aphrodite SHOOT MERISTEMLESS (PaSTM) to repress PaCLV3 prior to shoot primordium initiation. A subsequent decline in PaSTM protein levels allows PaWUS-dependent activation of PaCLV3 during early shoot development. Surprisingly, exogenous treatment with PaCLV3 or Arabidopsis CLV3 peptide enhanced meristem proliferation and significantly improved shoot regeneration efficiency. This positive regulatory role contrasts sharply with the canonical, stem cell-restrictive function of CLV3 in model systems, suggesting a distinct downstream signaling mechanism in Phalaenopsis orchids. Together, our results demonstrate a functionally diverged WUS-CLV3 module in P. aphrodite, highlighting adaptive modification of a conserved stem cell regulatory pathway in orchids.",
+      "authors": [
+        "Lee CC",
+        "Chang PY",
+        "Lin HY",
+        "Chen JC",
+        "Lin YC",
+        "Lai YL",
+        "Fang SC"
+      ],
+      "venue": "Plant, cell & environment",
+      "published_date": "2026-12-20",
+      "doi": "10.1111/pce.71143",
+      "pmid": "43218768",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/pce.71143",
+      "access_state": "institutional_only"
     },
     {
       "id": "paper_e013719a668b",
@@ -991,7 +1132,7 @@
       "methods": [],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888564/",
+      "oa_url": "https://europepmc.org/articles/PMC13888564",
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.1038/s41467-026-80281-6",
       "access_state": "oa_direct"
@@ -999,7 +1140,7 @@
     {
       "id": "paper_2610b792463c",
       "title": "Early transcriptional responses to Verticillium dahliae infection reveal a positive role of StoWRKY11 in Solanum torvum resistance.",
-      "abstract": "Solanum torvum (S. torvum) is an important genetic resource for improving Verticillium wilt resistance in eggplant, and transcriptional regulators play a critical role in the early defense response to Verticillium dahliae (V. dahliae) during its interaction with S. torvum. In this study, microscopic observations and statistical analyses revealed dynamic changes in V. dahliae infection on S. torvum roots, characterized by spore attachment at 3h post-inoculation (hpi), spore germination at 12 hpi, and hyphal growth and expansion at 30 hpi. Transcriptome analysis at these infection stages revealed a progressive shift in host metabolism, from primary metabolic adjustment at 3 hpi to the coordinated involvement of primary and secondary metabolism at 12 hpi, followed by increasingly prominent phenylpropanoid metabolism, secondary cell-wall formation, and lignin biosynthesis at 30 hpi. Notably, transcription factor-related terms were consistently enriched across all infection stages, with numerous WRKY transcription factors. We further identified 68 StoWRKY family members in the S. torvum genome. Expression profiling of roots collected at different infection stages identified multiple StoWRKY genes that were differentially expressed in response to V. dahliae infection. Among them, Sto0251000.1 exhibited sustained induction at 3, 6, 12, and 30 hpi, implying its potential involvement in defence responses across multiple infection stages. Based on phylogenetic and domain analyses, Sto0251000.1 was designated as StoWRKY11. RT-qPCR analysis showed that StoWRKY11 was expressed in multiple tissues, with higher transcript levels in roots and stems than in leaves, and was significantly induced by exogenous salicylic acid (SA) and abscisic acid (ABA) treatments. Subcellular localization analysis demonstrated that StoWRKY11 was predominantly localized in the nucleus. Virus-induced gene silencing (VIGS) of StoWRKY11 significantly increased disease index following V. dahliae inoculation and resulted in leaf chlorosis, unilateral leaf wilting, and vascular browning. Silencing of StoWRKY11 was also associated with reduced lignin accumulation in infected plants. Heterologous overexpression of StoWRKY11 in Arabidopsis thaliana (A. thaliana) enhanced resistance to Verticillium wilt and increased lignin content. Collectively, these results demonstrate that StoWRKY11 positively regulates S. torvum resistance to V. dahliae and provides a key candidate transcription factor for further elucidating the molecular mechanisms underlying Verticillium wilt resistance in S. torvum.",
+      "abstract": "Solanum torvum (S. torvum) is an important genetic resource for improving Verticillium wilt resistance in eggplant, and transcriptional regulators play a critical role in the early defense response to Verticillium dahliae (V. dahliae) during its interaction with S. torvum. In this study, microscopic observations and statistical analyses revealed dynamic changes in V. dahliae infection on S. torvum roots, characterized by spore attachment at 3 h post-inoculation (hpi), spore germination at 12 hpi, and hyphal growth and expansion at 30 hpi. Transcriptome analysis at these infection stages revealed a progressive shift in host metabolism, from primary metabolic adjustment at 3 hpi to the coordinated involvement of primary and secondary metabolism at 12 hpi, followed by increasingly prominent phenylpropanoid metabolism, secondary cell-wall formation, and lignin biosynthesis at 30 hpi. Notably, transcription factor-related terms were consistently enriched across all infection stages, with numerous WRKY transcription factors. We further identified 68 StoWRKY family members in the S. torvum genome. Expression profiling of roots collected at different infection stages identified multiple StoWRKY genes that were differentially expressed in response to V. dahliae infection. Among them, Sto0251000.1 exhibited sustained induction at 3, 6, 12, and 30 hpi, implying its potential involvement in defence responses across multiple infection stages. Based on phylogenetic and domain analyses, Sto0251000.1 was designated as StoWRKY11. RT-qPCR analysis showed that StoWRKY11 was expressed in multiple tissues, with higher transcript levels in roots and stems than in leaves, and was significantly induced by exogenous salicylic acid (SA) and abscisic acid (ABA) treatments. Subcellular localization analysis demonstrated that StoWRKY11 was predominantly localized in the nucleus. Virus-induced gene silencing (VIGS) of StoWRKY11 significantly increased disease index following V. dahliae inoculation and resulted in leaf chlorosis, unilateral leaf wilting, and vascular browning. Silencing of StoWRKY11 was also associated with reduced lignin accumulation in infected plants. Heterologous overexpression of StoWRKY11 in Arabidopsis thaliana (A. thaliana) enhanced resistance to Verticillium wilt and increased lignin content. Collectively, these results demonstrate that StoWRKY11 positively regulates S. torvum resistance to V. dahliae and provides a key candidate transcription factor for further elucidating the molecular mechanisms underlying Verticillium wilt resistance in S. torvum.",
       "authors": [
         "Cheng F",
         "Zhou T",
@@ -1831,142 +1972,6 @@
       "oa_url": null,
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.1002/ps.71588",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_2a2521ef600b",
-      "title": "The parasitic plant Phtheirospermum japonicum suppresses host immunity.",
-      "abstract": "Phtheirospermum parasitism suppresses morphological traits, and PTI signalling in Arabidopsis Col-0 plants.",
-      "authors": [
-        "Bhukya DPN",
-        "Çiğnitaş E",
-        "Spallek T"
-      ],
-      "venue": "The New phytologist",
-      "published_date": "2026-12-14",
-      "doi": "10.1111/nph.71822",
-      "pmid": "43187528",
-      "pmcid": null,
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1111/nph.71822",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_ee909d496767",
-      "title": "Conditional activation of HCF244 via a synthetic heat-responsive circuit protects photosystem II and improves tomato thermal resilience.",
-      "abstract": "The photosystem II (PSII) core subunit D1 is highly vulnerable to heat stress. The Arabidopsis (Arabidopsis thaliana) proteins HIGH CHLOROPHYLL FLUORESCENCE 173 (AtHCF173) and 244 (AtHCF244), which stabilize PSII by promoting de novo D1 production, are promising targets for breeding thermotolerant crops with high photosynthetic efficiency. Here, we constitutively overexpressed codon-optimized AtHCF173 and AtHCF244 in tomato (Solanum lycopersicum). Both transgenes enhanced D1 accumulation and thermotolerance under heat stress, with AtHCF244 showing superior effects. Heterologous chloroplast expression of both AtHCF173 and AtHCF244 in tobacco (Nicotiana tabacum) improved thermotolerance but caused dwarfism and chlorosis. We identified the heat-responsive nucleocytoplasmic shuttling basic leucine zipper transcription factor SlbZIP18, which directly upregulates expression of Triose Phosphate Isomerase 2 (SlTPI2) to enhance photosynthesis under heat stress. We engineered a heat-responsive photosynthesis protection system (HRPPS) using a transcriptionally inactive SlbZIP18 variant fused with GAL4-VP16, which specifically activates AtHCF244 expression under heat stress but not at normal temperatures. Transgenic tomato lines harboring the HRPPS construct displayed heat-induced AtHCF244 expression, higher D1 protein accumulation, and enhanced thermotolerance under heat-stress conditions in a plastic glasshouse. Our results provide a potential strategy for breeding heat-resilient crops with high photosynthetic efficiency.",
-      "authors": [
-        "Zhang G",
-        "Wang T",
-        "Wang Y",
-        "Ma X",
-        "Fan B",
-        "Hu Y",
-        "Yao Z",
-        "Qi Z",
-        "Zhou Y",
-        "Liu C",
-        "Bi K",
-        "Shao R"
-      ],
-      "venue": "The New phytologist",
-      "published_date": "2026-12-14",
-      "doi": "10.1111/nph.71823",
-      "pmid": "43187527",
-      "pmcid": null,
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "arabidopsis",
-        "tobacco",
-        "tomato"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1111/nph.71823",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_90682548f621",
-      "title": "Hydrogel encapsulation of Niallia taxi GY23 enhances its plant-growth-promoting effect and improves rice yield-related traits.",
-      "abstract": "Plant growth-promoting bacteria (PGPB) can improve rice productivity, but their field performance is often constrained by poor survival and root colonization after inoculation. Duckweed harbors diverse endophytes that remain an underexplored source of PGPB for cereals, yet whether encapsulation can translate their potential into yield gains is unknown. Here, an endophytic strain, Niallia taxi GY23, was isolated from surface-sterilized internal tissues (not the rhizosphere) of Lemna aequinoctialis 0208 firstly and evaluated in rice (Oryza sativa L. subsp. japonica cv. Nipponbare) in hydroponic and pot experiments that included a carrier-only control. GY23 solubilized inorganic and organic phosphate (138.23 and 4.07 mg/L), produced IAA (32.43 mg/L) and siderophores (72.44%). In hydroponics, GY23 increased root length by 51.68% and total root length by 60.93%; in pots, it increased grain number per panicle by 21.87%, panicle number by 40.55% and dry weight per panicle by 57.35%. To improve persistence, GY23 was encapsulated in a polymeric hydrogel (PMH) of sodium alginate and carboxymethyl chitosan. Encapsulated cells retained 67.38% viability after five weeks versus 37.37% for free cells, and colonization reached 6.70 versus 3.83 × 10 7 CFU/g fresh root. Accordingly, GY23-PMH increased dry weight per panicle to 0.79 g, 23.44% above free GY23 and 64.58% above the control. Beyond the isolation source, this work shows that hydrogel encapsulation converts the in vitro potential of a duckweed-derived endophyte into improved persistence, colonization and grain yield-traits in rice, offering a practical strategy for sustainable production.",
-      "authors": [
-        "Zhou C",
-        "Chen Z",
-        "Tian X",
-        "Mao K",
-        "Liu Y",
-        "Yang G"
-      ],
-      "venue": "Plant science : an international journal of experimental plant biology",
-      "published_date": "2026-12-14",
-      "doi": "10.1016/j.plantsci.2026.113649",
-      "pmid": "43186974",
-      "pmcid": null,
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113649",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_53812cf111fd",
-      "title": "Synthesis and characterization of biochar from five varieties of rice (Oryza sativa L.) straw and its application for arsenic stress mitigation.",
-      "abstract": "Agricultural crop production is declining due to various abiotic stresses, including heavy metal contamination in soil. Biochar is being increasingly utilized to improve soil quality by mitigating heavy metal toxicity. This study deals with synthesis and detailed characterization of biochar from five varieties of rice straw (BR, PB1, TP309, SM, and BM6), for potential application in arsenic stress mitigation. Thermal degradation behavior of five samples was assessed using thermogravimetric analyzer. Further, these were pyrolyzed using a horizontal tubular reactor to produce biochar. Pyrolysis lowered moisture and volatile matter, resulting in increased hydrophobicity and structural stability. Structural and physicochemical properties of the obtained five rice straw biochars (RSB) were assessed. RSB exhibited high surface area (3.48-15.80 m 2 /g), pore volume (0.014-0.060 cm 3 /g), and mesoporous characteristics (5.99-10.28 nm), indicating their suitability for adsorption. FTIR analysis revealed that pyrolysis formed condensed aromatic structures, making biochar less susceptible to soil microbial decomposition. XRD analysis revealed presence of SiO 2 and CaCO 3 minerals in RSB, both of which support plant growth under stress conditions. From among the five biochar samples, black rice (BR) straw biochar exhibited favorable physicochemical characteristics, with highest C (51.26%), low volatile matter (22.93%), and O (46.25%). Pot experiments revealed that black rice straw biochar addition (100-200 g) significantly increased PB1 plant height, with higher dose resulting in a more pronounced effect. BR straw biochar application (40 g/kg soil) moderated enzyme activities, suggesting reduced oxidative burden through arsenic immobilization. Future work may focus on activation of RSB for exploring further enhancement in their efficiency.",
-      "authors": [
-        "Patel A",
-        "Kandpal S",
-        "Fatima M",
-        "Singh NK",
-        "Sawarkar AN"
-      ],
-      "venue": "Chemosphere",
-      "published_date": "2026-12-14",
-      "doi": "10.1016/j.chemosphere.2026.145172",
-      "pmid": "43186486",
-      "pmcid": null,
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1016/j.chemosphere.2026.145172",
       "access_state": "institutional_only"
     }
   ]
