@@ -1,12 +1,198 @@
 {
-  "generated_at": "2026-12-27T01:08:34.626477+00:00",
+  "generated_at": "2026-12-28T01:53:19.733207+00:00",
   "sources": [
     "europepmc",
     "openalex",
-    "pubmed",
-    "biorxiv"
+    "pubmed"
   ],
   "papers": [
+    {
+      "id": "paper_30fe244ddcc5",
+      "title": "Optimization of the use of plant protoplasts for photosynthetic measurements.",
+      "abstract": "Photosynthetic processes can be studied in various systems of different complexity, ranging from whole plants to isolated thylakoid membranes. Chlorophyll fluorescence, probably the most widely used technique to study photosynthetic performance, has been mostly employed in leaves. Mechanistic studies, in contrast, made ample use of isolated chloroplasts and thylakoids. While they are readily accessible to inhibitors, uncouplers and artificial electron carriers, significant interactions at the cellular level that affect photosynthesis are lost in these isolated systems. Protoplasts represent an alternative that overcomes most of these limitations: they are fully functional cells, accessible to pharmacological approaches, and can be genetically manipulated via transient gene expression. However, their application to photosynthetic studies is rather sparse. Here, we describe the use of protoplasts from Arabidopsis thaliana and Nicotiana tabacum to measure chlorophyll fluorescence, both slow and fast kinetics, and P700 oxidation. Comparison with the results from leaves indicates that the protoplast system faithfully reflects in vivo conditions. Proof-of-concept experiments were carried out using photosynthetic mutants, inhibitors, uncouplers and transgenic lines, illustrating the versatility of this system for mechanistic research. The experimental setup described in this study is efficient and reproducible, and can be used for fundamental studies, mutant analysis and stress assays.",
+      "authors": [
+        "Vicino P",
+        "Maradei C",
+        "Demarchi M",
+        "Carrillo N",
+        "Zurbriggen M",
+        "Jahns P",
+        "Lodeyro AF"
+      ],
+      "venue": "Plant science : an international journal of experimental plant biology",
+      "published_date": "2026-12-26",
+      "doi": "10.1016/j.plantsci.2026.113669",
+      "pmid": "43243131",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis",
+        "tobacco"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113669",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_bb4bceb7c1a8",
+      "title": "The root-knot nematode effector Minc02097 targets the splicing factor SF7 to reprogram host RNA processing and promote susceptibility.",
+      "abstract": "Root-knot nematodes profoundly reprogram host cells to establish and maintain specialized feeding sites, yet the regulatory mechanisms coordinating these changes remain incompletely understood. Here, we functionally characterized the conserved Meloidogyne incognita effector Minc02097 and revealed its mode of action. Minc02097 localized to both the plasma membrane and nucleus and specifically interacted with the plant splicing factor SF7 in the nucleus. SF7 was strongly induced during giant-cell formation and progressively increased along the giant-cell developmental trajectory, linking its activity to nematode feeding-site development. Stable transgenic tomato (Solanum lycopersicum) plants overexpressing either Minc02097 or SF7 enhanced nematode susceptibility, whereas SF7 silencing reduced susceptibility. Importantly, silencing SF7 in Minc02097-overexpressing plants abolished the enhanced susceptibility associated with Minc02097 overexpression, bringing nematode infection and reproduction to levels comparable to wild-type plants. Thus, the susceptibility-promoting activity of Minc02097 is SF7-dependent, providing genetic evidence supporting the functional importance of the Minc02097-SF7 interaction in promoting M. incognita infection. Transcriptome analysis revealed extensive overlap in gene expression changes between Minc02097- and SF7-overexpressing plants, including coordinated regulation of genes involved in redox homeostasis, hormone signaling, nutrient transport, defense, and cell-wall remodeling. Strikingly, Minc02097 and SF7 also induced substantial overlap in genome-wide alternative splicing, affecting genes involved in immune signaling, hormone responses, RNA processing, vesicle trafficking, nutrient transport, and cellular remodeling. Together, our findings advance the emerging paradigm of pathogen-mediated RNA-processing manipulation by identifying SF7 as a target of root-knot nematode virulence and supporting alternative splicing as a mechanism through which nematodes reprogram host gene function to promote parasitism.",
+      "authors": [
+        "Zadegan SB",
+        "Abbas HMK",
+        "Li P",
+        "Coffey N",
+        "Rice JH",
+        "Hawk TE",
+        "Hewezi T"
+      ],
+      "venue": "Plant physiology",
+      "published_date": "2026-12-26",
+      "doi": "10.1093/plphys/kiag959",
+      "pmid": "43242750",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "openalex",
+        "pubmed"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/plphys/kiag959",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_1188b4ecd757",
+      "title": "Type 2C Protein Phosphatase PP2C19 and PP2C35 Function Redundantly to Regulate the Phototropic Responses and the Straight Upward Growth of Etiolated Hypocotyls in Arabidopsis.",
+      "abstract": "Plants exhibit phototropism, whereby seedlings alter their growth direction in response to light. NONPHOTOTROPIC HYPOCOTYL3 (NPH3) is an essential signaling factor that forms a protein complex with the blue-light photoreceptor phototropin (phot) on the plasma membrane to induce phototropic responses. In Arabidopsis thaliana, the C-terminal Ser744 residue (S744) of NPH3 is phosphorylated by phot1 and dephosphorylated by the clade L type 2C protein phosphatase PP2C19. Control of this phosphorylation event has been shown to play a critical role in hypocotyl phototropism. PP2C35, another member of the L clade PP2Cs, has recently been reported to be involved in phot signaling alongside PP2C19. However, its detailed function in phototropism remains unclear. Here we show the functional redundancy of PP2C19 and PP2C35 in phototropism and the regulation of NPH3 phosphorylation. Phenotypic analyses of pp2c19 pp2c35 double mutants revealed that, together with PP2C19, PP2C35 plays a crucial role in the phototropic responses and the straight upward growth of etiolated hypocotyls. PP2C35 may contribute to the dephosphorylation of NPH3 S744 with PP2C19 in etiolated seedlings, and both PP2C19 and PP2C35 exhibited dephosphorylation activity toward NPH3 S744 in vitro. β-glucuronidase (GUS) staining analysis showed that although the activity patterns of the PP2C19 and PP2C35 promoters were similar in cotyledons, vascular tissues, and root tips, the PP2C19 promoter was activated throughout the hypocotyl, whereas the PP2C35 promoter was activated specifically in the apical meristems of the shoot and root. Based on these results, we discuss the respective roles of PP2C19 and PP2C35 in phototropic responses.",
+      "authors": [
+        "Sakai T",
+        "Kimura T",
+        "Kawaura K",
+        "Kodama C",
+        "Yamada S",
+        "Kudo S",
+        "Kikukawa S",
+        "Haga K"
+      ],
+      "venue": "Plant & cell physiology",
+      "published_date": "2026-12-26",
+      "doi": "10.1093/pcp/pcag174",
+      "pmid": "43242604",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "openalex",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1093/pcp/pcag174",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_589278721d44",
+      "title": "Rational Design of Plant-Derived Trimeric VZV gB Significantly Enhances Macrophages Uptake and Immune Effects.",
+      "abstract": "Varicella-zoster virus (VZV) glycoprotein B (gB) is an essential membrane fusion protein required for viral entry and a potential target for subunit vaccine development. Here, we report the rational design and high-level production of recombinant gB variants in Nicotiana benthamiana. A stabilizing mutation combined with Furin cleavage-site removal generated gBΔF H527P, which accumulated 7.3-fold higher than wild-type gB and reached ~300 mg/kg when co-expressed with calreticulin (CRT). Plant-derived and ER-retained gBΔF H527P exhibited a predominantly high-mannose N-glycan profile distinct from that of HEK293-derived and secreted gBΔF H527P, together with enhanced IL-4-induced CD206-positive macrophage uptake and stronger antibody responses in mice.",
+      "authors": [
+        "Diao HP",
+        "Wang JR",
+        "Xu XJ",
+        "Zhang SS",
+        "Mao J",
+        "Zhang JF",
+        "Guo YF",
+        "Liu C",
+        "Song SJ"
+      ],
+      "venue": "Plant biotechnology journal",
+      "published_date": "2026-12-26",
+      "doi": "10.1111/pbi.70829",
+      "pmid": "43242451",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "openalex",
+        "pubmed"
+      ],
+      "species": [
+        "tobacco"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/pbi.70829",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/pbi.70829",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_79708254ecc9",
+      "title": "QTL Mapping and Candidate Gene Mining for Vitamin E Content in Soybean Seeds.",
+      "abstract": "Soybean [Glycine max(L.) Merr.] seeds contain vitamin E components beneficial for human health and plant stress resistance, supporting high-vitamin E breeding. A Hefeng 25 × Bayfield cross (low × high vitamin E) generated 142 recombinant inbred lines. Seed tocopherols (α, δ, γ, total) were quantified by ultrahigh-performance liquid chromatography across three locations over 2 years. Resequencing provided 622,210 high-quality single nucleotide polymorphisms and a 6,217-bin genetic map spanning 2,911.09 cM. We identified 29 quantitative trait loci (QTLs), corresponding to 32 trait associations (13α, 9δ, 6γ, 4 total), including three pleiotropic and four stable QTLs. Transcriptome integration screened six differentially expressed genes in stable QTL intervals. Annotation, parental sequence alignment, haplotype analysis, and qRT-PCR prioritized Glyma.06G214800 as the candidate gene for α-tocopherol content; its overexpression in Arabidopsis thaliana significantly increased seed α- and total tocopherol contents, providing preliminary functional evidence for future soybean validation.",
+      "authors": [
+        "Li J",
+        "Cheng X",
+        "Yang F",
+        "Zheng Q",
+        "Li N",
+        "Li Z",
+        "Yan S",
+        "Teng W",
+        "Zhan Y",
+        "Li Y",
+        "Zhao X",
+        "Han Y"
+      ],
+      "venue": "Journal of agricultural and food chemistry",
+      "published_date": "2026-12-26",
+      "doi": "10.1021/acs.jafc.6c13920",
+      "pmid": "43242033",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "openalex",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1021/acs.jafc.6c13920",
+      "access_state": "institutional_only"
+    },
     {
       "id": "paper_6a9cd426b290",
       "title": "Nematocidal Activities and Histopathological Impact of Some Selected Nanoparticles Against Root-Knot Nematodes (Meloidogyne spp.) on Tomato Plants under Greenhouse Conditions.",
@@ -38,26 +224,15 @@
       "access_state": "institutional_only"
     },
     {
-      "id": "paper_d2809f3a8fa3",
-      "title": "Strain-Specific qPCR Reveals Divergent Dynamics of a Four-Strain Biocontrol Consortium in Wheat Rhizosphere",
-      "abstract": "Multi-strain inoculants combine complementary functions, but how well laboratory and genomic traits correspond to the rhizosphere remains unclear. We studied four compatible wheat rhizosphere bacteria: Stenotrophomonas rhizophila MGMM118, Bacillus halotolerans MGMM119, Pseudomonas grimontii MGMM120, and Pseudomonas viciae MGMM121. We combined in vitro assays, genome sequencing, and plant experiments with strain-specific qPCR in field-grown wheat (seed inoculation alone or with regular spraying) and full-length 16S rRNA gene metabarcoding. Under controlled conditions, the consortium reduced the tomato root-rot index two-fold, reduced the barley index ten-fold (59.7 to 5.6). Wheat shoot and root length increased 1.4- and 1.2-fold. In the field, MGMM118 was detected at every sampling (103–106 CFU-equivalents/g), MGMM120 was undetectable on days 55–71, and MGMM119, the strongest in vitro antagonist, appeared late, peaking at 106 CFU-eq/g in the stubble rhizosphere on day 93. Spraying seemed to have little effect, at least on early-stage detection. Laboratory and genomic traits only partly matched these patterns, and metabarcoding could not reliably attribute the introduced strains. We found that consortium members diverged in their rhizosphere dynamics under natural conditions, and we suggest that such divergence is as important as their plant-beneficial activity. The late-stage dominance of B. halotolerans MGMM119 in the stubble rhizosphere may be worth investigating.",
+      "id": "paper_9bf0de76c99c",
+      "title": "NUTRITIONAL PROFILING, MINERAL COMPOSITION, AND PHYSICOCHEMICAL QUALITY OF STAPLE FOOD COMMODITIES FROM FOOD ESTABLISHMENTS IN KADUNA SOUTH, NIGERIA",
+      "abstract": "This work designed to evaluate the nutritional composition of restaurants food items in Kaduna South LGA. The study adopted an experimental research design. Composite sampling method was employed, wherein raw food items from all restaurants within each ward were collected and homogenized into a single composite sample. The macronutrient composition (ash and moisture content, crude protein, fat, accessible carbohydrate, and total energy) were analysed using A.O.A.C. Official Methods. Mineral composition of the sample was determined using Atomic Absorption Spectrophotometry (AAS). Data obtained were analyzed using SPSS version 25 software. The rice samples showed moisture, ash, fat and protein contents of 2.59–6.32%, 0.48–2.17%, 0.15–1.05% and 5.15–8.19%, respectively, with significant variations (p<0.05), while carbohydrate and energy were highest in samples obtained from S/Gari North (89.72% and 384.67 kcal/100 g). Bean samples recorded protein and carbohydrate contents up to 22.31% and 69.28%, respectively. Mineral analysis showed maximum Fe, Zn and Ca contents of 1.41, 3.28 and 30.16 mg/100 g in rice, and 13.56, 14.56 and 24.15 mg/100 g in beans. Vegetable oils showed highest vitamin A (24,478.82 IU/kg), peroxide (11.45 mEq O₂/kg), iodine (108.87 g I₂/100 g) and saponification (211.29 mg KOH/g) values. This study recommends enforcing compliance with national mandatory vitamin a fortification baselines for retail edible oils or mandating proper sealed storage for cooking oils in restaurants to suppress photo-oxidation and free fatty acid accumulation",
       "authors": [
-        "Emil Elmirovich Valiakhmetov",
-        "Elena Shulga",
-        "Artemiy Yurievich Sukhanov",
-        "Ernest Nailevich Komissarov",
-        "Mikhail Frolov",
-        "Бахтияр Рамилевич Исламов",
-        "Karim Iskanderovich Yarullin",
-        "Vlada Yurievna Shahnazarova",
-        "Nadezhda Alekseevna Vishnevskaya",
-        "Miroslav I. Lebedinskii",
-        "Andrey A. Belimov",
-        "Shamil Zavdatovich Validov"
+        "Bello Ahmad"
       ],
-      "venue": "Microorganisms",
-      "published_date": "2026-12-25",
-      "doi": "10.3390/microorganisms0004793440",
+      "venue": "International Journal of Science Research and Technology",
+      "published_date": "2026-12-26",
+      "doi": "10.70382/tijsrat.v14i9.0107",
       "pmid": null,
       "pmcid": null,
       "source": "openalex",
@@ -65,14 +240,163 @@
         "openalex"
       ],
       "species": [
-        "tomato"
+        "rice"
       ],
       "methods": [],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://www.mdpi.com/2076-2607/15/1/39/pdf",
+      "oa_url": "https://doi.org/10.70382/tijsrat.v14i9.0107",
       "preprint_url": null,
-      "publisher_url": "https://doi.org/10.3390/microorganisms0004793440",
+      "publisher_url": "https://doi.org/10.70382/tijsrat.v14i9.0107",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_ee9f75843265",
+      "title": "ASSESSMENT OF AFLATOXIN CONCENTRATIONS AND MICROBIOLOGICAL QUALITY OF RAW FOOD COMMODITIES FROM COMMERCIAL FOOD ESTABLISHMENTS IN KADUNA SOUTH, NIGERIA",
+      "abstract": "This study was designed to assess the aflatoxin levels and microbial quality of restaurants food items in Kaduna South LGA. The study adopted an experimental research design. One hundred and forty six (146) restaurants were identified across the seven selected wards of Kaduna South LGA. Composite sampling method was employed, wherein raw food items from all restaurants within each ward were collected and homogenized into a single composite sample. Microbiological parameters and Total Aflatoxins was estimated. Data obtained were analyzed using SPSS version 25 software. Findings revealed that total aflatoxins were detected in all samples, ranging from 2.56 to 8.33 μg/kg in rice, 7.05 to 11.94 μg/kg in beans, and 2.74 to 9.33 μg/kg in vegetable oil, with beans the most contaminated matrix; all values were below the 15 μg/kg Codex limit. Microbial analysis recorded maximum Total Aerobic Microbial Count (TAMC) of 24 × 10² CFU/g in rice (Barnawa) and 19 × 10² CFU/g in beans (U/Sunusi), with TYMC reaching 5 × 10² CFU/g in Barnawa rice and 21 × 10¹ CFU/g in Barnawa beans. Salmonella spp. was detected in Barnawa beans (10 × 10¹ CFU/g) and in vegetable oil from S/Gari North, T/Wada South and Kakuri Gwari (3–4 × 10¹ CFU/g), while E. coli was detected only in vegetable oil from U/Sunusi (5 × 10¹ CFU/g) and Television (7 × 10¹ CFU/g). Coliforms were recorded in Barnawa beans and in T/Nupawa and Barnawa vegetable oil. This study recommends proper handling, storage and routine monitoring of staple foods particularly in locations where higher contamination was observed.",
+      "authors": [
+        "Bello Ahmad"
+      ],
+      "venue": "International Journal of Agricultural Research and Biotechnology",
+      "published_date": "2026-12-26",
+      "doi": "10.70382/tijarbt.v14i1.050",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.70382/tijarbt.v14i1.050",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.70382/tijarbt.v14i1.050",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_ced3364f5cf4",
+      "title": "Iron form dictates the trade-off among greenhouse gas mitigation, rice yield, and economic returns under equal iron inputs",
+      "abstract": null,
+      "authors": [
+        "Tianjia Hao",
+        "Xiaofang Zhang",
+        "Lihong Xue",
+        "Pengfu Hou",
+        "Shiying He",
+        "Xi Zhang",
+        "Linzhang Yang"
+      ],
+      "venue": "Journal of Environmental Management",
+      "published_date": "2026-12-26",
+      "doi": "10.1016/j.jenvman.2026.131708",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.jenvman.2026.131708",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_d6f9b12a9dc9",
+      "title": "Integration of Seasonal Pattern Analysis and Rainfall Forecasting for Developing a Rice Planting Calendar in Central Java",
+      "abstract": "Rice is a major agricultural commodity and a key pillar of national food security in Indonesia, where water availability is a determining factor in production success. Changes in the temporal and spatial patterns of rainfall can affect planting schedules and climate adaptation strategies. This study aims to analyze seasonal rainfall patterns in Central Java Province, develop a forecasting model using a time-series approach, and utilize the forecasting results to formulate recommendations for an adaptive rice planting calendar. Using monthly rainfall data from January 2017 to December 2025 obtained from the Central Java Statistics Agency (BPS), the modeling process was conducted using a seasonal component approach. Based on the 2027 rainfall forecasts and an evaluation of the cumulative rainfall criterion over four consecutive months ( mm), representing the period from planting to harvest, five alternative planting start months were identified as meeting the criteria: January, February, March, August, and September. Among these alternatives, the January–April period exhibited the highest cumulative rainfall. The findings are expected to provide a quantitative basis for developing a rice planting calendar in Central Java to address climate uncertainty.",
+      "authors": [
+        "Augistri Putri",
+        "Sarjimin"
+      ],
+      "venue": "MANDALIKA Mathematics and Educations Journal",
+      "published_date": "2026-12-26",
+      "doi": "10.29303/jm.v8i4.13816",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://jurnalfkip.unram.ac.id/index.php/MANDALIKA/article/download/13816/8059",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.29303/jm.v8i4.13816",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_89c26ff6cc0b",
+      "title": "Formula Development of Ready-to-Drink Viora Based on Black Glutinous Rice (Oryza sativa Linn var glutinosa), Purple Sweet Potato (Ipomoea batatas L.) and Egg White Powder (Albumen) for School-Age Children (5–12 years) with Obesity",
+      "abstract": "Obesitas pada anak usia sekolah merupakan masalah gizi yang perlu diperhatikan. WHO mencatat 160 juta anak dan remaja usia 5–19 tahun mengalami obesitas. Di Indonesia, prevalensi obesitas anak usia 5–12 tahun mencapai 7,8% pada 2023, sedangkan di Jawa Barat 7,5%. VIORA dikembangkan sebagai alternatif minuman berbahan tape ketan hitam, ubi ungu, dan tepung putih telur. Penelitian ini mengevaluasi karakteristik organoleptik, kandungan gizi, antosianin, aktivitas antioksidan, dan harga produk. Penelitian menggunakan desain quasi-eksperimental dengan tiga formulasi: F1 (50:20:30), F2 (55:25:20), dan F3 (60:30:10). Uji hedonik melibatkan 30 panelis agak terlatih yang menilai warna, aroma, rasa, konsistensi, dan penerimaan keseluruhan. F2 ditetapkan sebagai selected formulation berdasarkan metode De Garmo dengan indeks efektivitas 0,78. Uji Kruskal-Wallis menunjukkan perbedaan signifikan pada warna, rasa, dan penerimaan keseluruhan (p < 0,05). Analisis laboratorium hanya dilakukan pada F2. Setiap sajian 300 mL mengandung energi 120 kkal, protein 8,39 g, lemak <0,06 g, karbohidrat 21,6 g, serat 1,2 g, dan antosianin 2,2 mg. Uji aktivitas antioksidan F2 menghasilkan IC₅₀ 83.525,55 mg/L, yaitu konsentrasi sampel untuk menghambat 50% radikal bebas. Penelitian selanjutnya perlu lebih mengoptimalkan serat dan antosianin serta menguji daya simpan dan keamanan produk.",
+      "authors": [
+        "Lusiana Rahayu",
+        "Raden Roro Nur Fauziyah",
+        "Mulus Gumilar",
+        "Mira Mutiyani"
+      ],
+      "venue": "Jurnal Gizi dan Dietetik",
+      "published_date": "2026-12-26",
+      "doi": "10.34011/jgd.v5i2.5474",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.34011/jgd.v5i2.5474",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.34011/jgd.v5i2.5474",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_4dcd2f6c5a06",
+      "title": "Implementasi Sistem Pendeteksi Bagan Warna Daun Tanaman Padi untuk Menentukan Dosis Pupuk Urea Berbasis IoT",
+      "abstract": "Leaf color chart (LCC) readings guide urea top-dressing in rice, but visual matching is subjective and the readings are rarely recorded. This study implements a portable LCC detector in which a TCS3200 color sensor and an ESP32 microcontroller classify LCC scales 2–5 on the device and send the result, the urea dose recommendation, and the GPS position over 433 MHz LoRa to a gateway, Firebase Realtime Database, and a monitoring website. Two classifiers process the same reading: an Excess Green (ExG) index with midpoint thresholds derived from LCC calibration, and a TinyML multilayer perceptron (3-16-8-4, 236 parameters) trained on 800 RGB samples and deployed with TensorFlow Lite for Microcontrollers. On 160 held-out samples the model reached 82% accuracy with F1-scores of 0.75–0.92. In a paired test on 48 leaves of the Inpari 32 variety measured in the morning, at midday, in the afternoon, and at night, TinyML classified 40 leaves correctly (83.33%) against 31 for ExG (64.58%). TinyML kept the same accuracy in every session, whereas ExG misread most LCC 4 and LCC 5 leaves. All eight system functions succeeded in 48 end-to-end runs, LoRa packets were received up to 1,020 m in line of sight and 217 m with obstacles, and the GPS position deviated by 5.7 m on average. These results show that a small neural network running on a low-cost microcontroller classifies LCC scales more reliably than a fixed greenness index and is suitable for field monitoring of rice nitrogen status.",
+      "authors": [
+        "Hari Kurnia Safitri",
+        "Denda Dewatama",
+        "M. Ryan Dzikru Arham",
+        "Wahyu Putra Nurrahman",
+        "Ermanu Azizul Hakim"
+      ],
+      "venue": "Journal of Applied Smart Electrical Network and Systems",
+      "published_date": "2026-12-26",
+      "doi": "10.52158/0mqbhf43",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://journal.isas.or.id/index.php/JASENS/article/view/1793",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.52158/0mqbhf43",
       "access_state": "oa_direct"
     },
     {
@@ -117,7 +441,7 @@
       "abstract": "The rapid increase in the global population and industrialization has led to the intensive use of agricultural land and an increase in chemical inputs, creating major problems. The sustainability of agriculture, which is becoming increasingly important today and will become even more important in the future, is one of the most urgent issues that needs to be addressed. Organic fertilization is of great importance in sustainable agricultural systems. In this regard, the role and importance of soil microorganisms such as rhizobacteria are quite significant. Rhizobacteria can be used as biofertilizers because they can produce soluble enzymes and function as mineral solubilizers and biological fungicides. In this study, the effects of bacterial application in roots and leaf soilless culture techniques were investigated on the tomato plant, which is the most cultivated plant in the world, in order to determine its effects on productivity and quality. The results of the study revealed that PGPR application had significant positive effects on tomato plant growth, yield, and fruit quality. The best results were obtained with leaf application of PGPR. The results of the study showed that, in terms of fruit weight (g), a 56.04% increase was obtained in leaf application for bacteria 1 and a 42.67% increase in root application for bacteria 2 compared to the control. In terms of fruit width (cm), a 15.98% increase was achieved in root application compared to the control. In terms of SSC, a 10.77% increase was observed in leaf application. In today's world, where sustainable cultivation systems are becoming increasingly important, the results obtained from beneficial bacterial applications are of great significance. More research in this area is needed in the future.",
       "authors": [
         "Hakan Başak",
-        "Gamze Cakirer Seyrek",
+        "Gamze Çakırer Seyrek",
         "Didem Canik Orel",
         "Köksal Demir"
       ],
@@ -231,9 +555,40 @@
       ],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://doi.org/10.21203/rs.3.rs-10818278/v1",
+      "oa_url": "https://www.researchsquare.com/article/rs-10818278/v1.pdf?c=1798225517000",
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.21203/rs.3.rs-10818278/v1",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_46236331f52d",
+      "title": "Morphological and genetic diversity of 1,000-year-old rice grains discovered from inside the Buddhist statues at Zensuiji-Temple in Japan",
+      "abstract": "A large quantity of unhulled rice was discovered inside the Buddhist statues at Zensuiji-Temple in Japan. 14 C dating confirmed that the rice was approximately 1,000 years old, dating back to the Mid-Heian period. In this study, we analyzed the morphological and genetic characteristics of the ancient rice, including its DNA. We then compared these characteristics with those of several current varieties of Japanese and foreign rice. The morphological characteristics of the unhulled and hulled Zensuiji-rice were nonglutinous and included four types: white rice (awnless and awned) and red rice (awnless and awned). White and red color variations were observed only in the hulled rice. The average length/width ratios of the hulled Zensuiji-rice were less than 2.0 for both the white and red rice, indicating a japonica rice genotype. The notable results when effective DNA markers for nuclear and organellar DNA were used to distinguish the rice varieties are as follows: 1. With respect to the nuclear DNA markers examined, all the Zensuiji-rice accessions presented sequence motif characteristics of the japonica types, including temperate and tropical japonica types. 2. Zensuiji-rice contained mainly japonica type DNA from organelles at OsC11 and OsM04. 3. Some Zensuiji-rice plants were heterozygous for marker alleles at the RM5501 locus, indicating natural hybridization between a temperate japonica parent and a tropical japonica parent. This study revealed that approximately 1,000 years ago, a diverse range of rice genotypes, including temperate and tropical japonica rice and their natural hybrids, existed and were cultivated together in the area around Zensuiji-Temple.",
+      "authors": [
+        "Masako Okoshi",
+        "新一 宮村",
+        "Gyoko Umenaka",
+        "Masami Ogawa",
+        "Tomio Itani"
+      ],
+      "venue": "Research Square",
+      "published_date": "2026-12-25",
+      "doi": "10.21203/rs.3.rs-12175033/v1",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.researchsquare.com/article/rs-12175033/v1.pdf?c=1798244159000",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.21203/rs.3.rs-12175033/v1",
       "access_state": "oa_direct"
     },
     {
@@ -273,7 +628,7 @@
       "title": "FORMULASI DAN UJI KARAKTERISTIK FISIK SEDIAAN SCRUB WAJAH BERAS PUTIH (ORYZA SATIVA L.)",
       "abstract": "Beras putih (Oryza sativa L.) merupakan bahan alami yang mengandung senyawa bioaktif seperti γ-oryzanol, vitamin B kompleks, dan antioksidan yang berpotensi dimanfaatkan dalam sediaan kosmetik sebagai agen eksfoliasi alami. Penelitian ini bertujuan untuk mengetahui karakteristik fisik sediaan scrub wajah dengan variasi konsentrasi serbuk beras putih. Penelitian ini menggunakan metode eksperimental dengan tiga formula yang mengandung serbuk beras putih masing-masing sebesar 5% (F1), 7,5% (F2), dan 10% (F3). Sediaan yang dihasilkan kemudian dievaluasi meliputi uji organoleptik, homogenitas, pH, viskositas, daya sebar, dan daya lekat. Hasil penelitian menunjukkan bahwa seluruh formula menghasilkan sediaan berbentuk semi padat, berwarna putih, berbau khas, dan homogen. Nilai pH seluruh formula berada dalam rentang pH kulit, sedangkan uji viskositas, daya sebar, dan daya lekat menunjukkan bahwa seluruh formula memenuhi persyaratan mutu fisik sediaan scrub. Variasi konsentrasi serbuk beras putih tidak memengaruhi organoleptik, homogenitas, pH, dan daya sebar, namun memengaruhi viskositas dan daya lekat sediaan. Berdasarkan hasil evaluasi mutu fisik secara deskriptif, Formula II dengan konsentrasi serbuk beras putih 7,5% menunjukkan karakteristik fisik yang paling baik dibandingkan Formula I dan Formula III. Dengan demikian, serbuk beras putih (Oryza sativa L.) dapat diformulasikan menjadi sediaan scrub wajah yang memenuhi persyaratan mutu fisik.",
       "authors": [
-        "anisa usman"
+        "Anisa Usman"
       ],
       "venue": "Jurnal Kesehatan Ilmiah Indonesia (Indonesian Health Scientific Journal)",
       "published_date": "2026-12-25",
@@ -411,6 +766,35 @@
       "access_state": "oa_direct"
     },
     {
+      "id": "paper_631d295a54c4",
+      "title": "Electric-field-driven ionic-wind-assisted moisture transport during electrical discharge plasma treatment of rice seeds",
+      "abstract": "Moisture transport plays a central role in seed hydration, drying, and the processing of moisture-containing biological materials, yet the physical mechanisms by which electrical discharge plasma modifies moisture transport remain poorly understood. Here, we investigate discharge-associated moisture transport and the role of electric-field localization during plasma treatment of rice seeds by comparing streamer corona plasma (SCP) and dielectric barrier discharge (DBD) reactors with different electrode geometries under identical operating conditions. The SCP reactor exhibited localized electric-field enhancement near the needles, concentrated streamer activity and greater overall moisture removal. At high initial moisture content, gas flow alone reduced seed moisture content by ∼6.2 and ∼2.0 percentage points in the SCP and DBD reactors, respectively, demonstrating substantial geometry-dependent differences in baseline drying. Across the three initial moisture contents, including the more restrictive low-moisture condition (∼6% MC), plasma operation provided an additional mean reduction of ∼0.4–1.3 percentage points relative to the corresponding gas-flow-only controls. The incremental discharge-associated reduction did not differ significantly between the two reactors. Reduced-order electrohydrodynamic simulations provide a qualitative basis for interpreting the potential contribution of localized electrical forcing and ionic-wind-assisted boundary-layer renewal to moisture transport during plasma treatment. SCP treatment resulted in faster wettability conversion, more pronounced superficial surface modification, and accelerated radicle emergence without significantly affecting final germination percentage. These results highlight the potential importance of electric-field localization and its spatial coupling to the seed surface in the design of plasma-assisted processes for controlling moisture transport in seeds and other moisture-containing biological materials.",
+      "authors": [
+        "Naowarat Tephiruk",
+        "Sawita Suwannarat",
+        "Siwapon Srisonphan"
+      ],
+      "venue": "Chemical Engineering Journal Advances",
+      "published_date": "2026-12-25",
+      "doi": "10.1016/j.ceja.2026.101661",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2666821126006289/pdf",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.ceja.2026.101661",
+      "access_state": "oa_direct"
+    },
+    {
       "id": "paper_5236d922c85a",
       "title": "Growth, Phenology and Yield Components of Tomato (Solanum lycopersicum L.) as Influenced by Nutrient Sources and Growing Substrates",
       "abstract": "Tomato productivity is influenced by nutrient availability, rooting-medium characteristics and environmental conditions (Osorio et al., 2014; Adekiya & Agbede, 2009). The objective of this study was to determine the effects of nutrient sources (cow dung, NPK 15:15:15 and Miracle-Gro), growing substrates (cocopeat, river sand and topsoil) and season on tomato vegetative growth, phenological development and yield components, and to assess selected nutrient source × substrate interactions. An experiment was conducted at the Faculty of Agriculture Research Farm, Delta State University, Abraka, Nigeria, using a 3 × 3 factorial arranged in a Randomized Complete Block Design with three replications. Plant height, number of branches, number of leaves and leaf area were recorded at 4, 6 and 8 weeks after transplanting (WAT), while days to flowering, days to fruiting, mean fruit weight, number of fruits per plant and days to ripening were assessed. Data were analysed by analysis of variance and means were separated at the 5% probability level. Miracle-Gro produced the tallest plants at 8 WAT (79.33 cm), the greatest number of branches (20.50), the highest number of leaves (263.22) and the largest reported leaf area (36.30 cm²). It also promoted earlier flowering (31.33 days), fruiting (35.39 days) and ripening (62.72 days), and produced the highest number of fruits per plant (7.33). NPK produced the highest mean fruit weight (42.38 g), whereas cocopeat produced the highest mean fruit weight among substrates (44.19 g). River sand produced the highest number of fruits per plant among substrates (5.17). Dry-season fruits were heavier (41.85 g) than rainy-season fruits (36.72 g). Significant nutrient source × substrate interactions occurred for branching, leaf number and leaf area at 8 WAT. The results demonstrate that nutrient source and substrate affect different components of tomato performance and should therefore be selected according to the desired production objective. The study recommends that nutrient and substrate selection should be aligned with the intended production objective. Further research should evaluate integrated nutrient-management options, long-term field-scale performance and economic returns under locally relevant conditions.",
@@ -433,9 +817,40 @@
       "methods": [],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://doi.org/10.5281/zenodo.25635516",
+      "oa_url": "https://doi.org/10.5281/zenodo.25635517",
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.5281/zenodo.25635516",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_020b1570053f",
+      "title": "Handcrafted Feature-Driven Machine Learning for Resource-Efficient Tomato Disease Detection",
+      "abstract": "Efficient tomato disease detection requires balancing predictive performance and computational cost. This study presents a systematic framework for evaluating interactions between three handcrafted feature representations—Histogram of Oriented Gradients (HOG), HSV Color Histogram, and Local Binary Patterns (LBP)—and three classifiers: Support Vector Machine (SVM), Logistic Regression (LR), and Random Forest (RF). A controlled 3 × 3 experiment was conducted using 6,000 balanced binary tomato leaf images. Evaluation covered classification performance, feature dimensionality, FLOPs, model size, total pipeline latency, and throughput. Within the evaluated dataset, HSV-based representations achieved the highest accuracy across all classifiers. HSV–RF attained the highest accuracy (95.25%) and F1-score (95%), while HSV–LR achieved the lowest FLOPs (0.27 MFLOPs) and latency (2.54 ms), with a throughput of 394.5 images/s. HSV–SVM offered an intermediate trade-off, achieving 92.42% accuracy with 0.7827 MFLOPs and 3.564 ms latency. These findings demonstrate that feature dimensionality alone does not determine predictive or computational efficiency. The proposed framework supports feature–classifier selection based on performance and resource requirements. However, practical deployment requires further validation under real-world conditions and on resource-constrained hardware.",
+      "authors": [
+        "Yakub",
+        "Lianny Wydiastuty Kusuma",
+        "Rudy Arijanto",
+        "Yo Ceng Giap",
+        "Liem Violin"
+      ],
+      "venue": "Journal of Information Systems and Informatics",
+      "published_date": "2026-12-25",
+      "doi": "10.63158/journalisi.v8i6.1922",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "tomato"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://journal-isi.org/index.php/isi/article/download/1922/1131",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.63158/journalisi.v8i6.1922",
       "access_state": "oa_direct"
     },
     {
@@ -493,175 +908,9 @@
       "methods": [],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://doi.org/10.21203/rs.3.rs-11514332/v1",
+      "oa_url": "https://www.researchsquare.com/article/rs-11514332/v1.pdf?c=1798248635000",
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.21203/rs.3.rs-11514332/v1",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_1938e6ca477f",
-      "title": "Multi-omics feature Analysis through Trajectory Embeddings",
-      "abstract": "Integrating transcriptomics and metabolomics provides a powerful approach for discovering the genes and enzymes underlying specialized metabolic pathways. However, a major challenge in pathway discovery is that transcriptional responses and the accumulation of their associated metabolites often occur at different times. Conventional correlation-based approaches that compare measurements at matched sampling times can therefore overlook biologically relevant associations. Here, we introduce MATE (Multi-omics feature Analysis through Trajectory Embeddings), a computational framework for integrating time-resolved multi-omics data. MATE represents modules of coexpressed genes and coabundant metabolites as temporal trajectories, enabling the identification of synchronous, time-lagged and treatment-specific associations. It further incorporates cross-time covariance to evaluate whether early transcriptional and subsequent metabolic responses are coordinated across experimental conditions. Applying MATE to falcarindiol biosynthesis in tomato revealed that four pathway-associated genes exhibited their strongest response to Cladosporium fulvum at 12 h, whereas a falcarindiol-associated ion peaked at 48 h. Across three elicitors, a transcript module containing Solyc12g100270 and a metabolite module containing the associated ion ranked first among 17,325 module pairs by cross-time covariance. In addition, application of MATE using 245 individual Drosophila melanogaster embryos dataset further revealed distinct transcriptional programmes associated with shared metabolic changes along developmental pseudotime. MATE provides a general framework for investigating temporal coordination between molecular layers across perturbation experiments and developmental processes. MATE provides a general framework for investigating temporal coordination between molecular layers across environmental perturbations and developmental processes. It can readily complement existing pathway discovery tools, such as MEANtools, by providing temporal information on gene expression and metabolite accumulation. Integrating this information with predicted biochemical reactions and enzyme annotations could improve the prioritization of candidate biosynthetic genes and facilitate the elucidation of previously uncharacterized metabolic pathways.",
-      "authors": [
-        "Kumar Saurabh Singh"
-      ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published_date": "2026-12-25",
-      "doi": "10.5281/zenodo.25633948",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "tomato"
-      ],
-      "methods": [
-        "RNA-seq"
-      ],
-      "gene_ids": [
-        "Solyc12g100270"
-      ],
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.5281/zenodo.25633948",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.5281/zenodo.25633948",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_42765af6d81c",
-      "title": "Heavy metal contamination and health risk assessment of vegetables irrigated with municipal wastewater in Gelan, Ethiopia",
-      "abstract": "Municipal wastewater irrigation in peri-urban Ethiopia poses significant risks to food safety because of heavy metal contamination. This study assessed heavy metal concentration in wastewater, soil, and vegetables (cabbage and tomato) irrigated with untreated municipal wastewater in Gelan Subcity, Shegar City Administration, Ethiopia, and evaluated the associated human health risks. Wastewater, soil, and edible vegetable samples were collected and analyzed for Cr, Ni, Co, Mn, Zn, Cu, Cd, and Pb using Flame Atomic Absorption spectrometer (FAAS). Human health risks for adults and children were assessed using estimated daily intake (EDI), target hazard quotient (THQ), hazard index (HI), and cancer risk (CR). Concentrations of Cr (3.55–8.15 mg/kg), Pb (5.00–8.00 mg/kg), and Cd (4.30–4.40 mg/kg) in vegetables exceeded Food and Agriculture Organization of the United Nations/World Health Organization (FAO/WHO) permissible limits. Co concentration in cabbage reached 166.59 mg/kg, more than three times the recommended limit. Children were identified as the most vulnerable population, with THQ values for Cr, Cd, Pb, Co, and Mn from cabbage consumption ranging from 12.17 to 37.02, all substantially exceeding the safe threshold (THQ > 1). The cumulative hazard index (HI) for children reached 126.0, indicating an extremely high non-carcinogenic health risk. The carcinogenic risk (CR) for hexavalent chromium [Cr(VI)] in children was 2.71 × 10⁻², approximately 271 times higher than the United States Environmental Protection Agency (USEPA) acceptable risk threshold (1 × 10⁻⁴). The findings demonstrate severe heavy metal concentration in wastewater-irrigated soils and vegetables, posing unacceptable non-carcinogenic and carcinogenic risks, particularly to children. Immediate interventions, including industrial effluent treatment, continuous environmental monitoring, and the provision of safer irrigation water sources, are urgently required to protect public health and ensure sustainable urban agriculture.",
-      "authors": [
-        "Getachew Ejigu",
-        "Yared Merdassa",
-        "Achalu Chimdi"
-      ],
-      "venue": "International Journal of Agriculture Environment and Food Sciences",
-      "published_date": "2026-12-25",
-      "doi": "10.31015/jaefs.2026.4.14",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "tomato"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.31015/jaefs.2026.4.14",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.31015/jaefs.2026.4.14",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_8ec91416421e",
-      "title": "Effects of the atmospheric-pressure plasma treatment of rice seeds on plant growth and photosynthesis: mitigation of the decline in CO 2 assimilation under polyethylene glycol-induced osmotic stress",
-      "abstract": "Background The growth and stress responses of plants can be modified via plasma treatment of the seeds without the need for breeding or genetic modifications. However, little is known about the physiological processes underlying these treatment effects beyond the germination stage. To elucidate this, we irradiated rice seeds (Oryza sativa L. cv. Nipponbare) with cold atmospheric plasma and examined the growth, biomass production, and leaf photosynthesis of the plants in three independent hydroponic trials in the absence or presence of osmotic stress induced by polyethylene glycol (PEG). Results The shoot and total dry weights at harvest tended to be higher in the plasma-treated plants than in the control plants under both stressed and non-stressed conditions, and this tendency was observed in all three trials. Before PEG treatment, the CO 2 assimilation (A) responses to the intercellular CO 2 concentration (C i) and light were nearly identical in the plasma-treated and control plants, indicating similar leaf photosynthetic capacities. However, under PEG treatment in trial 3, A was significantly higher in the plasma-treated plants (P = 0.004), with the plasma × condition interaction being significant (P = 0.022). Stomatal conductance (g sw) also tended to be higher in the plasma-treated plants, whereas C i did not decrease. The direction of these responses was consistent across the three trials. The maximum quantum yield of photosystem II did not differ significantly between plasma-treated and control plants. Conclusions Because higher A was accompanied by higher g sw, stomatal conductance is suggested to be one of the main factors maintaining photosynthesis under osmotic stress. Thus, the plasma irradiation of seeds can affect the subsequent growth and physiological stress responses of the plants in the stages beyond germination.",
-      "authors": [
-        "Mao Suganami",
-        "Nanako Yamaguchi",
-        "Rie Ono",
-        "Chetphilin Suriyasak",
-        "Takamasa Okumura",
-        "Naoto Nihei",
-        "Kazunori Koga",
-        "Yushi Ishibashi",
-        "Youji Nitta"
-      ],
-      "venue": "Research Square",
-      "published_date": "2026-12-25",
-      "doi": "10.21203/rs.3.rs-12238736/v1",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://www.researchsquare.com/article/rs-12238736/v1.pdf?c=1798212140000",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.21203/rs.3.rs-12238736/v1",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_8de24224d016",
-      "title": "Copper oxide Nanoparticle mediated heat tolerance in Solanum lycopersicum L. via non-enzymatic antioxidant metabolites and osmolyte regulation",
-      "abstract": "Heat stress adversely affects tomato productivity by disrupting cellular metabolism and inducing oxidative damage. The present study evaluated the influence of neem-mediated green-synthesized copper oxide nanoparticles (CuO NPs) on biochemical responses of tomato (Solanum lycopersicum L.) cv. Kashi Vishesh under elevated temperatures. CuO NPs were synthesized using aqueous neem (Azadirachta indica) leaf extract and characterized through UV-Visible spectroscopy, FTIR, SEM, TEM, XRD and EDX. The experiment followed a completely randomized design with three replications, involving four CuO NP concentrations (0, 125, 250 and 500 mg/L) and three temperature regimes (control, 30 °C and 35 °C). Foliar application was carried out at the anthesis stage before heat exposure. Biochemical analysis revealed that 250 mg/L CuO NPs under 35 °C produced the highest proline (approximately 52.5 µmol g⁻¹ FW), total soluble sugars (approximately 13.3 mg g⁻¹ FW) and tocopherol content, while recording the lowest malondialdehyde (MDA) accumulation. The 500 mg/L concentration did not provide additional improvement. These findings indicate that neem-mediated CuO NPs, particularly at 250 mg/L, may help modulate biochemical responses and limit oxidative damage in tomato under heat stress. Further validation under field conditions is required.",
-      "authors": [
-        "Sadiya M. Choudhary",
-        "Gyanendra Kumar Rai",
-        "Rafia Kosser",
-        "Sadaf",
-        "Isha Magotra",
-        "A. K.  Singh",
-        "Vikas Sharma",
-        "S.K. Rai",
-        "Jai Kapoor",
-        "Pradeep Kumar Rai"
-      ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "published_date": "2026-12-25",
-      "doi": "10.5281/zenodo.25622397",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "tomato"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.5281/zenodo.25622397",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.5281/zenodo.25622397",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_0e1b41a0258d",
-      "title": "Microbial Contamination and Antibiotic Resistance in the Solanum Lycopersicum (Tomato) Supply Chains in West Africa: Implications for Food Safety and Economic Losses",
-      "abstract": "Tomato (Solanum lycopersicum) is one of the most widely grown and consumed vegetables in West Africa, yet a significant proportion of the crop is lost or damaged prior to reaching the consumer. This review synthesises the available published evidence on the microbiology of tomato contamination along the supply chain, the extent of antibiotic resistance in tomato-associated bacteria and the economic cost of spoilage and unsafe produce with a particular focus on West Africa and Sierra Leone. The bacterial pathogens most commonly associated with tomatoes are Salmonella, Escherichia coli, Staphylococcus aureus and Shigella. The spoilage fungi and enteric viruses are also part of the picture. The route of contamination is via irrigation water, manure, harvest handling, transport and market display. Multidrug resistance has been documented in bacteria from fresh produce as well as from the farms where the produce is grown and sold and the resistance is mediated by plasmids, efflux pumps, biofilms and chromosomal mutations. Postharvest losses of tomato are reported to be very high in developing countries and the contamination of produce adds a health cost to the direct loss of product. The burden of spoilage and contamination is largely borne by smallholder farmers, informal vendors and women. The published data from Sierra Leone is very limited. We conclude with a set of priorities for surveillance, market hygiene, good agricultural practice and future research.",
-      "authors": [
-        "Ahmed Wopa Wurie",
-        "Helen Shnada Auta",
-        "Hadiza Lami Muhammad",
-        "Anthony Hussaini Makun",
-        "Mark Fallah",
-        "Sahr Solomon Foryoh",
-        "Lucas K. Kanu",
-        "Tamba Turay",
-        "Ansumana Daramy"
-      ],
-      "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
-      "published_date": "2026-12-25",
-      "doi": "10.38124/ijisrt/26dec096",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "tomato"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://www.ijisrt.com/assets/upload/files/IJISRT26DEC096.pdf",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.38124/ijisrt/26dec096",
       "access_state": "oa_direct"
     },
     {
@@ -738,242 +987,75 @@
       "access_state": "institutional_only"
     },
     {
-      "id": "paper_6ba8cca9f732",
-      "title": "Stress-induced activation of Polyphenol oxidase triggers an oxidized flavonoids-mediated signaling in Camellia sinensis",
-      "abstract": "Environmental perturbations often induce oxidative damage, affecting overall cellular homeostasis. Oxidative stress-induced posttranslational modifications, including proteolysis, either activate or inhibit metabolic pathway enzymes, resulting in the accumulation of specific secondary metabolites (substrates or catalysed products). Some of these secondary metabolites involve in shaping plant stress responses, including growth inhibition, acclimation, and programmed cell death (PCD). Various stress-derived signaling components, including enzymes and metabolites, have been identified in model plants; however, they are largely unexplored in non-model plants. Here, we report stress-induced proteolytic activation of an evolutionarily conserved chloroplast-localized enzyme, polyphenol oxidase (PPO), which oxidizes catechins into theaflavins (TFs), and thereby initiates a signaling pathway in Camellia sinensis (Tea) and other plant species. Genotype-based analysis revealed a heightened proteolytic activation of PPO and consequent TFs accumulation in drought (stress)-susceptible genotypes. Transcriptome analysis revealed a coupling of PPO activation and TF accumulation with the activation of a UPR (unfolded protein response)-like response, which was reinforced by virus-induced silencing and overexpression of PPO, as well as direct feeding of TFs in tea plants. Structural analysis revealed pH sensitivity of PPO, which facilitates its stress-induced and low-pH-dependent proteolysis. TFs, especially TF3G, activate the ER stress pathway, leading to loss of proteostasis and/or PCD, potentially through interaction with HSP90. Similar proteolytic activation of PPO and subsequent stress signaling in other plant species (tomato and wheat) demonstrated the role of PPO as a stress sensor that shapes the stress response in plants.",
+      "id": "paper_a322ba38b04c",
+      "title": "Tobacco BY-2 Cell-Derived IDUA Corrects IDUA Deficiency in a Mouse Model of MPS I.",
+      "abstract": "Plant-based expression systems are being explored as alternatives for producing recombinant proteins, including therapeutic enzymes. Compared with microbial and mammalian-cell systems, plants can produce complex proteins with proper eukaryotic post-translational modifications with low contamination risks and reduced production costs. Nicotiana tabacum BY-2 suspension-cell culture provides a controlled cultivation system with defined media and process conditions. Secretion of recombinant proteins into the culture medium simplifies the downstream processing. These features position plant cell cultures as promising platforms for industrial scale biomanufacturing. In this study, we engineered transgenic BY-2 cells to produce human α-L-iduronidase (hIDUA), the enzyme deficient in mucopolysaccharidosis type I (MPS I). MPS I is a lysosomal storage disorder characterized by glycosaminoglycan accumulation, multi-organ dysfunction and neurological impairment. Current enzyme replacement therapy uses CHO-derived laronidase (Aldurazyme), which provides systemic benefits but is limited by prohibitively expensive cost and ineffective central-nervous-system exposure after standard intravenous administration. IDUA was therefore selected as a clinically relevant lysosomal glycoprotein with an established therapeutic benchmark. Here, we purified secreted hIDUA from BY-2 suspension cultures at 0.86 mg/L, with 53% overall recovery and > 95% purity. In IDUA knockout mice, a model of severe MPS I, BY2-rhIDUA treatment significantly increased IDUA activity in liver, spleen and brain with improved morphological and locomotor outcomes. No induced inflammatory and allergic responses or liver damage were detected, confirming its biosafety. Our findings provide the first in vivo proof of plant-produced hIDUA efficacy, highlighting BY-2 cells as a cost-effective and scalable platform for developing ERTs to treat various human disorders.",
       "authors": [
-        "Sumanta Mohapatra",
-        "Anand Mishra",
-        "Kritika Sharma",
-        "Shagun Bali",
-        "Ritu Godara",
-        "Anil Kumar",
-        "Dipanshu Ghosh",
-        "Anil Kumar",
-        "Pawan Kumar",
-        "Vishal Acharya",
-        "Vivek Dogra"
+        "Yuen WM",
+        "Peng W",
+        "Zhai L",
+        "Leung SKP",
+        "Lo SW",
+        "Leung MF",
+        "Yin H",
+        "Goh RCW",
+        "Ke Y",
+        "Yang D",
+        "Yao Z",
+        "Hwang I"
       ],
-      "venue": "Plant Physiology",
-      "published_date": "2026-12-24",
-      "doi": "10.1093/plphys/kiag924",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
+      "venue": "Plant biotechnology journal",
+      "published_date": "2026-12-23",
+      "doi": "10.1111/pbi.70814",
+      "pmid": "43230610",
+      "pmcid": "PMC13897216",
+      "source": "europepmc",
       "sources": [
-        "openalex"
+        "europepmc"
       ],
       "species": [
-        "tomato"
-      ],
-      "methods": [
-        "RNA-seq"
-      ],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2025/09/25/2025.09.23.677533.full.pdf",
-      "preprint_url": "https://www.biorxiv.org/content/biorxiv/early/2025/09/25/2025.09.23.677533.full.pdf",
-      "publisher_url": "https://doi.org/10.1093/plphys/kiag924",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_c21def7ba037",
-      "title": "Effects of meteorological data sources and forecast lead times on real-time irrigation scheduling for major staple crops in China",
-      "abstract": "Real-time irrigation scheduling relies on weather observations to update estimates of crop water status and on forecasts to anticipate water deficits. Public weather products could reduce regional irrigation services’ reliance on dense station networks, yet few studies have systematically compared how product choice and forecast lead time affect irrigation amounts and dates across crops. We evaluated weather inputs at 450 stations across China and used AquaCrop to compare irrigation schedules for seven crop classes spanning maize, wheat and rice under three irrigation strategies. Using station-driven simulations as the reference, we compared gridded analyses from version 2.0 of the China Meteorological Administration Land Data Assimilation System (CLDAS), public weather forecasts (PWF) and the Integrated Forecasting System (IFS) of the European Centre for Medium-Range Weather Forecasts in 2020, 2021, 2023 and 2024. The 2024 comparison also included the experimental Artificial Intelligence Forecasting System (AIFS), Single v0.2.1. Replacing station weather with CLDAS increased seasonal irrigation depth in most maize and rice crop–strategy combinations. Under the original model settings, IFS had a smaller mean absolute deviation in seasonal irrigation depth than PWF at all four forecast leads in each study year. In the four-year comparison, the difference was 7.91 mm at a 1-day lead and 26.82 mm at a 15-day lead. In 2024, AIFS detected 91% of observed precipitation events on average across leads. At the 15-day lead, however, it matched only 596 of 2925 station-driven irrigation events within ±3 days, compared with 1233 for IFS and 940 for PWF. Selecting a forecast product for irrigation scheduling at a given lead time therefore requires evaluating both seasonal irrigation depth deviations and agreement on individual irrigation dates.",
-      "authors": [
-        "Mingyu Wang",
-        "Yimin Ding",
-        "Jianxin Jin",
-        "Bin Du",
-        "Jia Zhang",
-        "Xinyu Yang",
-        "Jiaofu Zhao"
-      ],
-      "venue": "Agricultural Water Management",
-      "published_date": "2026-12-24",
-      "doi": "10.1016/j.agwat.2026.111050",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "rice"
+        "tobacco"
       ],
       "methods": [],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://doi.org/10.1016/j.agwat.2026.111050",
+      "oa_url": "https://europepmc.org/articles/PMC13897216",
       "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1016/j.agwat.2026.111050",
+      "publisher_url": "https://doi.org/10.1111/pbi.70814",
       "access_state": "oa_direct"
     },
     {
-      "id": "paper_44dad21c02c8",
-      "title": "Prioritizing non-coding variants in rice with a chromatin-informed DNA language model",
-      "abstract": "Background Numerous genome-wide association studies in rice have identified loci associated with diverse agronomic traits. However, interpreting the regulatory and functional significance of these loci remains challenging because each locus often contains multiple variants in linkage disequilibrium, many of which lie in non-coding regions. This highlights the need for methods that incorporate regulatory information to prioritize non-coding variants for functional validation and guide downstream investigations. Results Here, we present RiSPICE, a method for prioritizing non-coding variants within an associated locus by integrating chromatin feature information predicted by a pretrained DNA language model fine-tuned on rice ChIP-seq and ATAC-seq datasets. We demonstrate the utility of our method through three case studies. In a post-GWAS analysis of heat tolerance, prioritized variants overlapped promoters of candidate genes previously identified through integrated GWAS and transcriptomic analyses, providing independent support for their potential regulatory roles. For the high-yield gene DEP1, promoter variant prioritization combined with in silico saturation mutagenesis identified a localized regulatory region enriched for high-impact mutations overlapping predicted transcription factor binding sites. For the drought-associated gene OsHAK1, the highest-ranked variant was predicted to be associated with chromatin features in a manner consistent with the reported co-occurrence of H2Bub with H3K4 methylation marks in plants. Conclusion Overall, these results demonstrate the utility of our method for functionally informative prioritization of non-coding variants, facilitating the interpretation of GWAS loci and the identification of candidate regulatory variants in rice. Availability & Implementation RiSPICE is implemented in Python and released under the MIT License. The source code, documentation, and links to the fine-tuned models are available at https://github.com/bioinfodlsu/rispice.",
+      "id": "paper_2788e6691c48",
+      "title": "De Novo Biosynthesis of Benzylisoquinoline Alkaloids in Nicotiana benthamiana.",
+      "abstract": "Structurally diverse benzylisoquinoline alkaloids (BIAs) exhibit a wide range of pharmacological activities. Still, their scalable supply is hindered by the low yields of plant extraction, the synthetic challenges of chiral chemistry, and microbial heterologous platforms that lack plant endomembrane systems. While Nicotiana benthamiana serves as a versatile chassis for reconstituting plant-derived pathways, efficient de novo biosynthesis of diverse BIAs remains largely underexplored due to insufficient precursor supply and rate-limiting steps. Here, we achieved the de novo synthesis of diverse BIAs in N. benthamiana through a modular strategy. The berberine pathway was first targeted and divided into two functional modules, enabling production of both (S)-norcoclaurine and berberine. Module I was optimized by screening of optimal shikimate pathway enzymes and engineering N-terminally truncated norcoclaurine synthase (NCS), which boosted the precursor pool of L-tyrosine and (S)-norcoclaurine (30.88 μg g -1 DW). For module II, PaCYP71BG27, a novel NMCH from Phellodendron amurense, along with PsBBE from Papaver somniferum, were identified as the most efficient catalysts for (S)-N-methylcoclaurine-3'-hydroxylase (NMCH) and berberine bridge enzyme (BBE) steps, respectively. Then PsBBE wt was further engineered by site-directed mutagenesis and subcellular relocalization. With these combined approaches, the berberine yield reached 2.47 μg g -1 DW. Multi-gene expression vectors further boosted the yield of (S)-norcoclaurine and berberine to 36.35 and 7.17 μg g -1 DW, respectively. Modular assembly also enabled de novo production of magnoflorine, sinoacutine, and guattegaumerine. Overall, this modular approach consolidates multiple enzymatic steps within the BIA biosynthetic network, offering a flexible and efficient platform for producing diverse BIA scaffolds.",
       "authors": [
-        "Josef Paolo A. Manlapaz",
-        "Anish Man Singh Shrestha"
+        "Li Q",
+        "Qi Q",
+        "Xie Z",
+        "Tian Y",
+        "Bai G",
+        "Gao R",
+        "Xu Z"
       ],
-      "venue": "Gigabyte",
-      "published_date": "2026-12-24",
-      "doi": "10.46471/gigabyte.202",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
+      "venue": "Plant biotechnology journal",
+      "published_date": "2026-12-23",
+      "doi": "10.1111/pbi.70816",
+      "pmid": "43230603",
+      "pmcid": "PMC13897219",
+      "source": "europepmc",
       "sources": [
-        "openalex"
+        "europepmc",
+        "pubmed"
       ],
       "species": [
-        "rice"
-      ],
-      "methods": [
-        "ATAC-seq",
-        "ChIP-seq",
-        "GWAS"
-      ],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://gigabytejournal.com/admin/apis/public/article_shell/uploads/article_files/Gigabyte/Gigabyte/2026/gigabyte202/gigabyte202.pdf",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.46471/gigabyte.202",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_2f2d037c6b69",
-      "title": "Genome-wide identification and molecular evolution of B3 genes with a focus on abiotic stress-responsive regulation in rice",
-      "abstract": "The B3 transcription factor family regulates plant growth, development and stress responses, making it valuable for rice biology and crop improvement. Genome-wide bioinformatic analyses identified 85 OsB3 proteins containing the conserved B3 domain; sequence-based classification, phylogenetic and comparative analyses, gene-structure and motif examinations, promoter cis-element prediction, and expression profiling were performed, with qRT-PCR validation under drought and salt stress and subcellular/autoregulation assays for selected proteins. The OsB3 members were divided into ARF, RAV, LAV and REM subfamilies, distributed unevenly across 11 chromosomes and showing relatively close homology to sorghum genes. Subfamilies differed markedly in domain composition, exon number and motif organization, indicating functional divergence. Promoters were enriched in cis-elements associated with hormone signaling, abiotic stress and growth/developmental regulation. OsB3 genes showed tissue-specific expression in roots, stems, leaves, flowers and seeds and differential responses to ABA, JA and ethylene. qRT-PCR showed significant upregulation of OsARF3, OsARF10 and OsRAV6 under 20% PEG 6000-simulated drought and 300 mM NaCl, supporting roles in osmotic and salt stress responses. OsARF10, OsLAV1, OsRAV15 and OsREM20 localized to the nucleus and lacked autoregulatory activity. These data identify stress-responsive candidates and provide a reliable basis for yeast two-hybrid screening without autoregulation-derived false positives; however, because the evidence is mainly bioinformatic and expression-based, promoter data and transcript profiles alone do not prove stress tolerance or gene function, and mutant and genetic transformation validation is required. Overall, this systematic analysis of OsB3 molecular features, evolution and expression regulation highlights OsARF10 and OsRAV6 as potential targets for molecular breeding of rice stress resistance, offering genetic resources for developing drought- and salt-tolerant varieties.",
-      "authors": [
-        "Lili Wang",
-        "Xiufang Ma",
-        "Xiaohang Zhou",
-        "Sijin Chen",
-        "Zuobin Ma",
-        "Wenjing Zheng",
-        "Hongwei Chen"
-      ],
-      "venue": "Frontiers in Genetics",
-      "published_date": "2026-12-24",
-      "doi": "10.3389/fgene.2026.2051139",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [
-        "Y2H"
-      ],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.3389/fgene.2026.2051139",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.3389/fgene.2026.2051139",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_f54bae2df6c1",
-      "title": "Mathematical Modeling and Stability Analysis of Tomato Yellow Leaf Curl Virus Dynamics",
-      "abstract": "An epidemiological study using mathematical modeling of the spread of Tomato Yellow Leaf Curl Virus is essential for worldwide food security to determine the mechanisms by which vector-borne viruses spread in a tomato crop. This study deals with modeling of transmission dynamics in which we divided tomato plants into three groups: healthy or susceptible, infectious, and recovered or resistant. We considered transmission mechanisms between plants and the spread of the virus through insect vectors because, in reality, the spread takes place via many pathways. Moreover, the model included logistic growth for the vector population to give a biologically meaningful situation to real-world scenario. We compute the basic reproduction rate $R_0$ with the aid of the next-generation matrix method. Through analysis of the sensitivity of the stability of the two equilibria, we prove that the disease-free equilibrium point is locally asymptotically stable under the condition $R_0 1$. Sensitivity analysis of the model to its parameters was done to identify the parameters that play a very important role in the spread of disease and to check the sensitivity of the equilibrium to the variation of each parameter to devise an appropriate intervention strategy. For the simulation of our mathematical models, we used the MATLAB software.",
-      "authors": [
-        "Imtiaz Ahmad",
-        "Sunbal Bibi",
-        "Mubeen Ahmad",
-        "Dragan Pamucar",
-        "Nigar Ali",
-        "Hadeeqa Bibi",
-        "H. Mehmet Baskonus"
-      ],
-      "venue": "Boletim da Sociedade Paranaense de Matemática",
-      "published_date": "2026-12-24",
-      "doi": "10.5269/bspm.86075",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "tomato"
+        "tobacco"
       ],
       "methods": [],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://periodicos.uem.br/ojs/index.php/BSocParanMat/article/download/86075/751375164930",
+      "oa_url": "https://europepmc.org/articles/PMC13897219",
       "preprint_url": null,
-      "publisher_url": "https://doi.org/10.5269/bspm.86075",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_c56d1fed9e23",
-      "title": "Effects of agricultural machinery socialized services on grain production capacity in smallholder-dominated agricultural systems: mechanisms, heterogeneity, and enabling conditions",
-      "abstract": "In many developing economies, smallholder farming remains prevalent, while rising agricultural labor costs and the indivisibility of machinery capital constrain the development of agricultural mechanization. Agricultural machinery socialized services (AMSS) provide an important pathway for mechanization in smallholder-based farming systems by transforming large and indivisible machinery capital into operation services that smallholders can purchase on demand. However, existing studies have rarely examined, at the macro level, how AMSS affects grain production capacity, through which mechanisms this effect occurs, and under what conditions it is realized. Using provincial panel data for China covering 30 provinces over the period 2010–2023, this study examines how AMSS influences grain production capacity, with particular attention to its overall effect, heterogeneous patterns, transmission channels, and nonlinear boundary conditions. The empirical analysis combines two-way fixed-effects models, mediation-effect tests, and panel threshold regressions. The results show that AMSS significantly improves grain production capacity. The heterogeneity analysis reveals a counterintuitive pattern: the production-enhancing effect is more pronounced in non-major grain-producing regions, whereas the corresponding effect is weaker in major grain-producing regions; it is also significant in regions with medium and high terrain relief but insignificant in low-relief plain areas. These findings suggest that the contribution of AMSS to grain production capacity does not follow a linear logic in which better initial conditions necessarily generate stronger effects; rather, it exhibits a technological compensation effect. The crop-specific heterogeneity analysis further shows that AMSS has a significantly positive effect on the production capacity of all three crops, namely wheat, rice, and maize, although the magnitude of the effect varies across crops. The estimated effect is largest for maize, followed by wheat, and is relatively smaller for rice. The mechanism tests further show that AMSS affects grain production capacity through three parallel channels: facilitating land transfer, promoting agricultural technological progress, and strengthening resilience to natural risks. The threshold model identifies three key enabling conditions for the realization of AMSS effects: when farmers’ per capita income exceeds CNY 12,246, road network density exceeds 0.3166, and grain-growing scale surpasses 33.84 thousand hectares per 10,000 people, the production-enhancing effect of AMSS increases sharply.",
-      "authors": [
-        "Zeng Wei",
-        "Jiaxi Zheng",
-        "温天明",
-        "Yanwen Zeng",
-        "Cheng Wang"
-      ],
-      "venue": "Frontiers in Sustainable Food Systems",
-      "published_date": "2026-12-24",
-      "doi": "10.3389/fsufs.2026.1963257",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1963257/pdf",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.3389/fsufs.2026.1963257",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_9c3e8eeffebf",
-      "title": "Yield–increasing effect and mechanism of succeeding rice under the Plantago asiatica–rice grain–medicine rotation model",
-      "abstract": "Rice monocropping in southern China has led to soil degradation and declining economic returns, yet evidence on whether integrating a medicinal crop into the rice system can simultaneously improve soil health and farm profitability remains limited. This study evaluated an integrated Plantago asiatica –rice rotation model in which P. asiatica was grown in winter–spring, its seeds were harvested, and the abandoned plants were incorporated into the soil before rice transplanting. A 2–year field experiment compared three treatments: single–season rice (CK1), double–season rice (CK2, as a system reference), and the P. asiatica –rice rotation (PR). Rice yield, annual economic benefits, and soil properties were measured, and the antagonistic potential of P. asiatica rhizosphere microorganisms and residue extracts against Rhizoctonia solani and Magnaporthe oryzae was assessed in vitro. Compared with CK1, PR increased succeeding rice yield by 5.60% and total annual economic benefits by 176.60% and 66.52% relative to CK1 and CK2, respectively. PR raised soil pH by 0.25 units and increased available phosphorus and available potassium by 92.68% and 85.90% relative to CK1, while post–harvest alkali–hydrolyzable nitrogen was lower under PR. An antagonistic rhizosphere isolate, RSP5, was identified as Talaromyces purpureogenus and inhibited both pathogens. The residue aqueous extract had half–maximal effective concentrations of 73.68 mg·mL −1 against R. solani and 173.3 mg·mL −1 against M. oryzae. These results indicate that the P. asiatica –rice rotation improves yield and income through coupled soil chemical improvement, enhanced phosphorus and potassium availability, residue–derived organic input, and potential biological suppression of rice pathogens.",
-      "authors": [
-        "Chao Chen",
-        "Huiting Zeng",
-        "Xianhao Wu",
-        "Xiaoqun He",
-        "Zhihong Li",
-        "Qingye Yang",
-        "Xuewei Li",
-        "Xusheng Huang",
-        "Miaoting Cai",
-        "Xiaoqing Wang"
-      ],
-      "venue": "Frontiers in Sustainable Food Systems",
-      "published_date": "2026-12-24",
-      "doi": "10.3389/fsufs.2026.2013616",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.2013616/pdf",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.3389/fsufs.2026.2013616",
+      "publisher_url": "https://doi.org/10.1111/pbi.70816",
       "access_state": "oa_direct"
     },
     {
@@ -1090,78 +1172,6 @@
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.1111/jipb.70493",
       "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_a322ba38b04c",
-      "title": "Tobacco BY-2 Cell-Derived IDUA Corrects IDUA Deficiency in a Mouse Model of MPS I.",
-      "abstract": "Plant-based expression systems are being explored as alternatives for producing recombinant proteins, including therapeutic enzymes. Compared with microbial and mammalian-cell systems, plants can produce complex proteins with proper eukaryotic post-translational modifications with low contamination risks and reduced production costs. Nicotiana tabacum BY-2 suspension-cell culture provides a controlled cultivation system with defined media and process conditions. Secretion of recombinant proteins into the culture medium simplifies the downstream processing. These features position plant cell cultures as promising platforms for industrial scale biomanufacturing. In this study, we engineered transgenic BY-2 cells to produce human α-L-iduronidase (hIDUA), the enzyme deficient in mucopolysaccharidosis type I (MPS I). MPS I is a lysosomal storage disorder characterized by glycosaminoglycan accumulation, multi-organ dysfunction and neurological impairment. Current enzyme replacement therapy uses CHO-derived laronidase (Aldurazyme), which provides systemic benefits but is limited by prohibitively expensive cost and ineffective central-nervous-system exposure after standard intravenous administration. IDUA was therefore selected as a clinically relevant lysosomal glycoprotein with an established therapeutic benchmark. Here, we purified secreted hIDUA from BY-2 suspension cultures at 0.86 mg/L, with 53% overall recovery and > 95% purity. In IDUA knockout mice, a model of severe MPS I, BY2-rhIDUA treatment significantly increased IDUA activity in liver, spleen and brain with improved morphological and locomotor outcomes. No induced inflammatory and allergic responses or liver damage were detected, confirming its biosafety. Our findings provide the first in vivo proof of plant-produced hIDUA efficacy, highlighting BY-2 cells as a cost-effective and scalable platform for developing ERTs to treat various human disorders.",
-      "authors": [
-        "Yuen WM",
-        "Peng W",
-        "Zhai L",
-        "Leung SKP",
-        "Lo SW",
-        "Leung MF",
-        "Yin H",
-        "Goh RCW",
-        "Ke Y",
-        "Yang D",
-        "Yao Z",
-        "Hwang I"
-      ],
-      "venue": "Plant biotechnology journal",
-      "published_date": "2026-12-23",
-      "doi": "10.1111/pbi.70814",
-      "pmid": "43230610",
-      "pmcid": "PMC13897216",
-      "source": "europepmc",
-      "sources": [
-        "europepmc"
-      ],
-      "species": [
-        "tobacco"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://europepmc.org/articles/PMC13897216",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1111/pbi.70814",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_2788e6691c48",
-      "title": "De Novo Biosynthesis of Benzylisoquinoline Alkaloids in Nicotiana benthamiana.",
-      "abstract": "Structurally diverse benzylisoquinoline alkaloids (BIAs) exhibit a wide range of pharmacological activities. Still, their scalable supply is hindered by the low yields of plant extraction, the synthetic challenges of chiral chemistry, and microbial heterologous platforms that lack plant endomembrane systems. While Nicotiana benthamiana serves as a versatile chassis for reconstituting plant-derived pathways, efficient de novo biosynthesis of diverse BIAs remains largely underexplored due to insufficient precursor supply and rate-limiting steps. Here, we achieved the de novo synthesis of diverse BIAs in N. benthamiana through a modular strategy. The berberine pathway was first targeted and divided into two functional modules, enabling production of both (S)-norcoclaurine and berberine. Module I was optimized by screening of optimal shikimate pathway enzymes and engineering N-terminally truncated norcoclaurine synthase (NCS), which boosted the precursor pool of L-tyrosine and (S)-norcoclaurine (30.88 μg g -1 DW). For module II, PaCYP71BG27, a novel NMCH from Phellodendron amurense, along with PsBBE from Papaver somniferum, were identified as the most efficient catalysts for (S)-N-methylcoclaurine-3'-hydroxylase (NMCH) and berberine bridge enzyme (BBE) steps, respectively. Then PsBBE wt was further engineered by site-directed mutagenesis and subcellular relocalization. With these combined approaches, the berberine yield reached 2.47 μg g -1 DW. Multi-gene expression vectors further boosted the yield of (S)-norcoclaurine and berberine to 36.35 and 7.17 μg g -1 DW, respectively. Modular assembly also enabled de novo production of magnoflorine, sinoacutine, and guattegaumerine. Overall, this modular approach consolidates multiple enzymatic steps within the BIA biosynthetic network, offering a flexible and efficient platform for producing diverse BIA scaffolds.",
-      "authors": [
-        "Li Q",
-        "Qi Q",
-        "Xie Z",
-        "Tian Y",
-        "Bai G",
-        "Gao R",
-        "Xu Z"
-      ],
-      "venue": "Plant biotechnology journal",
-      "published_date": "2026-12-23",
-      "doi": "10.1111/pbi.70816",
-      "pmid": "43230603",
-      "pmcid": "PMC13897219",
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "tobacco"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://europepmc.org/articles/PMC13897219",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1111/pbi.70816",
-      "access_state": "oa_direct"
     },
     {
       "id": "paper_6f972c782b76",
@@ -1941,71 +1951,35 @@
       "access_state": "institutional_only"
     },
     {
-      "id": "paper_14f8d1f76a68",
-      "title": "HSFA1-LncRNA-WDR5a module promotes protein translation to enhance plant thermotolerance.",
-      "abstract": "Heat shock (HS) severely affects plant growth and yield. The plant HS response involves multilayered regulation. Although the transcriptional role of HEAT SHOCK FACTOR A1 (HSFA1) on protein-coding genes under HS is well established, the importance of translational regulation remains largely unknown. Here, we identified heat-induced long noncoding RNAs (lncRNAs) in Arabidopsis , most requiring HSFA1 for their activation and containing heat shock elements (HSEs) in their promoters. We focused on the HS-induced lncRNA YAN \"\". Under HS, HSFA1 directly binds to HSEs in the YAN promoter and induces its transcription. YAN interacts with the COMPASS component WDR5a, leading to H3K4me3 enrichment at translation-related loci. This enhances global translation efficiency and accumulation of HS proteins, thereby reinforcing heat tolerance. Our work uncovered a translational-level regulatory function for HSFA1-lncRNA modules during HS, providing promising avenues for enhancing crop resilience.",
+      "id": "paper_b32f5ba9fc22",
+      "title": "Linking biocontrol efficacy, plant defense activation, and ISSR-based genetic variability in tomato treated with Trichoderma harzianum against Alternaria alternata leaf spot.",
+      "abstract": "Background Developing eco-friendly alternatives to chemical fungicides is a major priority in sustainable agriculture, driving research into safe and effective biocontrol agents against plant diseases. The current study investigates the effect of Trichoderma harzianum Zag-1 in preventing Alternaria alternata-induced tomato leaf spot disease both in vivo and in vitro. Results Identification of A. alternata PZ326503.1 was confirmed through the ITS region. T. harzianum Zag-1 was assessed for its ability to suppress A. alternata in dual culture. T. harzianum Zag-1 considerably restricts the linear growth of A. alternata by 48.28%. Also, the cell-free culture filtrate of T. harzianum (1000 µL) showed inhibition zone (42.33 ± 1.119 mm) against it. Greenhouse trial was also conducted using T. harzianum as a biological control agent against A. alternata in tomato plants. T. harzianum resulted in a significant drop in disease incidence (50.00%) and severity (15.00%) compared to infected plants. A. alternata-diseased plants showed a notable decline in growth parameters, protein and pigments levels, while elevating the oxidative stress markers (MDA: 123.31% and H 2 O 2 : 48.86%) as compared to control. Conversely, T. harzianum led to enhanced tomato growth parameters as chlorophyll, shoot and root biomass. Furthermore, T. harzianum induced higher activities of polyphenol oxidase (14.00 ± 0.370 U/g fwt), peroxidase (9.59 ± 0.169 U/g fwt), and ascorbate peroxidase (46.59 ± 1.232 U/g fwt) in infected tomato leaves after 35 days post-inoculation as compared to control. T. harzianum treatment revealed higher levels of phenolic ((6.795 ± 0.179 mg/g fwt) as well as flavonoids (49.931 ± 1.321 µg/g fwt). Inter Simple Sequence Repeat (ISSR) analysis combined with Euclidean distance, hierarchical clustering, and Principal Component Analysis (PCA) indicated clear genetic variation among treatments. A. alternata exhibited the highest divergence from the control, indicating a strong effect on the detected ISSR banding patterns. In contrast, A. alternata-infected plants and treated with fungicide showed high similarity to the control, suggesting effective reduction of pathogen-induced genetic variation. The treatment of T. harzianum and A. alternata displayed an intermediate clustering pattern, supporting the potential biocontrol role of T. harzianum. Conclusions According to the study's findings, T. harzianum Zag-1 effectively suppresses tomato leaf spot disease by stimulating systemic resistance and promoting plant growth, highlighting its capacity as a sustainable biocontrol agent for crop protection and integrated pest management.",
       "authors": [
-        "Zhao W",
-        "Bai J",
-        "Wang M",
-        "Li J",
-        "Wu H",
-        "Gao L",
-        "Liu X",
-        "Tang W",
-        "Liu X",
-        "Zheng S"
+        "Soliman SA",
+        "Metwally RA",
+        "Abdel-Haleem M",
+        "Taha AS"
       ],
-      "venue": "Science advances",
-      "published_date": "2026-12-16",
-      "doi": "10.1126/sciadv.aek6005",
-      "pmid": "43197866",
-      "pmcid": "PMC13876573",
-      "source": "europepmc",
-      "sources": [
-        "europepmc"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://europepmc.org/articles/PMC13876573",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1126/sciadv.aek6005",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_6d27efa7c79d",
-      "title": "A Nuclear 18S Peptide Nucleic Acid Clamp Enables Host-Depleted Full-Length 16S Profiling and Reveals NIS1-Induced Phyllosphere Dysbiosis in Arabidopsis.",
-      "abstract": "Full-length 16S rRNA sequencing offers species-level resolution of plant-associated bacteria, but host rRNA co-amplified with bacterial 16S rRNA can severely compromise the sequencing capacity. Peptide nucleic acid (PNA) clamps against plastid and mitochondrial rRNA (pPNA and mPNA) have been shown to reduce host contamination, yet we still observed a large fraction of contamination derived from the nuclear 18S rRNA of Arabidopsis thaliana leaf samples. We developed a novel nuclear PNA (nPNA) that specifically binds the expansion segment ES6 of the A. thaliana 18S rRNA, but not bacterial 16S rRNA. Using a factorial design on the PacBio sequencing platform, the triple pPNA-mPNA-nPNA treatment resulted in the highest proportion of bacterial reads and the number of amplicon sequence variants, without biasing the microbial composition. We further implemented this triple pPNA-mPNA-nPNA treatment to test whether fungal NIS1 effectors, while interfering with BAK1/BIK1 signaling, can induce phyllosphere dysbiosis. We generated dexamethasone-inducible NIS1 effectors in the A. thaliana min7 background; and at high humidity, these NIS1-expressing lines exhibited foliar chlorosis and bacterial proliferation, providing a suitable comparison with healthy Col-0 plants harboring eubiotic microbiomes. The triple-PNA treatment substantially increased bacterial sequencing capacity in both dysbiotic and eubiotic leaf samples, and the dysbiotic microbiome showed depletion of Chloroflexota and Bacillota and enrichment of Gammaproteobacteria. Together, the implementation of triple pPNA-mPNA-nPNA treatment provides a practical and generalizable route for high-resolution, host-depleted microbiome profiling to characterize the A. thaliana phyllosphere microbiome.",
-      "authors": [
-        "Wu JW",
-        "Lin KY",
-        "Wu CH",
-        "Chang HX"
-      ],
-      "venue": "Plant & cell physiology",
-      "published_date": "2026-12-16",
-      "doi": "10.1093/pcp/pcag172",
-      "pmid": "43197663",
-      "pmcid": null,
+      "venue": "BMC microbiology",
+      "published_date": "2026-12-14",
+      "doi": "10.1186/s12866-026-05804-z",
+      "pmid": "43206675",
+      "pmcid": "PMC13879270",
       "source": "europepmc",
       "sources": [
         "europepmc",
         "pubmed"
       ],
       "species": [
-        "arabidopsis"
+        "tomato"
       ],
       "methods": [],
       "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
+      "is_oa": true,
+      "oa_url": "https://europepmc.org/articles/PMC13879270",
       "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1093/pcp/pcag172",
-      "access_state": "institutional_only"
+      "publisher_url": "https://doi.org/10.1186/s12866-026-05804-z",
+      "access_state": "oa_direct"
     }
   ]
 }
