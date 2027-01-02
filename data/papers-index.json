@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:21:29.915688+00:00",
+  "generated_at": "2027-01-02T02:22:09.215680+00:00",
   "sources": [
     "europepmc",
     "openalex",
@@ -26,21 +26,58 @@
       "published_date": "2027-01-01",
       "doi": "10.1111/tpj.71303",
       "pmid": "43261657",
-      "pmcid": null,
+      "pmcid": "PMC13930970",
       "source": "europepmc",
       "sources": [
-        "europepmc"
+        "europepmc",
+        "openalex",
+        "pubmed"
       ],
       "species": [
         "arabidopsis"
       ],
       "methods": [],
       "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
+      "is_oa": true,
+      "oa_url": "https://europepmc.org/articles/PMC13930970",
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.1111/tpj.71303",
-      "access_state": "institutional_only"
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_a9cdb838ed54",
+      "title": "Cellular trajectory analysis of adaxial-abaxial polarity establishment in Phyllostachys edulis leaves and functional characterization of the candidate regulator PheARF4.",
+      "abstract": "Leaves are the primary organs responsible for photosynthesis in plants. Their development initiates from the peripheral zone of the shoot apical meristem (SAM) and proceeds through multiple stages, including primordium initiation, polarity establishment, cell differentiation, and functional maturation, all of which are precisely regulated by complex spatiotemporal regulatory networks. However, the cellular developmental trajectories of bamboo leaves from SAM initiation to terminal differentiation remain largely unknown, and the molecular regulatory networks underlying adaxial-abaxial polarity establishment have not been systematically elucidated. In this study, lateral branch leaves of Phyllostachys edulis (Moso bamboo) were used as materials, and an integrated approach combining morphological and anatomical analyses, spatial transcriptomics (BaiChuang S1000 platform), and single-nucleus RNA sequencing (10x Genomics platform) was employed to systematically construct a high-resolution spatiotemporal gene expression atlas and a single-cell-resolution developmental landscape of bamboo leaves from the division stage, elongation stage, to the maturation stage. The major findings are as follows: (1) Six major cell types were identified in Moso bamboo leaves. Based on pseudotime trajectory analysis, the developmental pathways from primordium and meristematic cells toward three major functional tissues - epidermis, mesophyll, and vascular tissues - were reconstructed. The results revealed a temporal differentiation pattern characterized by 'structure preceding function and support preceding transport'. Key regulatory genes at major lineage branching points were also identified. (2) An adaxial-abaxial polarity regulatory network composed of members of the HD-ZIP III, KANADI, YABBY, and Aux/IAA-ARF gene families was systematically characterized. Notably, YAB6 exhibited specific high expression in guard cells, providing putative molecular clues linking polarity determination pathways with the asymmetric distribution of stomata. (3) Heterologous overexpression experiments revealed that the auxin response factor PheARF4 altered leaf polarity in Arabidopsis but not in rice, identifying PheARF4 as a promising candidate regulator linking auxin signaling to leaf polarity establishment, whose endogenous function in bamboo warrants further investigation. This study provides a single-cell-resolution transcriptomic foundation for understanding the molecular mechanisms underlying leaf polarity establishment and tissue specialization in grasses. It also offers new insights and strategies for the precise improvement of bamboo germplasm resources and the development of molecular design breeding approaches.",
+      "authors": [
+        "Lv Z",
+        "Luo X",
+        "Zhang H",
+        "Zhou B",
+        "Li L",
+        "Lin S"
+      ],
+      "venue": "The Plant journal : for cell and molecular biology",
+      "published_date": "2027-01-01",
+      "doi": "10.1111/tpj.71327",
+      "pmid": "43259617",
+      "pmcid": "PMC13930972",
+      "source": "europepmc",
+      "sources": [
+        "europepmc"
+      ],
+      "species": [
+        "arabidopsis",
+        "rice"
+      ],
+      "methods": [
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://europepmc.org/articles/PMC13930972",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1111/tpj.71327",
+      "access_state": "oa_direct"
     },
     {
       "id": "paper_92a69ab585a0",
@@ -60,7 +97,8 @@
       "pmcid": null,
       "source": "europepmc",
       "sources": [
-        "europepmc"
+        "europepmc",
+        "pubmed"
       ],
       "species": [
         "arabidopsis"
@@ -96,7 +134,8 @@
       "pmcid": "PMC13920326",
       "source": "europepmc",
       "sources": [
-        "europepmc"
+        "europepmc",
+        "pubmed"
       ],
       "species": [
         "arabidopsis",
@@ -517,6 +556,38 @@
       "oa_url": null,
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.1007/978-1-0716-5571-9_10",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_c10952c6f376",
+      "title": "Temporal Dynamics of Viral Load and Genomic Diversity of Plantago asiatica Mosaic Virus During Long-Term Infection in an Herbaceous Perennial.",
+      "abstract": "Plant positive-strand RNA viruses exhibit high mutation rates that drive genetic diversity and adaptation to different hosts. Although herbaceous perennials potentially serve as reservoirs for viral diversification through persistent infections, the mechanisms underlying this process remain largely unexplored. We investigated the temporal dynamics of viral load and genomic diversity of Plantago asiatica mosaic virus (PlAMV) during long-term infection in its natural herbaceous perennial host, Plantago asiatica . Mechanical inoculation of P . asiatica with PlAMV isolate Vi resulted in systemic infection that persisted through aboveground senescence (withering) and regeneration cycles. RT-qPCR analysis revealed that PlAMV migrated from inoculated leaves to uninoculated upper leaves and roots, maintaining infection during overwintering by accumulating in roots. Population diversity analysis of the triple gene block protein 1-3 region showed significantly increased mutation frequencies after the aboveground senescence and regeneration (172 days postinoculation) compared with those observed before senescence (21 and 45 days postinoculation) in three of four infected plants. Chimeric viruses constructed with mutations acquired during persistent infection exhibited altered pathogenicity and accumulation patterns in P . asiatica , Nicotiana benthamiana , and Chenopodium quinoa . Host range analysis of natural PlAMV isolates representing the major phylogenetic clades revealed clade-dependent and even isolate-specific differences in infectivity across 18 plant species. These findings provide the first experimental evidence that this perennial species acts as an amplifier of viral genetic diversity, contributing to a deeper understanding of how persistent infection in such a host can shape viral evolution and potentially facilitate the emergence of variants with expanded host ranges.",
+      "authors": [
+        "Yamamoto Y",
+        "Okawa A",
+        "Sakugawa K",
+        "Minato N",
+        "Arie T",
+        "Komatsu K"
+      ],
+      "venue": "Phytopathology",
+      "published_date": "2027-01-01",
+      "doi": "10.1094/phyto-11-25-0357-r",
+      "pmid": "42828989",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc"
+      ],
+      "species": [
+        "tobacco"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1094/phyto-11-25-0357-r",
       "access_state": "institutional_only"
     },
     {
@@ -1215,24 +1286,54 @@
       "access_state": "oa_direct"
     },
     {
-      "id": "paper_c312a320b63e",
-      "title": "Screening the unknown unknowns: Untargeted extract-based assay to identify substrates of plant transporters.",
-      "abstract": "Specialized metabolite accumulation in plant tissues plays a major role in plant physiology and agriculture. Membrane transport proteins enable specialized metabolites and their biosynthetic intermediates to cross biological membranes. Therefore, understanding the range of metabolites a transporter transports, its substrate spectrum, provides potential avenues to improve crop performance. Nevertheless, determining the substrate spectrum of a transporter, and hence its role(s) in the organism, remains a challenge. Many transporters lack experimentally determined substrates, and some exhibit puzzling substrate multi-specificity, suggesting an incomplete understanding of transporter function. Targeted approaches to determine transporter substrate spectra have limitations in terms of compound availability, the absence of potential cofactors, and researchers' biases. To tackle these issues, we developed an untargeted approach by expressing transporters in Xenopus laevis oocytes and exposing them to plant metabolic extracts to generate new hypotheses on transporter function. We validate the method by comparing the substrate spectra of Arabidopsis thaliana glucosinolate transporters, observing the expected substrate specificity and identifying novel differences in substrate specificity. We screen a set of fourteen Nitrate and Peptide Family transporters and find unreported transport of specialized metabolites for eight of them, several of which are confirmed with pure compounds. This untargeted approach to identifying potential substrates for transporters lays the foundation for the systematic screening of plant transporters, a critical step in revealing their physiological roles in planta.",
+      "id": "paper_1328be801e41",
+      "title": "FROM PATHOGENS TO PROTECTION: ADVANCING BIOCONTROL SOLUTIONS FOR SUSTAINABLE FOOD SECURITY",
+      "abstract": "Plant diseases caused by fungi, bacteria, viruses, and plant-parasitic nematodes constrain agricultural productivity, crop quality, and global food security. Conventional disease management relies heavily on chemical pesticides and fungicides; however, excessive and inappropriate use can contribute to environmental contamination, pesticide resistance, disruption of beneficial soil microorganisms, and chemical residues in agricultural products. Consequently, biological control has emerged as an important and environmentally sustainable approach to plant disease management. It involves the application of beneficial microorganisms and their biologically active metabolites to suppress plant pathogens and improve plant health. Important microbial biocontrol agents include fungi such as Trichoderma spp., bacteria such as Bacillus and Pseudomonas spp., actinomycetes such as Streptomyces spp. and other beneficial microbial groups. These microorganisms suppress plant pathogens through multiple mechanisms, including antibiosis, competition for nutrients and space, mycoparasitism, production of extracellular lytic enzymes and induction of systemic plant resistance. In addition to disease suppression, beneficial microorganisms contribute to plant growth promotion through nitrogen fixation, phosphate solubilisation, siderophore production, indole-3-acetic acid synthesis, ACC deaminase activity and improved root colonisation. Their applications in major agricultural crops, including rice, tomato, groundnut, cotton and vegetables, offer opportunities for reducing disease-associated crop losses and improving agricultural sustainability. Recent developments in microbial genomics, metagenomics, transcriptomics, proteomics, metabolomics, artificial intelligence and nanotechnology are expanding the possibilities for identifying novel biocontrol agents and developing improved microbial formulations. Furthermore, compatible microbial consortia, climate-adapted microorganisms and integrated crop protection strategies may enhance the reliability of biological control under diverse agricultural conditions. Despite their potential, challenges relating to field consistency, formulation stability, mass production, microbial compatibility, biosafety, quality assurance and farmer adoption require further attention. This review discusses the principles, microbial agents, mechanisms, agricultural applications, emerging technologies, limitations and future research perspectives of biological control. It emphasises the importance of integrating microbial biotechnology with sustainable crop protection to support healthy plants, resilient agricultural systems and long-term food security.",
       "authors": [
-        "Parralejo VP",
-        "Theodorou C",
-        "Crocoll C",
-        "Xu D",
-        "Nour-Eldin HH"
+        "T. Srinivas"
       ],
-      "venue": "Plant physiology",
-      "published_date": "2026-12-31",
-      "doi": "10.1093/plphys/kiag963",
-      "pmid": "43262189",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "published_date": "2027-01-01",
+      "doi": "10.5281/zenodo.25791660",
+      "pmid": null,
       "pmcid": null,
-      "source": "europepmc",
+      "source": "openalex",
       "sources": [
-        "europepmc",
+        "openalex"
+      ],
+      "species": [
+        "rice",
+        "tomato"
+      ],
+      "methods": [
+        "Proteomics",
+        "RNA-seq"
+      ],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://zenodo.org/records/25791661/files/13%20EJBPS%2016213.pdf",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.5281/zenodo.25791660",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_18a3d6d8769e",
+      "title": "Cuminaldehyde reduces tissue water content and triggers photosynthetic impairment and metabolic reprogramming in Arabidopsis thaliana (L.) Heynh",
+      "abstract": null,
+      "authors": [
+        "Zambelli A",
+        "Teruzzi C",
+        "Lucchini G",
+        "Nocito FF",
+        "Araniti F"
+      ],
+      "venue": "Journal of plant physiology",
+      "published_date": "2027 Jan",
+      "doi": "10.1016/j.jplph.2026.154945",
+      "pmid": "43233751",
+      "pmcid": null,
+      "source": "pubmed",
+      "sources": [
         "pubmed"
       ],
       "species": [
@@ -1243,8 +1344,78 @@
       "is_oa": false,
       "oa_url": null,
       "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1093/plphys/kiag963",
+      "publisher_url": "https://doi.org/10.1016/j.jplph.2026.154945",
       "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_ac8aeae20a81",
+      "title": "Chloroplast ABC peptide transporters TAP1, NAP8, and ATH12 are essential for heat-induced peptide export and play a key role in thermotolerance in Arabidopsis thaliana.",
+      "abstract": "ATP-binding cassette (ABC) transporters mediate substrate translocation across membranes by using energy from ATP hydrolysis. While ABC peptide exporters have been characterized in the mitochondria of metazoans and yeast, corresponding chloroplast peptide transport systems in plants remain uncharacterized. Using in silico and experimental approaches, we identify three previously uncharacterized Arabidopsis thaliana ABCB half-transporters - TAP1, NAP8, and ATH12 - that localize to the chloroplast inner envelope and form homodimers. These proteins are phylogenetically related to known peptide exporters, and functional complementation in Saccharomyces cerevisiae demonstrates that each plant transporter can rescue the heat sensitivity of a Δmdl1 mutant, indicating conserved peptide export activity. In chloroplast peptide efflux assays, peptide export upon heat stress was strongly reduced only in the tap1 nap8 ath12 triple mutant, while complementation with any one of the three transporters restored peptide export, demonstrating their functional redundancy. Consistently, heterologous expression of NAP8 in Xenopus oocytes enhanced the efflux of synthetic chloroplast-derived peptides, providing independent functional evidence for their role as peptide exporters. Furthermore, mass spectrometry of chloroplast supernatants revealed an abundance of thylakoid-derived hydrophilic peptides in the wild type, predicted to have antioxidant activity. Under heat stress, the triple mutant displayed increased sensitivity, characterized by reduced biomass, chlorophyll and carotenoid content, and compromised photosynthetic efficiency. Comprehensive analyses revealed altered redox homeostasis in the triple mutant, including modified antioxidant dynamics, differential antioxidant enzyme activities, and distinct gene expression profiles compared with the wild type. Our findings demonstrate that TAP1, NAP8, and ATH12 constitute a chloroplast peptide export system required for efficient peptide release, with a role in Arabidopsis thermotolerance and redox homeostasis. These results provide new insights into organellar peptide transport and its integration with stress mitigation mechanisms in plants.",
+      "authors": [
+        "Jeran N",
+        "Domingo G",
+        "Tadini L",
+        "Costantini E",
+        "Lasorella C",
+        "Fortunato S",
+        "Davide E",
+        "Runge M",
+        "Bertaso C",
+        "Vita F",
+        "Gazzola S",
+        "Bossi E"
+      ],
+      "venue": "Plant communications",
+      "published_date": "2026-12-31",
+      "doi": "10.1016/j.xplc.2026.102271",
+      "pmid": "43263812",
+      "pmcid": null,
+      "source": "europepmc",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [
+        "Proteomics"
+      ],
+      "gene_ids": [],
+      "is_oa": false,
+      "oa_url": null,
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1016/j.xplc.2026.102271",
+      "access_state": "institutional_only"
+    },
+    {
+      "id": "paper_0d4cdcd656af",
+      "title": "Sowing date effects on anther dehiscence, pollen germination on the stigma, and fertility under heat in Japanese rice",
+      "abstract": "Heat-tolerant rice cultivars are essential for mitigating global warming impacts. Basal anther dehiscence length (BDL) is a promising visible morphological marker for heat tolerance through stable pollination. We investigated the effects of sowing date on anther morphology, pollination, and fertility under controlled high-temperature conditions (max. temperature: 35, 37, or 39°C). Three japonica cultivars – ‘Akitakomachi’ (early heading), ‘Koshihikari’ (medium), and ‘Hatsushimo’ (late) – were sown monthly over 3 months and grown in pots. At heading, the plants were exposed to the temperature treatments for 3 days, and the proportion of florets with ≥10 germinated pollen grains on the stigma (GP10) and percentage of floret fertility (FF) were assessed. Among anther traits, BDL showed the greatest variation, with all cultivars from the second sowing exhibiting the shortest BDL. Analysis of variance revealed significant effects of genotype, sowing date, and their interaction on anther traits and FF. Regression analysis indicated that FF was associated with GP10, with BDL contributing significantly to GP10 in the late-heading ‘Hatsushimo’, together with maximum temperature at flowering. Thus, both genotype and environment associated with sowing dates shape anther morphology, pollination, and fertility, indicating that BDL plasticity and genotype-specific environmental responses must be carefully considered when using BDL as a breeding marker for heat tolerance.",
+      "authors": [
+        "K. Kimura",
+        "Tomoaki Yamaguchi",
+        "Tsutomu Matsui"
+      ],
+      "venue": "Plant Production Science",
+      "published_date": "2026-12-31",
+      "doi": "10.1080/1343943x.2026.2777209",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/1343943X.2026.2777209?needAccess=true",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1080/1343943x.2026.2777209",
+      "access_state": "oa_direct"
     },
     {
       "id": "paper_2cc8b452d2ec",
@@ -1566,6 +1737,40 @@
       "access_state": "oa_direct"
     },
     {
+      "id": "paper_007349b2d804",
+      "title": "Traditional foods, production systems and food-system resilience in the Eastern Province of Saudi Arabia: a critical review",
+      "abstract": "Purpose The Eastern Province of Saudi Arabia combines the Al-Ahsa oasis, a UNESCO World Heritage cultural landscape, with a Gulf coastline and fast-growing industrial cities, yet the evidence on its traditional foods, production systems and food-system risks has not been critically synthesised. This review evaluates that evidence and proposes an integrative resilience framework. Methods A critical narrative review with systematic search elements was conducted. Four documented Boolean strings were run in Europe PMC (1980–2025, English; searched 28 October 2026), yielding 12,765 records (10,890 after de-duplication); 90 full texts were assessed and 28 studies were included. A further 108 sources were included through citation searching and official statistics after verification, giving 136 evidence sources. Each source was assigned an evidence tier (T1–T4), and every statistic was classified by geographical scale and period before synthesis. Findings The province had 5.13 million residents (15.9% of the national population) in the 2022 census and produced 13.6% of national dates and 9.2% of national wheat in 2024. Its heritage resources are under measurable pressure: brown Hassawi rice exceeded Codex limits for arsenic and lead in the only grain-level study, shrimp trawling off As Saffaniyah produced 281–563 t of bycatch and an estimated 1,492 and 2,018 turtle captures in two seasons, and self-reported adult obesity was the highest of 13 regions (29.4%) in a national survey. The evidence is uneven: several frequently repeated figures could not be traced, provincial and national statistics were often conflated, and two land-use studies of the same oasis report opposite cropland trends because they define the study area differently. Recommendations We propose the Coastal–Oasis Food-System Resilience (COFSR) framework, which links five drivers to five food-system assets, resilience pathways and outcomes, together with a prioritised research agenda: harmonised provincial statistics, multi-site contaminant monitoring of Hassawi rice, observer-based bycatch data, measured household food waste and validated documentation of heritage dishes.",
+      "authors": [
+        "Mohammad Almansouri",
+        "Mawadah W. Bajrai",
+        "Mortada M. Al Sarraj",
+        "Majed Al Muhanna",
+        "Hisham Abdelmonem Mohamed",
+        "Ghedeir Muslem Alshammari",
+        "Abdulrahman Abdullah Alhelal",
+        "Mohammed Jamal Hakeem"
+      ],
+      "venue": "Frontiers in Sustainable Food Systems",
+      "published_date": "2026-12-31",
+      "doi": "10.3389/fsufs.2026.1991571",
+      "pmid": null,
+      "pmcid": null,
+      "source": "openalex",
+      "sources": [
+        "openalex"
+      ],
+      "species": [
+        "rice"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1991571/pdf",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.3389/fsufs.2026.1991571",
+      "access_state": "oa_direct"
+    },
+    {
       "id": "paper_61c8a29d6dd3",
       "title": "NEPs-ATML1 regulatory module coordinates epidermal cell size patterning and drought tolerance in Arabidopsis",
       "abstract": "NEPs-ATML1 regulatory module coordinates epidermal cell size patterning and drought tolerance in Arabidopsis",
@@ -1617,255 +1822,9 @@
       "methods": [],
       "gene_ids": [],
       "is_oa": true,
-      "oa_url": "https://doi.org/10.47884/jweam.v7i3pp17-28",
+      "oa_url": "https://jweam.in/index.php/jweam/article/download/112/109",
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.47884/jweam.v7i3pp17-28",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_72b3052abf3c",
-      "title": "Trichoderma asperellum T141 downregulates the SlMYB96-SlCYP707A2 module to enhance ABA accumulation and salt tolerance in tomato.",
-      "abstract": "Introduction Trichoderma spp. are widely recognized for their ability to induce plant resistance to biotic stresses. However, their contributions to abiotic stress tolerance, particularly salinity tolerance, and the underlying molecular mechanisms remain incompletely understood. Objectives This study aimed to identify salt-tolerant Trichoderma strains and investigate the molecular mechanisms underlying Trichoderma asperellum T141-mediated enhancement of salt tolerance in tomato (Solanum lycopersicum L.). Methods Eight Trichoderma strains were screened for salt tolerance. Tomato seedlings were pretreated with the selected strain, T141, and subsequently exposed to NaCl stress. Plant growth, physiological responses, reactive oxygen species (ROS) accumulation, hormone levels, and ion homeostasis were evaluated. Transcriptome sequencing, virus-induced gene silencing (VIGS), yeast one-hybrid (Y1H), and dual-luciferase assays were performed to investigate the underlying regulatory mechanisms. Results T141 pretreatment significantly alleviated salt-induced growth inhibition, reduced ROS accumulation, enhanced antioxidant enzyme activities, and decreased the Na + /K + ratio in tomato plants. Integrated transcriptomic and RT-qPCR analyses revealed that T141 downregulated both SlMYB96 and SlCYP707A2, a gene involved in abscisic acid (ABA) catabolism, accompanied by increased ABA accumulation. Yeast one-hybrid and dual-luciferase assays identified SlMYB96 as a direct transcriptional activator of SlCYP707A2. Furthermore, silencing either SlMYB96 or SlCYP707A2 increased ABA levels, upregulated ion transport-related genes, including SlSOS1 and SlNHXs, and enhanced salt tolerance. Conclusion T141 enhances tomato salt tolerance, at least in part, by downregulating SlMYB96 and its downstream target SlCYP707A2, thereby favoring ABA accumulation and improving ion homeostasis. These findings provide mechanistic insights into Trichoderma-mediated salt tolerance and highlight the potential of T141 for improving tomato performance under saline conditions.",
-      "authors": [
-        "Wu X",
-        "Ma Z",
-        "Zhang K",
-        "Ahammed GJ",
-        "Chen J",
-        "Jia Y",
-        "Xu X",
-        "Li Y",
-        "Pal S",
-        "Liu A",
-        "Chen S"
-      ],
-      "venue": "Journal of advanced research",
-      "published_date": "2026-12-30",
-      "doi": "10.1016/j.jare.2026.12.027",
-      "pmid": "43258828",
-      "pmcid": null,
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "tomato"
-      ],
-      "methods": [
-        "RNA-seq"
-      ],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1016/j.jare.2026.12.027",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_3fb9648238ee",
-      "title": "Mass spectrometric identification of a PSI-LHCI-cytochrome b&lt;sub&gt;6&lt;/sub&gt;f complex in both Arabidopsis stn7 and pph1.",
-      "abstract": "Interval-zone free-flow electrophoresis (iZ-FFE) offers rapid and gel-free separation of native protein complexes by charge in a buffer film. We find co-migration of photosystem I-light-harvesting complex I (PSI-LHCI) with cytochrome b 6 f and with light-harvesting complex II (LHCII) in iZ-FFE upon digitonin solubilization of stroma lamellae in both state transition mutants, stn7 and pph1, from Arabidopsis thaliana. Both complexes co-migrate also in two bands at 720 and 765 kDa in 2D iZ-FFE/native PAGE. In contrast, a one-dimensional native PAGE separation only retains co-migration of PSI-LHCI with LHCII. Mass spectrometry of the liquid fractions and of the 2D gel slices shows that cyt b 6 f subunits follow the charge profile of the PSI core (PsaA/PsaB) in both genotypes (median Pearson r 0.91 in stn7 and 0.64 in pph1 in the liquid fractions; 0.62 along the stn7 720 kDa band). The 720 kDa PSI band contained cytochrome f (PetA), cytochrome b 6 (PetB) and the Rieske protein (PetC) in both genotypes, with little Lhcb1 and Lhcb2. In the pph1-specific 765 kDa band, LHCII1,2 joined PSI-LHCI (0.84 versus 0.08 relative to PsaA and PsaB), and cyt b 6 f subunits were detected in every slice. We assign the 720 kDa band to PSI-LHCI-cyt b 6 f and the 765 kDa band to PSI-LHCI-LHCII1,2-cyt b 6 f and present a gel-mesh model in which the cross-section perpendicular to the mass axis sets where these particles arrest and their length along that axis sets their order.",
-      "authors": [
-        "Eichacker LA",
-        "Arnold J",
-        "Fucile G",
-        "Vatland AK",
-        "Stensen K",
-        "Weber G"
-      ],
-      "venue": "Biochimica et biophysica acta. Bioenergetics",
-      "published_date": "2026-12-30",
-      "doi": "10.1016/j.bbabio.2026.149938",
-      "pmid": "43258771",
-      "pmcid": null,
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [
-        "Proteomics"
-      ],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1016/j.bbabio.2026.149938",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_b3818dc9e37c",
-      "title": "Conserved lectin architecture and context-dependent salinity responses across the rice EUL pangenome.",
-      "abstract": "Rice Euonymus lectins (EULs) share a conserved domain architecture, but the extent to which natural sequence variation explains their stress responses remains unclear. Across 149 Oryza assemblies, we identified 733 annotations at five loci, representing 214 coding and 155 protein haplotypes. Genomic projection recovered the expected architecture in all 21 apparent annotation exceptions. In 37 assemblies, 183 upstream intervals defined 111 haplotypes. In 25 matched accessions (11-18 per locus), none of the five loci showed a significant difference in baseline leaf expression among common upstream haplotypes after multiple-testing correction. In GSE133480, salinity increased the estimated OsEULD1b:OsEULD1a log₂ ratio by 1.99 units. Raw reads were unavailable for remapping. In a second salinity experiment (GSE109341), our realignment using only uniquely mapped reads showed an increase in leaves (+2.43) and little change in roots (-0.01). Independent accession-level comparisons gave a smaller increase in field leaves (+0.48, 95% CI 0.21 to 0.75, n = 127) and little average change in seedling shoots (+0.04, -0.15 to 0.24, n = 92). OsEULD2 increased in both multi-accession panels. A published OsEULS2 expression-associated marker lay 1,555bp upstream of the reference coding start. Its aligned C/T states were identifiable in 32 atlas assemblies, with an imprecise baseline expression difference among the 25 matched accessions. These results identify a locus for regulatory fine mapping and distinguish a repeatable OsEULD2 expression response from a D1b:D1a contrast that varied across datasets.",
-      "authors": [
-        "ALshamrani SM",
-        "Safhi FA",
-        "Thabet SG"
-      ],
-      "venue": "Plant science : an international journal of experimental plant biology",
-      "published_date": "2026-12-30",
-      "doi": "10.1016/j.plantsci.2026.113668",
-      "pmid": "43258730",
-      "pmcid": null,
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "rice"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113668",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_0000424ca1c6",
-      "title": "Structural diversification and evolutionary fate of multi-NAC proteins across angiosperms.",
-      "abstract": "NAC transcription factors constitute one of the largest plant-specific transcription factor families and are typically characterized by a single conserved NAC domain. A small number of NAC proteins harboring multiple NAC domains have been sporadically reported, yet their evolutionary origins and long-term fate remain poorly understood. Here, we performed a comparative evolutionary analysis of multi-NAC-domain transcription factors (multi-NACs) across 20 representative angiosperm species and eight Arabidopsis thaliana accessions. By integrating phylogenetic reconstruction, chromosomal localization, and synteny analyses, we found that all phylogenetically analyzed multi-NAC-derived domains fell outside the 18 established NAC subgroup clusters and showed reduced conservation relative to representative single-NAC-domain proteins. Multi-NAC genes showed a discontinuous distribution across the sampled angiosperms and were frequently located in NAC-rich genomic regions, where they were often associated with phylogenetically related neighboring single-NAC-domain genes. Together, these patterns suggest that multi-NAC architectures may have arisen locally in different lineages rather than being inherited from a single ancestral multi-NAC gene. Comparative analyses across eight A. thaliana accessions further suggested that multi-NAC-associated loci showed more frequent synteny disruption or loss than single-NAC-domain loci and exhibited presence-absence variation and apparent domain erosion, consistent with structural instability within the surveyed accessions. Collectively, our findings suggest that multi-NACs represent a form of structural diversification within the NAC gene family, with variable retention among lineages. Their discontinuous distribution, local genomic associations, and apparent structural erosion suggest that multi-NAC architectures may arise locally, be differentially retained in restricted lineages, and undergo erosion or loss over evolutionary time.",
-      "authors": [
-        "Wang C",
-        "Xu L",
-        "You Z",
-        "Tang Y",
-        "Peng B",
-        "Li C"
-      ],
-      "venue": "Plant science : an international journal of experimental plant biology",
-      "published_date": "2026-12-30",
-      "doi": "10.1016/j.plantsci.2026.113680",
-      "pmid": "43258727",
-      "pmcid": null,
-      "source": "europepmc",
-      "sources": [
-        "europepmc",
-        "pubmed"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": false,
-      "oa_url": null,
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1016/j.plantsci.2026.113680",
-      "access_state": "institutional_only"
-    },
-    {
-      "id": "paper_770c35c2a1fe",
-      "title": "Plant protoplasts display phytopodia",
-      "abstract": "Plant cells are encased in cell walls and are usually thought to behave like stiff, pressurized vessels. When the cell wall is digested, plant protoplasts form spherical shapes, further consolidating this model. Here we show that plant protoplasts can form phytopodia. More precisely, using plasma membrane markers, we reveal that 27 ± 1% of protoplasts from Arabidopsis seedlings show dot-like protrusions and 16 ± 7% of protoplasts show long (typically 1-20 μm, up to 200 μm) protrusions, hence the name “phytopodia”. We demonstrate that this behavior is independent of the plant species, the membrane marker or the osmolyte. Phytopodia can host microtubule bundles, which in turn can impact their shape. Actin is not required for the presence of phytopodia, and consistently, the movement of phytopodia is passive. Phytopodia can form de novo when increasing osmolarity and they can attach to artificial surfaces. Altogether, this calls for revisiting the dynamics and probing ability of the plant cell cortex in different osmotic and mechanical environments.",
-      "authors": [
-        "Johanna E. M. Dickmann",
-        "Marjolaine Martin",
-        "Claire Lionnet",
-        "Zoe Nemec Venza",
-        "Olivier Hamant"
-      ],
-      "venue": "Nature Communications",
-      "published_date": "2026-12-30",
-      "doi": "10.1038/s41467-026-79550-1",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://www.nature.com/articles/s41467-026-79550-1_reference.pdf",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1038/s41467-026-79550-1",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_cb3104dfabdd",
-      "title": "Pennycress population genomics reveals a complex global expansion history and local climate-adaptation targets for neodomestication",
-      "abstract": "Background Field pennycress (Thlaspi arvense) is an emerging winter oilseed crop whose life cycle fits between corn-soybean rotations, yielding animal feed and feedstock for sustainable aviation fuel. Results Here we analyze the largest pennycress panel assembled to date, 739 natural accessions spanning four continents, combining genome-wide diversity analysis with multi-year field evaluation. Our genomic data support that pennycress originated in Eurasia and likely underwent a complex history involving multiple introductions and admixture. Scans for selective sweeps among populations between Eurasian and North American identify phenology-related genes, including the MADS-Affecting Flowering (MAF) transcription factors and the seed-dormancy gene DELAY OF GERMINATION 1 (DOG1), suggesting possible targets of phenological adaptation. By cross-species climate genome-wide association studies, we detect 10 syntenic peaks, suggesting partly conserved molecular machinery underlying climate adaptation in Arabidopsis and pennycress. Multi-year, multi-location field trials of over 400 accessions in Illinois identify a significant locus associated with green canopy cover, a trait important for biomass, containing a tandem array of Mitochondrial Transcription Termination Factor (mTERF5) genes. Finally, the field trials reveal significant genotype-by-environment interaction, underscoring the need for regional breeding programs. Conclusions Together, these results document worldwide patterns of genetic variation and candidate climate-adaptive genes that can accelerate the neodomestication of pennycress for cultivation in the midwestern United States.",
-      "authors": [
-        "Xing Wu",
-        "Ruth Epstein",
-        "Maliheh Esfahanian",
-        "Barsanti Gautam",
-        "Marcus Griffiths",
-        "J. Figueroa Pérez",
-        "Kerrie W. Barry",
-        "Anna Lipzen",
-        "Chris G. Daum",
-        "Yuko Yoshinaga",
-        "Chanaka Roshan Abeyratne",
-        "Zhaslan Akhmetov"
-      ],
-      "venue": "Genome biology",
-      "published_date": "2026-12-30",
-      "doi": "10.1186/s13059-026-04311-8",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [
-        "GWAS"
-      ],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://doi.org/10.1186/s13059-026-04311-8",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1186/s13059-026-04311-8",
-      "access_state": "oa_direct"
-    },
-    {
-      "id": "paper_b675bdaec678",
-      "title": "ELF3 controls trait heterogeneity by tuning the rate of maturation in Arabidopsis and barley",
-      "abstract": "Trait heterogeneity in a population increases the likelihood that some individuals will survive an unpredictable environmental stress. EARLY FLOWERING3 (ELF3), a core circadian clock component, determines developmental timing. Here we show that ELF3 modifies trait heterogeneity by modulating developmental rates. Our model predicts that faster-developing populations exhibit greater heterogeneity during development but reduced heterogeneity at maturity, while slower-developing populations show the opposite pattern. Experiments in Arabidopsis elf3 and barley Hvelf3 mutants support this prediction. In Arabidopsis, ELF3 controls hypocotyl elongation and bolting time heterogeneity. In barley, Hvelf3 alters growth heterogeneity, but this is largely masked by germination timing differences. Finally, smaller barley plants are more resilient to osmotic stress, suggesting that ELF3 -driven trait heterogeneity may contribute to bet hedging. These findings highlight how modifying developmental rates influences population-level trait distributions and stress resilience.",
-      "authors": [
-        "Kayla McCarthy",
-        "Hannah Pook",
-        "Ethan J. Redmond",
-        "James Ronald",
-        "Joseph Keir",
-        "Zihao Zhu",
-        "Marcel Quint",
-        "Phillip A. Davis",
-        "Susan E. Hartley",
-        "Seth Jon Davis",
-        "Daphne Ezer"
-      ],
-      "venue": "Communications Biology",
-      "published_date": "2026-12-30",
-      "doi": "10.1038/s42003-026-11411-5",
-      "pmid": null,
-      "pmcid": null,
-      "source": "openalex",
-      "sources": [
-        "openalex"
-      ],
-      "species": [
-        "arabidopsis"
-      ],
-      "methods": [],
-      "gene_ids": [],
-      "is_oa": true,
-      "oa_url": "https://www.nature.com/articles/s42003-026-11411-5_reference.pdf",
-      "preprint_url": null,
-      "publisher_url": "https://doi.org/10.1038/s42003-026-11411-5",
       "access_state": "oa_direct"
     },
     {
@@ -1938,6 +1897,38 @@
       "oa_url": "https://europepmc.org/articles/PMC13897219",
       "preprint_url": null,
       "publisher_url": "https://doi.org/10.1111/pbi.70816",
+      "access_state": "oa_direct"
+    },
+    {
+      "id": "paper_c6af821c00a7",
+      "title": "The role of ascorbate peroxidase in unfolded protein response in Arabidopsis thaliana",
+      "abstract": null,
+      "authors": [
+        "Altundal F",
+        "Demircan N",
+        "Gumus BO",
+        "Pinar B",
+        "Yirmibesoglu SSS",
+        "Ozgur R"
+      ],
+      "venue": "Open life sciences",
+      "published_date": "2026 Jan",
+      "doi": "10.1515/biol-2025-1415",
+      "pmid": "43230101",
+      "pmcid": "PMC13894781",
+      "source": "pubmed",
+      "sources": [
+        "pubmed"
+      ],
+      "species": [
+        "arabidopsis"
+      ],
+      "methods": [],
+      "gene_ids": [],
+      "is_oa": true,
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13894781/",
+      "preprint_url": null,
+      "publisher_url": "https://doi.org/10.1515/biol-2025-1415",
       "access_state": "oa_direct"
     }
   ]
